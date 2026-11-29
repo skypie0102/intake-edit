@@ -87,3 +87,7 @@ The source eye whites are part of the head texture. Two attempted masking-based 
 ## Preserved source and renewed physics study — 2026-11-29
 
 The user-supplied gaze/smile archive, original packed scene, new editable wand-free working scene, build and diagnostic scripts, and test renders are preserved under [artwork/draconia](../artwork/draconia/README.md). Experimental skirt, cloak and hair cloth and body/garment collision were added on the newer facial-control rig. The 40-frame diagnostic finds remaining intersections, including cloak/sleeve and cloak/skirt overlaps; collisions are not resolved and the new physics is not production-ready. The original scene and the shipping Book Spirit remain unchanged. See the study README for reproducibility, measured limitations and next steps.
+
+## Symmetric standing T-pose study — 2026-11-29
+
+A separate packed Blender candidate with horizontal arms in the armature rest pose, mirrored arm bones and symmetric arm/sleeve/cloak geometry is preserved in [artwork/draconia](../artwork/draconia/README.md). The previous source and physics studies remain intact. The test verifies symmetry and sampled motion, but cloak/sleeve intersections and stretched underarm cloak geometry remain unresolved; cloth remains experimental. No completed production rig, new performance or app integration is claimed.
