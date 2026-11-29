@@ -1,0 +1,29 @@
+{
+  "1": {
+    "Cloak / Skirt": 51,
+    "Cloak / Jacket": 93,
+    "Cloak / Jacket Hands": 229,
+    "Cloak / Arms": 10,
+    "Cloak / Legs": 0,
+    "Skirt / Legs": 0,
+    "Hair / Head": 21
+  },
+  "20": {
+    "Cloak / Skirt": 0,
+    "Cloak / Jacket": 55,
+    "Cloak / Jacket Hands": 219,
+    "Cloak / Arms": 6,
+    "Cloak / Legs": 0,
+    "Skirt / Legs": 0,
+    "Hair / Head": 21
+  },
+  "40": {
+    "Cloak / Skirt": 32,
+    "Cloak / Jacket": 93,
+    "Cloak / Jacket Hands": 229,
+    "Cloak / Arms": 10,
+    "Cloak / Legs": 0,
+    "Skirt / Legs": 0,
+    "Hair / Head": 21
+  }
+}
