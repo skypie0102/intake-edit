@@ -21,6 +21,8 @@ To add the companion to your Android home screen, touch and hold an empty area, 
 
 ## Draconia companion investigation
 
+**Continuing the Draconia model:** The latest editable Blender work and instructions are on the [`draconia-preserve-physics-study` branch](https://github.com/skypie0102/intake-edit/tree/draconia-preserve-physics-study). Start with its [continuation handoff](https://github.com/skypie0102/intake-edit/blob/draconia-preserve-physics-study/docs/DRACONIA_HANDOFF.md), which identifies the current scenes, rebuild steps, test results, and unfinished physics.
+
 A 3D Draconia Malfoy companion is being investigated as a replacement. The model has been textured and a static preview produced; the rig, expressive performances and Android integration remain unfinished. The current Book Spirit remains in production. See the [current roadmap](ROADMAP.md) and [3D design and work record](docs/DRACONIA_COMPANION.md). Earlier illustrated-raster prototypes are historical references.
 
 ## Glossary governance
