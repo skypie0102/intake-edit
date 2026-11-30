@@ -194,3 +194,18 @@ Two further editable, experimental scenes are preserved while the moving-pose co
 - `Draconia_hair_tip_clearance.blend` makes a further small adjustment to the right rear tips. Against the moving-hair scene, the nod comparison improved five frames, matched 40 and worsened none, with the same maximum of 11. The turn improved seven frames, matched 36 and worsened two; its maximum rose from 33 to 35. The mixed-motion sample still has substantial hair/cloak overlap. This checkpoint is **not** a finished or universally better solution.
 
 The scenes are reproducible from their predecessors with `scripts/build_hair_motion_clearance.py` and `scripts/build_hair_tip_clearance.py`; those scripts overwrite only their respective outputs. Their rest checks are `check_hair_motion_clearance.py` and `check_hair_tip_clearance.py`. Baked head-motion demos, sample reports, and integer-frame comparisons are under `review/hair_motion_*` and `review/hair_tip_*`; mixed-motion reports are sampled rather than full-frame comparisons. The scripts do not prove continuous clearance, penetration depth or visual acceptability. Hair/head pairs and moving cloak contacts remain, the spring still has no collision response, and hair, cloak and skirt physics are unfinished. Keep earlier versions when testing further edits.
+
+## Hair pose-clearance checkpoint — 2026-11-30
+
+`Draconia_hair_pose_clearance.blend` is a separate experimental candidate based on the tip-clearance checkpoint. It adjusts a broad right-rear shoulder section and the left fringe with smooth, localized offsets while retaining the spring rig and neutral T-pose. Rest checks report unchanged hair topology, no flipped faces or severe face-area reduction, zero detected hair/cloak and non-adjacent hair self-overlap pairs, and 21 hair/head pairs. Bone symmetry, weights, face drivers and packed textures were also checked.
+
+Rebuild and validate (the build overwrites only its named output; back up edits first):
+
+```sh
+blender -b --disable-autoexec --python-exit-code 1 --python artwork/draconia/scripts/build_hair_pose_clearance.py
+blender -b --disable-autoexec --python-exit-code 1 --python artwork/draconia/scripts/check_hair_pose_clearance.py
+```
+
+Baked turn and nod demos, a rear-view turn preview, and a mixed-motion demo are in `review/hair_pose_turn`, `review/hair_pose_nod`, and `review/hair_pose_mixed`. Against the tip-clearance demos with matching head motion, the integer-frame comparison found no hair/cloak pairs at any of 45 tested turn frames or 45 tested nod frames; the preceding tip scene peaked at 35 and 11 pairs respectively. A separate sequential half-frame comparison also found no pairs in those turn and nod samples. In the 40-frame combined body/arm test, the peak hair/cloak count fell from 103 to 77 and 23 integer frames improved while 17 were unchanged; the sampled half-frame peak was also 77. The other checked hair/object pair counts did not increase in those comparisons. The earlier mixed demo is retained in `review/hair_tip_mixed/mixed_motion_demo.blend`; `check_spring_mixed.py` now saves future mixed actions as separate demos.
+
+`compare_hair_motion_frames.py` checks every integer frame (optionally accepting an end frame); `compare_hair_subframes.py` checks half-frame samples. Both compare evaluated polygon-pair counts with matching head transforms, not penetration depth or visible quality. Only these motions and sampled times were checked. Hair/head pairs at the hairline and mixed-motion hair/cloak and hair/undersleeve overlaps remain. The spring has no collision response, and cloak/skirt cloth remain experimental and unbaked. This is a reproducible improvement for review, **not finished physics or proof of clearance for all animations**.

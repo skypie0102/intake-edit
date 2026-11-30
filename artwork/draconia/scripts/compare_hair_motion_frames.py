@@ -1,20 +1,22 @@
 """Compare all integer frames of two baked demos with matching head motion.
 
 Usage: blender -b --python-exit-code 1 --python compare_hair_motion_frames.py --
-  BEFORE.blend AFTER.blend OUTPUT.json
+  BEFORE.blend AFTER.blend OUTPUT.json [END_FRAME]
 BVH polygon-pair counts are diagnostics, not penetration or visibility metrics.
 """
 import bpy,json,sys
 from pathlib import Path
 from mathutils.bvhtree import BVHTree
 args=sys.argv[sys.argv.index('--')+1:] if '--' in sys.argv else []
-assert len(args)==3
-before,after,out=map(lambda p:Path(p).resolve(),args)
+assert len(args) in (3,4)
+before,after,out=map(lambda p:Path(p).resolve(),args[:3])
+end=int(args[3]) if len(args)==4 else 45
+assert end>=1
 def collect(path):
     bpy.ops.wm.open_mainfile(filepath=str(path),load_ui=False)
     scene=bpy.context.scene;rig=bpy.data.objects['Draconia Body Rig - experimental']
     rows=[]
-    for frame in range(1,46):
+    for frame in range(1,end+1):
         scene.frame_set(frame);bpy.context.view_layer.update();dg=bpy.context.evaluated_depsgraph_get()
         def read(obj):
             ev=obj.evaluated_get(dg);mesh=ev.to_mesh();v=[ev.matrix_world@p.co for p in mesh.vertices];faces=[tuple(p.vertices) for p in mesh.polygons];tree=BVHTree.FromPolygons(v,faces);ev.to_mesh_clear();return tree,faces

@@ -1,5 +1,5 @@
 """Create a sequential motion diagnostic and report mesh intersections.
-Does not save the temporary pose into the working Blender file.
+Saves the temporary animation as a separate demo; the working file is unchanged.
 """
 import bpy, math, json, sys, importlib.util
 from pathlib import Path
@@ -101,4 +101,6 @@ s.frame_set(1);s.render.filepath=str(review/'neutral_angle.png');bpy.ops.render.
 cam.location=(0,6,1.25)
 cam.rotation_euler=(Vector((0,0,1.17))-cam.location).to_track_quat('-Z','Y').to_euler()
 s.render.filepath=str(review/'neutral_back.png');bpy.ops.render.render(write_still=True)
+s.frame_set(1);bpy.ops.file.pack_all()
+bpy.ops.wm.save_as_mainfile(filepath=str((review/'mixed_motion_demo.blend').resolve()))
 print('CHECK_COMPLETE')

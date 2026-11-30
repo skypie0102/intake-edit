@@ -129,3 +129,7 @@ A separate sampled collision-guard probe is preserved but not adopted: stricter 
 ## Moving-hair clearance checkpoints — 2026-11-30
 
 Two further [moving-hair clearance scenes](../artwork/draconia/README.md) and their tests are preserved. A localized left rear adjustment reduced measured hair/cloak pairs in turn and nod comparisons without a detected integer-frame regression. A subsequent right-tip adjustment improved some nod frames but increased the turn maximum from 33 to 35 and worsened two turn frames. These are experimental checkpoints; combined body motion still has substantial overlaps and the spring has no collision response.
+
+## Hair pose-clearance checkpoint — 2026-11-30
+
+A separate [hair pose-clearance scene](../artwork/draconia/README.md) adjusts right-rear hair and the left fringe. In the specific baked turn and nod tests it has no measured hair/cloak pairs at the tested integer and half frames. Its combined body-motion comparison reduces the peak from 103 to 77 pairs without a tested integer/half-frame regression relative to the tip checkpoint; other hair/object pair counts did not increase in that comparison. Hair/head attachment overlaps and mixed-motion hair/cloak and undersleeve overlaps persist. The spring has no collision response, and this is not finished physics or general clearance proof.
