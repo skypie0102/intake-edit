@@ -133,3 +133,7 @@ Two further [moving-hair clearance scenes](../artwork/draconia/README.md) and th
 ## Hair pose-clearance checkpoint — 2026-11-30
 
 A separate [hair pose-clearance scene](../artwork/draconia/README.md) adjusts right-rear hair and the left fringe. In the specific baked turn and nod tests it has no measured hair/cloak pairs at the tested integer and half frames. Its combined body-motion comparison reduces the peak from 103 to 77 pairs without a tested integer/half-frame regression relative to the tip checkpoint; other hair/object pair counts did not increase in that comparison. Hair/head attachment overlaps and mixed-motion hair/cloak and undersleeve overlaps persist. The spring has no collision response, and this is not finished physics or general clearance proof.
+
+## Hair shoulder-corrective checkpoint — 2026-11-30
+
+A separate [pose-driven hair shoulder corrective](../artwork/draconia/README.md) preserves the neutral T-pose and improves the tested mixed arm motion: the measured hair/cloak pair peak drops from 77 to 55, and the hair/undersleeve peak from 36 to zero, at the sampled whole and half frames. The editable scene, motion demos, previews, scripts, and comparisons are retained. The adjustment is specific to the tested right-arm rotation; intersections still remain and hair motion has no collision response. Cloak and skirt cloth are unbaked, and physics remains unfinished.

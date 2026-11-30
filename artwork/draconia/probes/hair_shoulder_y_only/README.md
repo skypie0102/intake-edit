@@ -1,0 +1,1 @@
+Rejected experimental Y-only shoulder corrective. Preserved for recovery and comparison; use the newer vector study instead. Its mixed-motion comparison increased hair/cloak contacts in four integer frames. The scripts retain their original output paths and are archived as evidence, not as a supported rebuild workflow.
