@@ -91,3 +91,7 @@ The user-supplied gaze/smile archive, original packed scene, new editable wand-f
 ## Symmetric standing T-pose study — 2026-11-29
 
 A separate packed Blender candidate with horizontal arms in the armature rest pose, mirrored arm bones and symmetric arm/sleeve/cloak geometry is preserved in [artwork/draconia](../artwork/draconia/README.md). The previous source and physics studies remain intact. The test verifies symmetry and sampled motion, but cloak/sleeve intersections and stretched underarm cloak geometry remain unresolved; cloth remains experimental. No completed production rig, new performance or app integration is claimed.
+
+## Undersleeve clearance study — 2026-11-30
+
+A new packed [sleeve-clearance candidate](../artwork/draconia/README.md) retains the T-pose and tapers the hidden undersleeves inward. In nine sampled frames of a test motion, measured cloak/undersleeve polygon-pair overlaps decrease compared with the preserved T-pose source, while undersleeve/hand counts remain similar and a few individual samples increase. The cloak still stretches and other intersections remain. Saved baseline and candidate reports and renders document the test; the rig and cloth simulation are not finished.

@@ -39,3 +39,22 @@ blender -b --disable-autoexec --python-exit-code 1 --threads 4 --python artwork/
 ```
 
 The test verifies arm and leg rest-bone symmetry, mirrored vertex positions for arms, sleeves, cloak and legs, the gaze drivers, presence of cloth and collision settings, and finite coordinates through a small 40-frame motion. It writes front, angled and back renders and a limited intersection report in `review/neutral_t_pose/`. In this motion, cloak/skirt surface-pair counts are 9, 0 and 0 at frames 1, 20 and 40; cloak/undersleeve counts are 334, 346 and 334. Counts include intended layered and attachment overlaps and cannot establish whether every visible collision is fixed. The cape also stretches into broad triangular shapes beneath the raised arms, and cuff/undersleeve intersections remain. These need manual topology and weight work, animation-specific motion tests and visual review from all angles. Self-collisions and all possible body/garment combinations were not exhaustively tested. Simulation cache is not baked; evaluate sequentially or bake from frame 1. This is a rest-pose and physics study, not a finished collision-free production rig.
+
+## Undersleeve clearance study — 2026-11-30
+
+`Draconia_sleeve_clearance.blend` is a further experimental working scene built from `Draconia_neutral_T_pose.blend`; both source scenes remain intact. It keeps the symmetric standing T-pose, removes no further objects, and moves the hidden undersleeve surface inward near the middle of each arm, tapering the change near the shoulder and cuff. The rest of the rig, collision objects, and experimental unbaked cloth setup remain present. This is a geometric clearance experiment; it is not a completed fix for all intersections or garment physics.
+
+Rebuild the candidate (overwrites only the candidate; back up any edits to it first):
+
+```sh
+blender -b --disable-autoexec --python-exit-code 1 --python artwork/draconia/scripts/build_sleeve_clearance.py
+```
+
+The following comparable tests generate a 40-frame keyed movement with both arms and a leg moving, simulate sequentially, check symmetry and gaze controls, and record evaluated polygon overlaps every five frames. They overwrite their output folders and do not save the diagnostic animation into the .blend:
+
+```sh
+blender -b --disable-autoexec --python-exit-code 1 --threads 4 --python artwork/draconia/scripts/check_sleeve_clearance.py -- artwork/draconia/Draconia_neutral_T_pose.blend /tmp/draconia-sleeve-baseline
+blender -b --disable-autoexec --python-exit-code 1 --threads 4 --python artwork/draconia/scripts/check_sleeve_clearance.py -- artwork/draconia/Draconia_sleeve_clearance.blend /tmp/draconia-sleeve-candidate
+```
+
+The saved [baseline](review/sleeve_baseline/intersection_report.json) and [candidate](review/sleeve_clearance/intersection_report.json) reports show cloak/undersleeve polygon-pair counts decreasing from 334–355 to 128–142 over the nine sampled frames. Undersleeve/hand counts range from 32–42 in both; at two samples the candidate count is two or fewer pairs higher. The posed cloak/hand count still reaches 12 pairs, cloak/jacket up to 118, and cloak/skirt up to 8. Some intersecting surfaces are intentional layers or attachment geometry; pair counts are a coarse diagnostic, not a measure of visible defects, penetration depth, or absence of collisions. The sample images show the cloak still stretches into broad underarm panels. Further manual topology and skinning work, clearance analysis, additional poses and visual review are needed, including animation-specific tests and final cache bakes. No production animation or device test was performed.
