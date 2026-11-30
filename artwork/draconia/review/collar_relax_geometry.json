@@ -1,0 +1,27 @@
+{
+  "vertices": 1039,
+  "faces": 1082,
+  "min_area_ratio": 0.5385553654263068,
+  "median_area_ratio": 1.0,
+  "flipped_faces": [],
+  "mirror_error": 1.2013700256829907e-07,
+  "max_vertex_displacement": 0.0077097657719076155,
+  "rest_contacts_before": {
+    "Skirt": 9,
+    "Jacket": 90,
+    "Jacket Hands": 8,
+    "Hair": 0,
+    "Arms": 0,
+    "Legs": 0,
+    "self": 330
+  },
+  "rest_contacts_after": {
+    "Skirt": 9,
+    "Jacket": 86,
+    "Jacket Hands": 8,
+    "Hair": 0,
+    "Arms": 0,
+    "Legs": 0,
+    "self": 316
+  }
+}

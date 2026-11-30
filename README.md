@@ -21,7 +21,7 @@ To add the companion to your Android home screen, touch and hold an empty area, 
 
 ## Draconia companion investigation
 
-A 3D Draconia Malfoy companion is being investigated as a replacement. The model has been textured and a static preview produced; the rig, expressive performances and Android integration remain unfinished. The current Book Spirit remains in production. See the [current roadmap](ROADMAP.md) and [3D design and work record](docs/DRACONIA_COMPANION.md). Earlier illustrated-raster prototypes are historical references.
+A 3D Draconia Malfoy companion is being investigated as a replacement. The model has been textured and a static preview produced; the rig, expressive performances and Android integration remain unfinished. The current Book Spirit remains in production. See the [Draconia continuation handoff](docs/DRACONIA_HANDOFF.md), [current roadmap](ROADMAP.md), and [3D design and work record](docs/DRACONIA_COMPANION.md). Earlier illustrated-raster prototypes are historical references.
 
 ## Glossary governance
 

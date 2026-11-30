@@ -32,9 +32,15 @@ for value,key in ((1,'Gaze_X_1'),(-1,'Gaze_X_-1')):
     assert abs(bpy.data.objects['Circle'].data.shape_keys.key_blocks[key].value-1)<1e-3
 rig['Gaze_X']=0; rig.update_tag(); bpy.context.view_layer.update()
 review=output.resolve();review.mkdir(parents=True, exist_ok=True)
-for name in ('Cloak', 'Skirt', 'Hair'):
+for name in ('Cloak', 'Skirt'):
     m = next(m for m in bpy.data.objects[name].modifiers if m.type == 'CLOTH')
     assert m.collision_settings.use_collision and m.collision_settings.use_self_collision
+hair_cloth = [m for m in bpy.data.objects['Hair'].modifiers if m.type == 'CLOTH']
+if hair_cloth:
+    assert hair_cloth[0].collision_settings.use_collision and hair_cloth[0].collision_settings.use_self_collision
+else:
+    # Later studies use weighted hair-tip bones, not a hair cloth modifier.
+    assert all(name in rig.pose.bones for name in ('HairTip.L', 'HairTip.C', 'HairTip.R'))
 # Lower both straight arms from the T-pose and bend each elbow, then return.
 # Rotations are constructed around each bone head in armature coordinates.
 for frame in (1, 20, 40):

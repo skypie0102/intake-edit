@@ -141,3 +141,7 @@ A separate [pose-driven hair shoulder corrective](../artwork/draconia/README.md)
 ## Baked garment motion study — 2026-11-30
 
 A separate [40-frame skirt and cloak bake](../artwork/draconia/review/garment_baked_mixed/mixed_cloth.blend) and its external `blendcache_mixed_cloth` directory are preserved with reproducible bake and validation scripts. Both caches survived reopening and copying, and produced the same vertices in sequential and random frame access. The bake reproduces existing experimental behavior; it does not fix collisions. The cloak already has hundreds of detected non-adjacent self-overlap pairs near sleeves and shoulders, and hair/cloak intersections remain. Physics is not production-ready.
+
+## Collar relaxation study — 2026-11-30
+
+An additional [collar relaxation scene](../artwork/draconia/README.md) and separate 40-frame cloth bake preserve a small symmetric upper-cloak adjustment. In the mixed test it reduces cloak self-overlap counts at all tested whole and half frames, while a few cloak/jacket and cloak/skirt samples regress. A smaller trial made the tie disappear in a moving view and is preserved as a rejected probe. Substantial overlaps, animation review and production physics remain unfinished. The [handoff](DRACONIA_HANDOFF.md) identifies the current scenes, checks and remaining work.

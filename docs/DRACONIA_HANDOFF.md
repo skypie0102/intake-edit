@@ -1,0 +1,66 @@
+# Draconia continuation handoff
+
+This is the starting point for someone continuing the user's 3D Draconia work from the repository without the prior chat. The latest experimental work is on branch `draconia-preserve-physics-study`. Read this file, then the detailed [asset README](../artwork/draconia/README.md). The longer chronological project record is [DRACONIA_COMPANION.md](DRACONIA_COMPANION.md). The rest of this repository is also the Intake Edit Android app; do not assume that this experimental model is integrated into the app.
+
+## User's stated goals and preservation requirements
+
+- Remove the wand from the working model; retain the original supplied source.
+- Use a neutral standing **T-pose** with symmetric arms and limbs as the rest position. The original closed wand grip is still present; finger controls have not been added.
+- Resolve collisions involving clothing, cloak, skirt, body and hair, and provide appropriate physics. The user specifically said the cloak looked bulky, so preserve/review the slimmer sleeve silhouette.
+- Preserve all editable Blender scenes, scripts, textures, tests, previews and notes needed to continue; use this repository and save checkpoints to the branch. Do not overwrite originals or previous studies. Avoid asking the user to reconstruct earlier conversations.
+- The user has experienced prior lost work and is understandably frustrated. Report incomplete work candidly; measured improvements are not proof that all collision or physics issues are resolved.
+
+The user-provided archive and original Blender scene are preserved at `artwork/draconia/source/Draconia_Gaze_Smile_Study_original.zip` and `artwork/draconia/source/Draconia_face_controls_original.blend`. Their wand and original pose are intentionally unchanged. Project working scenes are separate and have packed textures.
+
+## Which files to open
+
+- **Latest experimental neutral scene:** [`Draconia_collar_relax_study.blend`](../artwork/draconia/Draconia_collar_relax_study.blend). It contains the wand-free symmetrical T-pose, slimmer cloak/sleeves, face controls, hair spring rig, right-shoulder hair corrective and experimental cloak/skirt cloth. It is an unapproved candidate, not a finished model. Its garment cloth is unbaked.
+- **Previous neutral checkpoint:** [`Draconia_hair_shoulder_vector.blend`](../artwork/draconia/Draconia_hair_shoulder_vector.blend). Keep it for comparison, especially because the latest collar trial worsens a few tested contacts.
+- **Latest mixed-motion demo:** [`review/collar_relax_mixed/mixed_motion_demo.blend`](../artwork/draconia/review/collar_relax_mixed/mixed_motion_demo.blend). It is a diagnostic action, not the neutral rest file or a final performance. [Preview](../artwork/draconia/review/collar_relax_mixed/mixed_preview.webp).
+- **Baked garment demo:** [`review/collar_relax_baked/mixed_cloth.blend`](../artwork/draconia/review/collar_relax_baked/mixed_cloth.blend). Its external `blendcache_mixed_cloth/` directory is essential: copy/download the directory and `.blend` together, keeping both names unchanged. The baked range is only frames 1–40 of this diagnostic action. The earlier `review/garment_baked_mixed/` is a separate preserved comparison.
+- **Rejected trial:** `probes/collar_relax_005/` contains a weaker collar adjustment that made the tie disappear in a moving view. Do not treat a lower polygon-pair count as sufficient evidence of visual improvement.
+
+The latest neutral scene's hair is driven by three weighted tip bones with an angular-lag bake per animation, **not** hair cloth and **not** a collision solver. The `ShoulderClearance.R` shape key responds to the right upper arm's local X rotation over approximately 0.35–0.5 radians; it is a pose-specific corrective and not general collision response. The neutral scene does not contain a final hair animation bake. For each actual animation, bake hair tip motion separately with `scripts/bake_hair_springs.py`, use a suitable pre-roll and test the result. The original history and limitations are in the asset README.
+
+## What has and has not been checked
+
+The work was done with Blender 4.3.2. The latest neutral geometry check confirms symmetric rest bones and cloak positions, packed textures, the gaze drivers, the absence of the wand, and cloth/self-collision settings. The collar adjustment preserves cloak topology; in that rest check, detected non-adjacent cloak self-pairs fall from 330 to 316 and cloak/jacket pairs from 90 to 86. Counts are BVH surface-polygon pairs, not penetration depth or a count of visible defects; the cloak has layers/seams that also need inspection.
+
+The separate 40-frame mixed motion compares matching head, torso and upper-arm transforms: cloak self-pair counts are lower at all 40 integer and 39 half frames, with the integer peak 352 to 340. Cloak/jacket integer peak changes 120 to 105, but one integer sample worsens; cloak/skirt also worsens at one integer sample. Nine sampled lowering poses include one worse cloak/jacket and one worse cloak/skirt sample; the nine wrist samples have no worse checked pair counts. Hair/cloak contacts remain during mixed motion and hair/head attachment-area pairs remain. Only those diagnostic motions/times and listed object pairs were tested. Reports, screenshots, editable motion demo and comparison scripts are in `artwork/draconia/review/collar_relax_*` and `artwork/draconia/scripts/`.
+
+The separate garment demo has skirt and cloak disk caches for frames 1–40. After reopening, sequential vs shuffled frame access and baked vs unbaked sequential playback matched exactly for the two garments in the recorded check. This validates cache reproducibility for this example, **not** quality of motion or general collision clearance. The candidate was also visually checked in selected frames of the mixed preview; all poses, back/inside surfaces and real animations require review.
+
+**Unfinished:** hundreds of detected cloak self-overlap pairs, collar and garment layer contacts, moving hair/cloak intersections, hair/head contact classification, realistic collision-aware hair, final cloak/skirt physics, animation-specific cache bakes and visual review, and Android integration/device testing. Existing spring motion is not real-time physics. A cache on one diagnostic action does not mean the asset has finished physics.
+
+## Rebuild and verify
+
+Run from the repository root. These two commands **overwrite** `Draconia_collar_relax_study.blend`; back up any edits first. The validation command reads the prior and new neutral scenes and writes the report.
+
+```sh
+blender -b --threads 2 --disable-autoexec --python-exit-code 1 --python artwork/draconia/scripts/build_collar_relax_study.py
+blender -b --threads 2 --disable-autoexec --python-exit-code 1 --python artwork/draconia/scripts/check_collar_relax_study.py
+```
+
+Generate an editable mixed-motion demo and compare 40 integer frames and 39 half frames with the preceding checkpoint:
+
+```sh
+blender -b --threads 2 --disable-autoexec --python-exit-code 1 --python artwork/draconia/scripts/check_spring_mixed.py -- artwork/draconia/Draconia_collar_relax_study.blend /tmp/draconia-mixed
+blender -b --threads 2 --disable-autoexec --python-exit-code 1 --python artwork/draconia/scripts/compare_garment_motion.py -- artwork/draconia/review/hair_vector_mixed/mixed_motion_demo.blend /tmp/draconia-mixed/mixed_motion_demo.blend /tmp/draconia-mixed/whole.json
+blender -b --threads 2 --disable-autoexec --python-exit-code 1 --python artwork/draconia/scripts/compare_garment_motion.py -- artwork/draconia/review/hair_vector_mixed/mixed_motion_demo.blend /tmp/draconia-mixed/mixed_motion_demo.blend /tmp/draconia-mixed/half.json half
+```
+
+Use a **new** output path to bake; the bake tool refuses to overwrite a scene or cache directory. It saves the skirt first, then the cloak; changing the animation or cloth settings requires a new bake.
+
+```sh
+blender -b --threads 2 --disable-autoexec --python-exit-code 1 --python artwork/draconia/scripts/bake_garment_demo.py -- /tmp/draconia-mixed/mixed_motion_demo.blend /tmp/my-new-bake/mixed_cloth.blend 1 40
+blender -b --threads 2 --disable-autoexec --python-exit-code 1 --python artwork/draconia/scripts/check_garment_bake.py -- /tmp/draconia-mixed/mixed_motion_demo.blend /tmp/my-new-bake/mixed_cloth.blend /tmp/my-new-bake/validation.json 40
+```
+
+`check_arm_lowering.py` and `check_wrist_bending.py` accept a scene path and output directory after `--`, work with either legacy hair cloth or this spring rig, and sample nine frames with sequential garment simulation. The test animations are diagnostic, and these scripts do not bake hair springs. `compare_garment_motion.py` compares only its listed pairs and requires matching animation transforms. The more extensive context, exact older results and limitations are retained in the asset README.
+
+## Suggested next work
+
+1. Investigate cloak self-intersections in neutral around shoulders, sleeve interiors, collar, lining and seams, distinguishing intended connected/layered surfaces from visible clipping. Examine actual rendered frames and topology, not only pair totals. Avoid broad smoothing: a smaller relaxation hid the tie, and stronger passes flipped or collapsed faces in probes.
+2. Develop localized, symmetric geometry/weight or collision-proxy changes in a **new** scene. Compare rest geometry, full mixed motion, half frames, arm lowering and wrist bending against the prior scene; inspect the tie and front, side, rear and inside. Keep candidate and prior files intact, and report regressions.
+3. Address remaining hair collisions with real collision-aware behavior or well-tested animation-specific corrective work; review the 21 hair/head attachment pairs before changing the hairline. Validate cloth simulation, cache portability, warm-up and chosen real motions. Do not describe any of this as finished until verified.
+4. Keep the handoff and asset README current with the actual best candidate, how to reproduce it, tests and unresolved issues. Commit and push the editable files, external cache directories when used, scripts, reports and previews to the project branch so another person can recover the work.
