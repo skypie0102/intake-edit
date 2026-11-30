@@ -159,3 +159,7 @@ Correction: an earlier note said the tie disappeared in the 0.05 collar trial. P
 ## Cloak back-seam UV study — 2026-11-30
 
 A separate [back-seam UV study](../artwork/draconia/README.md) darkens the narrow green line exposed by the manifold cloak experiment by remapping 16 center-back faces to the existing dark cloak texture. Neutral mesh and rig data match the prior manifold scene, and evaluated vertex positions match over a 40-frame mixed motion. Front/angled sample renders match pixel-for-pixel; small portions of the inside seam also change color and need review. The editable scene, samples, scripts, reports and a 40-frame cloth cache are preserved. This is an experimental appearance improvement, not collision response or finished physics.
+
+## Head-aware hair shoulder corrective — 2026-11-30
+
+A separate [head-aware shoulder corrective](../artwork/draconia/README.md) preserves the neutral pose while reducing the tested mixed-motion hair/cloak peak from 55 to 4 polygon pairs at sampled whole and half frames. An expanded static arm/head grid found no increase in the checked hair pair counts, but substantial extreme-pose overlaps remain. The scene, helper-driver tests, poses, demos and a separate 40-frame garment cache are saved. The pose driver is not collision response; hair and garment physics and Android/runtime validation remain unfinished.

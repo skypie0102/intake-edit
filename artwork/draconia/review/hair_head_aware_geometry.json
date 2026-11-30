@@ -1,0 +1,22 @@
+{
+  "neutral_coordinate_error": 0.0,
+  "driver_samples": {
+    "0.0": 0.0,
+    "0.25": 1.7053022947736973e-13,
+    "0.375": 0.5000003576278687,
+    "0.5": 1.0,
+    "-0.5": 0.0,
+    "quaternion_0.375": 0.5000003576278687,
+    "arm_0.5_head_0.0": 1.0,
+    "arm_0.5_head_-0.3": 0.8333333134651184,
+    "arm_0.5_head_-0.16": 0.9166666865348816,
+    "arm_0.8_head_0.0": 0.8333333134651184,
+    "arm_0.0_head_0.0": 0.0,
+    "quaternion_arm_0.5_head_-0.16": 0.9166662693023682
+  },
+  "full_corrective_min_face_area_ratio": 0.6010345742217356,
+  "full_corrective_median_face_area_ratio": 1.0,
+  "full_corrective_flipped_faces": [],
+  "full_corrective_small_faces": [],
+  "full_corrective_self_pairs": 0
+}

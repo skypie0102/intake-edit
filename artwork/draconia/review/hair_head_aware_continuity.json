@@ -1,0 +1,18 @@
+{
+  "sweeps": {
+    "arm": {
+      "samples": 201,
+      "max_adjacent_key_change": 0.02998414635658264,
+      "min": 0.0,
+      "max": 1.0
+    },
+    "head": {
+      "samples": 121,
+      "max_adjacent_key_change": 0.007802367210388184,
+      "min": 0.8333333134651184,
+      "max": 1.0
+    }
+  },
+  "expected_formula_checked": true,
+  "note": "Smooth driver values do not establish collision-free motion."
+}
