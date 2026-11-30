@@ -119,3 +119,9 @@ Head-turn and nod tests revealed that the prior closed-mesh hair cloth visibly b
 ## Spring-baked hair motion study — 2026-11-30
 
 A separate [spring-baked hair candidate](../artwork/draconia/README.md) replaces cloth on the copied hair mesh with three weighted bones and a reproducible damped angular-lag bake. Turn and nod demos, a rear-view animated preview, tests and scripts are preserved. The sampled motion shows more follow-through than the near-rigid clearance study without the earlier visible breakup, but hair/cloak and hair/head overlaps remain and the spring has no collision response. It requires rebaking per animation and does not complete cloth physics or production validation. Prior scenes are unchanged.
+
+## Hair rest-clearance study — 2026-11-30
+
+A separate [hair rest-clearance scene](../artwork/draconia/README.md) adjusts the lower rear hair and left fringe. Its rest-pose check finds no hair/cloak polygon pairs, and two 45-frame head-motion comparisons report fewer such pairs at every sampled integer frame than the prior spring demo. Moving-pose and hair/head overlaps remain, and the spring has no collision response. The earlier spring rig, editable demos, tests, and sources remain preserved; physics is still unfinished.
+
+A separate sampled collision-guard probe is preserved but not adopted: stricter choices suppressed motion and made the control curves abrupt, while the smoother choice reduced contact counts in only one of 45 turn-test frames. The remaining rest hair/head pairs are concentrated around the forehead and temple and require visual/topology review; their count alone does not identify whether they are visible defects or intended hairline attachment.

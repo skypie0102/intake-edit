@@ -1,0 +1,72 @@
+{
+  "1": {
+    "hair_cloak_pairs": 0,
+    "hair_head_pairs": 21,
+    "hair_self_pairs": 0,
+    "first_triangle_flipped": 0,
+    "first_triangle_under_quarter_area": 0,
+    "secondary_mean": 1.3663929744358481e-09,
+    "secondary_max": 2.9802322387695312e-08,
+    "secondary_over_1cm": 0
+  },
+  "10": {
+    "hair_cloak_pairs": 29,
+    "hair_head_pairs": 21,
+    "hair_self_pairs": 0,
+    "first_triangle_flipped": 0,
+    "first_triangle_under_quarter_area": 0,
+    "secondary_mean": 0.0032899782367604613,
+    "secondary_max": 0.021256041536919713,
+    "secondary_over_1cm": 53
+  },
+  "15": {
+    "hair_cloak_pairs": 48,
+    "hair_head_pairs": 21,
+    "hair_self_pairs": 0,
+    "first_triangle_flipped": 0,
+    "first_triangle_under_quarter_area": 0,
+    "secondary_mean": 0.0023567079887801385,
+    "secondary_max": 0.015226360910353494,
+    "secondary_over_1cm": 40
+  },
+  "20": {
+    "hair_cloak_pairs": 25,
+    "hair_head_pairs": 21,
+    "hair_self_pairs": 0,
+    "first_triangle_flipped": 0,
+    "first_triangle_under_quarter_area": 0,
+    "secondary_mean": 0.002412963416710907,
+    "secondary_max": 0.015589776327601465,
+    "secondary_over_1cm": 40
+  },
+  "30": {
+    "hair_cloak_pairs": 33,
+    "hair_head_pairs": 21,
+    "hair_self_pairs": 0,
+    "first_triangle_flipped": 0,
+    "first_triangle_under_quarter_area": 0,
+    "secondary_mean": 0.003873363177773934,
+    "secondary_max": 0.0250252598527248,
+    "secondary_over_1cm": 54
+  },
+  "40": {
+    "hair_cloak_pairs": 0,
+    "hair_head_pairs": 21,
+    "hair_self_pairs": 0,
+    "first_triangle_flipped": 0,
+    "first_triangle_under_quarter_area": 0,
+    "secondary_mean": 0.0025775749303950323,
+    "secondary_max": 0.016653312464922833,
+    "secondary_over_1cm": 43
+  },
+  "45": {
+    "hair_cloak_pairs": 0,
+    "hair_head_pairs": 21,
+    "hair_self_pairs": 0,
+    "first_triangle_flipped": 0,
+    "first_triangle_under_quarter_area": 0,
+    "secondary_mean": 0.001766585219777462,
+    "secondary_max": 0.011413640357557809,
+    "secondary_over_1cm": 8
+  }
+}

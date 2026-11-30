@@ -1,0 +1,552 @@
+{
+  "frames": 45,
+  "hair_cloak_before_max": 72,
+  "hair_cloak_after_max": 48,
+  "hair_cloak_frames_improved": 45,
+  "hair_cloak_frames_equal": 0,
+  "hair_cloak_frames_worse": 0,
+  "before": [
+    {
+      "frame": 1,
+      "hair_cloak": 34,
+      "hair_head": 21,
+      "hair_self": 0
+    },
+    {
+      "frame": 2,
+      "hair_cloak": 32,
+      "hair_head": 21,
+      "hair_self": 0
+    },
+    {
+      "frame": 3,
+      "hair_cloak": 29,
+      "hair_head": 21,
+      "hair_self": 0
+    },
+    {
+      "frame": 4,
+      "hair_cloak": 29,
+      "hair_head": 21,
+      "hair_self": 0
+    },
+    {
+      "frame": 5,
+      "hair_cloak": 36,
+      "hair_head": 21,
+      "hair_self": 0
+    },
+    {
+      "frame": 6,
+      "hair_cloak": 41,
+      "hair_head": 21,
+      "hair_self": 0
+    },
+    {
+      "frame": 7,
+      "hair_cloak": 38,
+      "hair_head": 21,
+      "hair_self": 0
+    },
+    {
+      "frame": 8,
+      "hair_cloak": 44,
+      "hair_head": 21,
+      "hair_self": 0
+    },
+    {
+      "frame": 9,
+      "hair_cloak": 44,
+      "hair_head": 21,
+      "hair_self": 0
+    },
+    {
+      "frame": 10,
+      "hair_cloak": 46,
+      "hair_head": 21,
+      "hair_self": 0
+    },
+    {
+      "frame": 11,
+      "hair_cloak": 50,
+      "hair_head": 21,
+      "hair_self": 0
+    },
+    {
+      "frame": 12,
+      "hair_cloak": 56,
+      "hair_head": 21,
+      "hair_self": 0
+    },
+    {
+      "frame": 13,
+      "hair_cloak": 58,
+      "hair_head": 21,
+      "hair_self": 0
+    },
+    {
+      "frame": 14,
+      "hair_cloak": 60,
+      "hair_head": 21,
+      "hair_self": 0
+    },
+    {
+      "frame": 15,
+      "hair_cloak": 64,
+      "hair_head": 21,
+      "hair_self": 0
+    },
+    {
+      "frame": 16,
+      "hair_cloak": 62,
+      "hair_head": 21,
+      "hair_self": 0
+    },
+    {
+      "frame": 17,
+      "hair_cloak": 54,
+      "hair_head": 21,
+      "hair_self": 0
+    },
+    {
+      "frame": 18,
+      "hair_cloak": 54,
+      "hair_head": 21,
+      "hair_self": 0
+    },
+    {
+      "frame": 19,
+      "hair_cloak": 48,
+      "hair_head": 21,
+      "hair_self": 0
+    },
+    {
+      "frame": 20,
+      "hair_cloak": 46,
+      "hair_head": 21,
+      "hair_self": 0
+    },
+    {
+      "frame": 21,
+      "hair_cloak": 46,
+      "hair_head": 21,
+      "hair_self": 0
+    },
+    {
+      "frame": 22,
+      "hair_cloak": 37,
+      "hair_head": 21,
+      "hair_self": 0
+    },
+    {
+      "frame": 23,
+      "hair_cloak": 27,
+      "hair_head": 21,
+      "hair_self": 0
+    },
+    {
+      "frame": 24,
+      "hair_cloak": 40,
+      "hair_head": 21,
+      "hair_self": 0
+    },
+    {
+      "frame": 25,
+      "hair_cloak": 46,
+      "hair_head": 21,
+      "hair_self": 0
+    },
+    {
+      "frame": 26,
+      "hair_cloak": 49,
+      "hair_head": 21,
+      "hair_self": 0
+    },
+    {
+      "frame": 27,
+      "hair_cloak": 63,
+      "hair_head": 21,
+      "hair_self": 0
+    },
+    {
+      "frame": 28,
+      "hair_cloak": 67,
+      "hair_head": 21,
+      "hair_self": 0
+    },
+    {
+      "frame": 29,
+      "hair_cloak": 69,
+      "hair_head": 21,
+      "hair_self": 0
+    },
+    {
+      "frame": 30,
+      "hair_cloak": 72,
+      "hair_head": 21,
+      "hair_self": 0
+    },
+    {
+      "frame": 31,
+      "hair_cloak": 72,
+      "hair_head": 21,
+      "hair_self": 0
+    },
+    {
+      "frame": 32,
+      "hair_cloak": 69,
+      "hair_head": 21,
+      "hair_self": 0
+    },
+    {
+      "frame": 33,
+      "hair_cloak": 69,
+      "hair_head": 21,
+      "hair_self": 0
+    },
+    {
+      "frame": 34,
+      "hair_cloak": 67,
+      "hair_head": 21,
+      "hair_self": 0
+    },
+    {
+      "frame": 35,
+      "hair_cloak": 67,
+      "hair_head": 21,
+      "hair_self": 0
+    },
+    {
+      "frame": 36,
+      "hair_cloak": 64,
+      "hair_head": 21,
+      "hair_self": 0
+    },
+    {
+      "frame": 37,
+      "hair_cloak": 58,
+      "hair_head": 21,
+      "hair_self": 0
+    },
+    {
+      "frame": 38,
+      "hair_cloak": 55,
+      "hair_head": 21,
+      "hair_self": 0
+    },
+    {
+      "frame": 39,
+      "hair_cloak": 47,
+      "hair_head": 21,
+      "hair_self": 0
+    },
+    {
+      "frame": 40,
+      "hair_cloak": 46,
+      "hair_head": 21,
+      "hair_self": 0
+    },
+    {
+      "frame": 41,
+      "hair_cloak": 42,
+      "hair_head": 21,
+      "hair_self": 0
+    },
+    {
+      "frame": 42,
+      "hair_cloak": 40,
+      "hair_head": 21,
+      "hair_self": 0
+    },
+    {
+      "frame": 43,
+      "hair_cloak": 40,
+      "hair_head": 21,
+      "hair_self": 0
+    },
+    {
+      "frame": 44,
+      "hair_cloak": 36,
+      "hair_head": 21,
+      "hair_self": 0
+    },
+    {
+      "frame": 45,
+      "hair_cloak": 34,
+      "hair_head": 21,
+      "hair_self": 0
+    }
+  ],
+  "after": [
+    {
+      "frame": 1,
+      "hair_cloak": 0,
+      "hair_head": 21,
+      "hair_self": 0
+    },
+    {
+      "frame": 2,
+      "hair_cloak": 0,
+      "hair_head": 21,
+      "hair_self": 0
+    },
+    {
+      "frame": 3,
+      "hair_cloak": 0,
+      "hair_head": 21,
+      "hair_self": 0
+    },
+    {
+      "frame": 4,
+      "hair_cloak": 0,
+      "hair_head": 21,
+      "hair_self": 0
+    },
+    {
+      "frame": 5,
+      "hair_cloak": 7,
+      "hair_head": 21,
+      "hair_self": 0
+    },
+    {
+      "frame": 6,
+      "hair_cloak": 13,
+      "hair_head": 21,
+      "hair_self": 0
+    },
+    {
+      "frame": 7,
+      "hair_cloak": 15,
+      "hair_head": 21,
+      "hair_self": 0
+    },
+    {
+      "frame": 8,
+      "hair_cloak": 23,
+      "hair_head": 21,
+      "hair_self": 0
+    },
+    {
+      "frame": 9,
+      "hair_cloak": 27,
+      "hair_head": 21,
+      "hair_self": 0
+    },
+    {
+      "frame": 10,
+      "hair_cloak": 29,
+      "hair_head": 21,
+      "hair_self": 0
+    },
+    {
+      "frame": 11,
+      "hair_cloak": 38,
+      "hair_head": 21,
+      "hair_self": 0
+    },
+    {
+      "frame": 12,
+      "hair_cloak": 38,
+      "hair_head": 21,
+      "hair_self": 0
+    },
+    {
+      "frame": 13,
+      "hair_cloak": 44,
+      "hair_head": 21,
+      "hair_self": 0
+    },
+    {
+      "frame": 14,
+      "hair_cloak": 48,
+      "hair_head": 21,
+      "hair_self": 0
+    },
+    {
+      "frame": 15,
+      "hair_cloak": 48,
+      "hair_head": 21,
+      "hair_self": 0
+    },
+    {
+      "frame": 16,
+      "hair_cloak": 48,
+      "hair_head": 21,
+      "hair_self": 0
+    },
+    {
+      "frame": 17,
+      "hair_cloak": 39,
+      "hair_head": 21,
+      "hair_self": 0
+    },
+    {
+      "frame": 18,
+      "hair_cloak": 37,
+      "hair_head": 21,
+      "hair_self": 0
+    },
+    {
+      "frame": 19,
+      "hair_cloak": 31,
+      "hair_head": 21,
+      "hair_self": 0
+    },
+    {
+      "frame": 20,
+      "hair_cloak": 25,
+      "hair_head": 21,
+      "hair_self": 0
+    },
+    {
+      "frame": 21,
+      "hair_cloak": 19,
+      "hair_head": 21,
+      "hair_self": 0
+    },
+    {
+      "frame": 22,
+      "hair_cloak": 9,
+      "hair_head": 21,
+      "hair_self": 0
+    },
+    {
+      "frame": 23,
+      "hair_cloak": 0,
+      "hair_head": 21,
+      "hair_self": 0
+    },
+    {
+      "frame": 24,
+      "hair_cloak": 0,
+      "hair_head": 21,
+      "hair_self": 0
+    },
+    {
+      "frame": 25,
+      "hair_cloak": 0,
+      "hair_head": 21,
+      "hair_self": 0
+    },
+    {
+      "frame": 26,
+      "hair_cloak": 8,
+      "hair_head": 21,
+      "hair_self": 0
+    },
+    {
+      "frame": 27,
+      "hair_cloak": 18,
+      "hair_head": 21,
+      "hair_self": 0
+    },
+    {
+      "frame": 28,
+      "hair_cloak": 23,
+      "hair_head": 21,
+      "hair_self": 0
+    },
+    {
+      "frame": 29,
+      "hair_cloak": 31,
+      "hair_head": 21,
+      "hair_self": 0
+    },
+    {
+      "frame": 30,
+      "hair_cloak": 33,
+      "hair_head": 21,
+      "hair_self": 0
+    },
+    {
+      "frame": 31,
+      "hair_cloak": 33,
+      "hair_head": 21,
+      "hair_self": 0
+    },
+    {
+      "frame": 32,
+      "hair_cloak": 33,
+      "hair_head": 21,
+      "hair_self": 0
+    },
+    {
+      "frame": 33,
+      "hair_cloak": 31,
+      "hair_head": 21,
+      "hair_self": 0
+    },
+    {
+      "frame": 34,
+      "hair_cloak": 27,
+      "hair_head": 21,
+      "hair_self": 0
+    },
+    {
+      "frame": 35,
+      "hair_cloak": 16,
+      "hair_head": 21,
+      "hair_self": 0
+    },
+    {
+      "frame": 36,
+      "hair_cloak": 14,
+      "hair_head": 21,
+      "hair_self": 0
+    },
+    {
+      "frame": 37,
+      "hair_cloak": 8,
+      "hair_head": 21,
+      "hair_self": 0
+    },
+    {
+      "frame": 38,
+      "hair_cloak": 4,
+      "hair_head": 21,
+      "hair_self": 0
+    },
+    {
+      "frame": 39,
+      "hair_cloak": 0,
+      "hair_head": 21,
+      "hair_self": 0
+    },
+    {
+      "frame": 40,
+      "hair_cloak": 0,
+      "hair_head": 21,
+      "hair_self": 0
+    },
+    {
+      "frame": 41,
+      "hair_cloak": 0,
+      "hair_head": 21,
+      "hair_self": 0
+    },
+    {
+      "frame": 42,
+      "hair_cloak": 0,
+      "hair_head": 21,
+      "hair_self": 0
+    },
+    {
+      "frame": 43,
+      "hair_cloak": 0,
+      "hair_head": 21,
+      "hair_self": 0
+    },
+    {
+      "frame": 44,
+      "hair_cloak": 0,
+      "hair_head": 21,
+      "hair_self": 0
+    },
+    {
+      "frame": 45,
+      "hair_cloak": 0,
+      "hair_head": 21,
+      "hair_self": 0
+    }
+  ]
+}

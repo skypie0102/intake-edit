@@ -1,0 +1,72 @@
+{
+  "1": {
+    "hair_cloak_pairs": 0,
+    "hair_head_pairs": 21,
+    "hair_self_pairs": 0,
+    "first_triangle_flipped": 0,
+    "first_triangle_under_quarter_area": 0,
+    "secondary_mean": 1.3663929744358481e-09,
+    "secondary_max": 2.9802322387695312e-08,
+    "secondary_over_1cm": 0
+  },
+  "10": {
+    "hair_cloak_pairs": 0,
+    "hair_head_pairs": 21,
+    "hair_self_pairs": 0,
+    "first_triangle_flipped": 0,
+    "first_triangle_under_quarter_area": 0,
+    "secondary_mean": 0.004434269390673249,
+    "secondary_max": 0.03467811941458738,
+    "secondary_over_1cm": 51
+  },
+  "15": {
+    "hair_cloak_pairs": 11,
+    "hair_head_pairs": 21,
+    "hair_self_pairs": 0,
+    "first_triangle_flipped": 0,
+    "first_triangle_under_quarter_area": 0,
+    "secondary_mean": 0.0031761094331521278,
+    "secondary_max": 0.024838783688833257,
+    "secondary_over_1cm": 40
+  },
+  "20": {
+    "hair_cloak_pairs": 0,
+    "hair_head_pairs": 21,
+    "hair_self_pairs": 0,
+    "first_triangle_flipped": 0,
+    "first_triangle_under_quarter_area": 0,
+    "secondary_mean": 0.0032750531608754544,
+    "secondary_max": 0.025619728249018533,
+    "secondary_over_1cm": 40
+  },
+  "30": {
+    "hair_cloak_pairs": 24,
+    "hair_head_pairs": 21,
+    "hair_self_pairs": 0,
+    "first_triangle_flipped": 0,
+    "first_triangle_under_quarter_area": 0,
+    "secondary_mean": 0.005251825014999713,
+    "secondary_max": 0.0410816087928478,
+    "secondary_over_1cm": 54
+  },
+  "40": {
+    "hair_cloak_pairs": 5,
+    "hair_head_pairs": 21,
+    "hair_self_pairs": 0,
+    "first_triangle_flipped": 0,
+    "first_triangle_under_quarter_area": 0,
+    "secondary_mean": 0.0035206104207290852,
+    "secondary_max": 0.027547486159792058,
+    "secondary_over_1cm": 42
+  },
+  "45": {
+    "hair_cloak_pairs": 0,
+    "hair_head_pairs": 21,
+    "hair_self_pairs": 0,
+    "first_triangle_flipped": 0,
+    "first_triangle_under_quarter_area": 0,
+    "secondary_mean": 0.0024123569929364454,
+    "secondary_max": 0.018875710470292222,
+    "secondary_over_1cm": 34
+  }
+}
