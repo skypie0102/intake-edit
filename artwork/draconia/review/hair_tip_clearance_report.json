@@ -1,0 +1,25 @@
+{
+  "hair_polygons": 315,
+  "min_face_area_ratio": 0.8924451248293505,
+  "median_face_area_ratio": 1.0,
+  "max_face_area_ratio": 1.2205749811504927,
+  "flipped_faces": [],
+  "faces_below_quarter_area": [],
+  "hair_cloak_pairs": 0,
+  "hair_head_pairs": 21,
+  "hair_head_contact_centroid_bounds": {
+    "x": [
+      -0.015257705003023148,
+      0.36869001388549805
+    ],
+    "y": [
+      -0.42853280901908875,
+      -0.18263080716133118
+    ],
+    "z": [
+      1.8126003742218018,
+      2.115407943725586
+    ]
+  },
+  "hair_self_pairs": 0
+}
