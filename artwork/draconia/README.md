@@ -147,3 +147,26 @@ The test runs a small head/torso action sequentially and records seven frames ac
 In the sampled turn, maximum hair/cloak pair counts were 507 for the previous scene and 78 for clearance; in the nod, 516 and 87. The clearance scene still reports 21 hair/head pairs in these frames and up to two non-adjacent hair self-overlap pairs during the nod. In the turn test its maximum simulated displacement from the armature-only reference is approximately 0.0005 scene units, indicating almost rigid hair. A mixed body-motion check is in `review/hair_clearance_mixed`. Reports and rear/angled renders for each baseline, stability and clearance test are preserved in the `review/hair_turn_*` and `review/hair_nod_*` folders. They do not establish natural follow-through, an exhaustive collision-free range, or a usable final cloth bake.
 
 `probes/hair_clearance_loose` records a less-pinned trial and its head-turn report; `scripts/build_hair_loose_probe.py` rebuilds it. Its visible deformation and self-overlaps make it a rejected experiment. A more suitable approach may require separating the sculpted hair into animatable sections or creating a well-fitted simulation proxy, followed by manual visual and collision review across real animations. **Hair, cloak and skirt physics are not finished**, no final animation cache is baked, and app/device validation remains outstanding.
+
+## Spring-baked hair motion study — 2026-11-30
+
+`Draconia_hair_spring_rig.blend` is an **experimental alternative** to the closed-mesh hair cloth. It starts from the preserved hair-clearance scene, removes cloth from the hair in this copy, and adds three weighted lower-hair bones under the head. A damped angular spring tracks head rotation and bakes the resulting lag into those bones. The cloak and skirt keep their existing experimental cloth modifiers. The rig source is neutral and has no baked motion by itself; the turn and nod demo scenes under `review/hair_spring_turn` and `review/hair_spring_nod` contain the diagnostic actions and baked hair keys. The [rear-view turn preview](review/hair_spring_turn/hair_turn_preview.webp) is a 45-frame diagnostic, not a seamless production loop.
+
+To rebuild the neutral rig (overwrites its named output; back up edits first) and verify the neutral hair, limb symmetry, face drivers, and packed textures:
+
+```sh
+blender -b --disable-autoexec --python-exit-code 1 --python artwork/draconia/scripts/build_hair_spring_rig.py
+blender -b --disable-autoexec --python-exit-code 1 --python artwork/draconia/scripts/check_spring_rig.py
+```
+
+To rebake the turn demo into a **separate** file:
+
+```sh
+blender -b --disable-autoexec --python-exit-code 1 --threads 2 --python artwork/draconia/scripts/bake_hair_springs.py -- artwork/draconia/review/hair_spring_turn/hair_motion_demo.blend /tmp/draconia-hair-rebaked.blend 1 45
+```
+
+For a real animation, use a copy of a scene containing the spring rig and existing head/torso animation, specify its frame range and a different output file, and include a suitable pre-roll so the spring can settle. The bake replaces hair-tip **quaternion rotation keys inside that range**. It preserves quaternion keys outside the range and unrelated animation; it refuses hair-tip Euler or axis-angle rotation keys rather than silently replacing them. A re-bake comparison and a check with extra outside-range and location keys passed. The spring samples head rotation, not translational inertia; it is not real-time and must be baked again after animation changes. It does not solve collisions or guarantee a smooth cyclic loop.
+
+`check_hair_springs.py` generated the turn and nod demo files and seven sampled reports per 45-frame motion; `check_spring_mixed.py` tested a separate 40-frame body/arm action. These checks include the same non-adjacent self-overlap and approximate first-triangle orientation/area diagnostics as the hair-clearance study. In the sampled turn, the spring study had a maximum simulated hair displacement of about 0.025 Blender units from its armature-only reference, compared with about 0.0005 units in the near-rigid clearance study. The sampled turn and nod reported no non-adjacent hair self-overlaps or first-triangle flips, while hair/cloak and hair/head intersections remained. Scene units are not calibrated to physical measurements; sampled pair counts do not prove visible or collision-free motion. The demo preview was rendered sequentially with `render_hair_spring_preview.py` and ffmpeg. All results and comparison views remain in `review/hair_spring_*`.
+
+This is a candidate for visual and animation review, **not finished physics**. The spring has no collision response, the sculpted hair and cloak still overlap, and the test range is limited. The spring should not be treated as a substitute for resolving those intersections, evaluating real animation poses, baking/validating cloak and skirt cloth, or testing the eventual app and device integration. Earlier cloth studies and source files remain intact.
