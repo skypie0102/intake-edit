@@ -1,0 +1,577 @@
+{
+  "cloak_self_contact_locations": {
+    "1": {
+      "nonadjacent_self_pairs": 330,
+      "opposing_normals": 116,
+      "top_centroid_zones": [
+        {
+          "position": [
+            -0.4,
+            0.0,
+            1.2
+          ],
+          "pairs": 23
+        },
+        {
+          "position": [
+            0.4,
+            0.0,
+            1.2
+          ],
+          "pairs": 23
+        },
+        {
+          "position": [
+            -0.7,
+            0.0,
+            1.4
+          ],
+          "pairs": 22
+        },
+        {
+          "position": [
+            0.7,
+            0.0,
+            1.4
+          ],
+          "pairs": 22
+        },
+        {
+          "position": [
+            -0.7,
+            0.1,
+            1.3
+          ],
+          "pairs": 13
+        },
+        {
+          "position": [
+            0.7,
+            0.1,
+            1.3
+          ],
+          "pairs": 13
+        },
+        {
+          "position": [
+            -0.4,
+            -0.1,
+            1.2
+          ],
+          "pairs": 9
+        },
+        {
+          "position": [
+            0.4,
+            -0.1,
+            1.2
+          ],
+          "pairs": 9
+        },
+        {
+          "position": [
+            -0.1,
+            0.0,
+            1.4
+          ],
+          "pairs": 8
+        },
+        {
+          "position": [
+            -0.6,
+            -0.1,
+            1.3
+          ],
+          "pairs": 8
+        },
+        {
+          "position": [
+            -0.3,
+            -0.1,
+            1.2
+          ],
+          "pairs": 8
+        },
+        {
+          "position": [
+            0.1,
+            0.0,
+            1.4
+          ],
+          "pairs": 8
+        }
+      ]
+    },
+    "10": {
+      "nonadjacent_self_pairs": 325,
+      "opposing_normals": 116,
+      "top_centroid_zones": [
+        {
+          "position": [
+            0.6,
+            0.2,
+            1.4
+          ],
+          "pairs": 27
+        },
+        {
+          "position": [
+            -0.7,
+            -0.1,
+            1.3
+          ],
+          "pairs": 22
+        },
+        {
+          "position": [
+            0.4,
+            0.0,
+            1.2
+          ],
+          "pairs": 20
+        },
+        {
+          "position": [
+            -0.6,
+            -0.2,
+            1.3
+          ],
+          "pairs": 18
+        },
+        {
+          "position": [
+            -0.4,
+            0.0,
+            1.2
+          ],
+          "pairs": 18
+        },
+        {
+          "position": [
+            -0.5,
+            -0.1,
+            1.2
+          ],
+          "pairs": 14
+        },
+        {
+          "position": [
+            0.6,
+            0.1,
+            1.3
+          ],
+          "pairs": 13
+        },
+        {
+          "position": [
+            -0.3,
+            -0.1,
+            1.2
+          ],
+          "pairs": 12
+        },
+        {
+          "position": [
+            0.4,
+            0.1,
+            1.2
+          ],
+          "pairs": 12
+        },
+        {
+          "position": [
+            0.3,
+            0.1,
+            1.2
+          ],
+          "pairs": 10
+        },
+        {
+          "position": [
+            0.3,
+            -0.0,
+            1.2
+          ],
+          "pairs": 9
+        },
+        {
+          "position": [
+            -0.6,
+            -0.2,
+            1.2
+          ],
+          "pairs": 8
+        }
+      ]
+    },
+    "20": {
+      "nonadjacent_self_pairs": 352,
+      "opposing_normals": 133,
+      "top_centroid_zones": [
+        {
+          "position": [
+            -0.6,
+            -0.3,
+            1.3
+          ],
+          "pairs": 22
+        },
+        {
+          "position": [
+            0.4,
+            0.1,
+            1.2
+          ],
+          "pairs": 22
+        },
+        {
+          "position": [
+            -0.4,
+            -0.1,
+            1.1
+          ],
+          "pairs": 20
+        },
+        {
+          "position": [
+            -0.3,
+            -0.1,
+            1.2
+          ],
+          "pairs": 19
+        },
+        {
+          "position": [
+            -0.5,
+            -0.2,
+            1.2
+          ],
+          "pairs": 19
+        },
+        {
+          "position": [
+            0.4,
+            0.3,
+            1.4
+          ],
+          "pairs": 13
+        },
+        {
+          "position": [
+            0.4,
+            0.0,
+            1.2
+          ],
+          "pairs": 13
+        },
+        {
+          "position": [
+            -0.5,
+            -0.3,
+            1.3
+          ],
+          "pairs": 12
+        },
+        {
+          "position": [
+            -0.6,
+            -0.2,
+            1.2
+          ],
+          "pairs": 12
+        },
+        {
+          "position": [
+            -0.4,
+            0.0,
+            1.2
+          ],
+          "pairs": 12
+        },
+        {
+          "position": [
+            0.5,
+            0.3,
+            1.4
+          ],
+          "pairs": 12
+        },
+        {
+          "position": [
+            0.3,
+            0.1,
+            1.2
+          ],
+          "pairs": 11
+        }
+      ]
+    },
+    "30": {
+      "nonadjacent_self_pairs": 329,
+      "opposing_normals": 117,
+      "top_centroid_zones": [
+        {
+          "position": [
+            0.6,
+            0.2,
+            1.4
+          ],
+          "pairs": 29
+        },
+        {
+          "position": [
+            -0.6,
+            -0.2,
+            1.3
+          ],
+          "pairs": 26
+        },
+        {
+          "position": [
+            -0.7,
+            -0.1,
+            1.3
+          ],
+          "pairs": 22
+        },
+        {
+          "position": [
+            -0.4,
+            0.0,
+            1.2
+          ],
+          "pairs": 19
+        },
+        {
+          "position": [
+            0.4,
+            -0.0,
+            1.2
+          ],
+          "pairs": 19
+        },
+        {
+          "position": [
+            -0.5,
+            -0.1,
+            1.2
+          ],
+          "pairs": 14
+        },
+        {
+          "position": [
+            -0.3,
+            -0.1,
+            1.2
+          ],
+          "pairs": 13
+        },
+        {
+          "position": [
+            0.4,
+            0.1,
+            1.2
+          ],
+          "pairs": 13
+        },
+        {
+          "position": [
+            0.6,
+            0.1,
+            1.3
+          ],
+          "pairs": 12
+        },
+        {
+          "position": [
+            0.3,
+            0.1,
+            1.2
+          ],
+          "pairs": 10
+        },
+        {
+          "position": [
+            0.3,
+            0.0,
+            1.2
+          ],
+          "pairs": 9
+        },
+        {
+          "position": [
+            0.5,
+            0.2,
+            1.3
+          ],
+          "pairs": 9
+        }
+      ]
+    },
+    "40": {
+      "nonadjacent_self_pairs": 322,
+      "opposing_normals": 117,
+      "top_centroid_zones": [
+        {
+          "position": [
+            -0.4,
+            0.0,
+            1.2
+          ],
+          "pairs": 23
+        },
+        {
+          "position": [
+            0.4,
+            0.0,
+            1.2
+          ],
+          "pairs": 23
+        },
+        {
+          "position": [
+            -0.7,
+            0.0,
+            1.4
+          ],
+          "pairs": 22
+        },
+        {
+          "position": [
+            0.7,
+            0.0,
+            1.4
+          ],
+          "pairs": 22
+        },
+        {
+          "position": [
+            -0.7,
+            0.1,
+            1.3
+          ],
+          "pairs": 13
+        },
+        {
+          "position": [
+            0.7,
+            0.1,
+            1.3
+          ],
+          "pairs": 13
+        },
+        {
+          "position": [
+            -0.4,
+            -0.1,
+            1.2
+          ],
+          "pairs": 9
+        },
+        {
+          "position": [
+            0.4,
+            -0.1,
+            1.2
+          ],
+          "pairs": 9
+        },
+        {
+          "position": [
+            -0.1,
+            0.0,
+            1.4
+          ],
+          "pairs": 8
+        },
+        {
+          "position": [
+            -0.6,
+            -0.1,
+            1.3
+          ],
+          "pairs": 8
+        },
+        {
+          "position": [
+            -0.3,
+            -0.1,
+            1.2
+          ],
+          "pairs": 8
+        },
+        {
+          "position": [
+            0.1,
+            0.0,
+            1.4
+          ],
+          "pairs": 8
+        }
+      ]
+    }
+  },
+  "cloth_vs_rig_only_displacement": {
+    "1": {
+      "Cloak": {
+        "max": 0.0,
+        "mean": 0.0,
+        "over_0_01": 0
+      },
+      "Skirt": {
+        "max": 0.0,
+        "mean": 0.0,
+        "over_0_01": 0
+      }
+    },
+    "10": {
+      "Cloak": {
+        "max": 0.07031259013127139,
+        "mean": 0.004219161737139163,
+        "over_0_01": 134
+      },
+      "Skirt": {
+        "max": 0.02585929923548921,
+        "mean": 0.006578125267709108,
+        "over_0_01": 15
+      }
+    },
+    "20": {
+      "Cloak": {
+        "max": 0.18734564689479452,
+        "mean": 0.008552262346247614,
+        "over_0_01": 166
+      },
+      "Skirt": {
+        "max": 0.027555802026960202,
+        "mean": 0.007492690260708121,
+        "over_0_01": 24
+      }
+    },
+    "30": {
+      "Cloak": {
+        "max": 0.13307253984848777,
+        "mean": 0.005197767569299124,
+        "over_0_01": 144
+      },
+      "Skirt": {
+        "max": 0.02346950958454864,
+        "mean": 0.007009220344998537,
+        "over_0_01": 23
+      }
+    },
+    "40": {
+      "Cloak": {
+        "max": 0.07372362652981819,
+        "mean": 0.003206058828696032,
+        "over_0_01": 113
+      },
+      "Skirt": {
+        "max": 0.025161855211689444,
+        "mean": 0.008126267893437088,
+        "over_0_01": 35
+      }
+    }
+  },
+  "note": "Self pairs can include intentional layers or seams. Displacement uses scene units; sample-only diagnostics do not determine visible defects."
+}

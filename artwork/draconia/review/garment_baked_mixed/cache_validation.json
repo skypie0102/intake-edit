@@ -1,0 +1,1057 @@
+{
+  "frames": 40,
+  "random_access_max_vertex_error": {
+    "Cloak": 0.0,
+    "Skirt": 0.0
+  },
+  "unbaked_sequential_vs_baked_max_vertex_error": {
+    "Cloak": 0.0,
+    "Skirt": 0.0
+  },
+  "sampled_frame_contacts": {
+    "1": {
+      "Cloak / Skirt": 9,
+      "Cloak / Jacket": 90,
+      "Cloak / Jacket Hands": 8,
+      "Cloak / Arms": 0,
+      "Cloak / Legs": 0,
+      "Skirt / Legs": 0,
+      "Hair / Cloak": 0,
+      "Cloak nonadjacent self": 330,
+      "Skirt nonadjacent self": 0
+    },
+    "2": {
+      "Cloak / Skirt": 0,
+      "Cloak / Jacket": 90,
+      "Cloak / Jacket Hands": 8,
+      "Cloak / Arms": 0,
+      "Cloak / Legs": 0,
+      "Skirt / Legs": 0,
+      "Hair / Cloak": 0,
+      "Cloak nonadjacent self": 327,
+      "Skirt nonadjacent self": 0
+    },
+    "3": {
+      "Cloak / Skirt": 0,
+      "Cloak / Jacket": 90,
+      "Cloak / Jacket Hands": 8,
+      "Cloak / Arms": 0,
+      "Cloak / Legs": 0,
+      "Skirt / Legs": 0,
+      "Hair / Cloak": 0,
+      "Cloak nonadjacent self": 320,
+      "Skirt nonadjacent self": 0
+    },
+    "4": {
+      "Cloak / Skirt": 0,
+      "Cloak / Jacket": 91,
+      "Cloak / Jacket Hands": 8,
+      "Cloak / Arms": 0,
+      "Cloak / Legs": 0,
+      "Skirt / Legs": 0,
+      "Hair / Cloak": 0,
+      "Cloak nonadjacent self": 319,
+      "Skirt nonadjacent self": 0
+    },
+    "5": {
+      "Cloak / Skirt": 0,
+      "Cloak / Jacket": 93,
+      "Cloak / Jacket Hands": 4,
+      "Cloak / Arms": 0,
+      "Cloak / Legs": 0,
+      "Skirt / Legs": 0,
+      "Hair / Cloak": 0,
+      "Cloak nonadjacent self": 320,
+      "Skirt nonadjacent self": 0
+    },
+    "6": {
+      "Cloak / Skirt": 0,
+      "Cloak / Jacket": 91,
+      "Cloak / Jacket Hands": 4,
+      "Cloak / Arms": 0,
+      "Cloak / Legs": 0,
+      "Skirt / Legs": 0,
+      "Hair / Cloak": 0,
+      "Cloak nonadjacent self": 320,
+      "Skirt nonadjacent self": 0
+    },
+    "7": {
+      "Cloak / Skirt": 2,
+      "Cloak / Jacket": 91,
+      "Cloak / Jacket Hands": 6,
+      "Cloak / Arms": 0,
+      "Cloak / Legs": 0,
+      "Skirt / Legs": 0,
+      "Hair / Cloak": 0,
+      "Cloak nonadjacent self": 325,
+      "Skirt nonadjacent self": 0
+    },
+    "8": {
+      "Cloak / Skirt": 2,
+      "Cloak / Jacket": 96,
+      "Cloak / Jacket Hands": 6,
+      "Cloak / Arms": 0,
+      "Cloak / Legs": 0,
+      "Skirt / Legs": 0,
+      "Hair / Cloak": 0,
+      "Cloak nonadjacent self": 329,
+      "Skirt nonadjacent self": 0
+    },
+    "9": {
+      "Cloak / Skirt": 2,
+      "Cloak / Jacket": 96,
+      "Cloak / Jacket Hands": 6,
+      "Cloak / Arms": 0,
+      "Cloak / Legs": 0,
+      "Skirt / Legs": 0,
+      "Hair / Cloak": 0,
+      "Cloak nonadjacent self": 334,
+      "Skirt nonadjacent self": 0
+    },
+    "10": {
+      "Cloak / Skirt": 2,
+      "Cloak / Jacket": 97,
+      "Cloak / Jacket Hands": 6,
+      "Cloak / Arms": 0,
+      "Cloak / Legs": 0,
+      "Skirt / Legs": 0,
+      "Hair / Cloak": 0,
+      "Cloak nonadjacent self": 325,
+      "Skirt nonadjacent self": 0
+    },
+    "11": {
+      "Cloak / Skirt": 2,
+      "Cloak / Jacket": 102,
+      "Cloak / Jacket Hands": 6,
+      "Cloak / Arms": 0,
+      "Cloak / Legs": 0,
+      "Skirt / Legs": 0,
+      "Hair / Cloak": 8,
+      "Cloak nonadjacent self": 323,
+      "Skirt nonadjacent self": 0
+    },
+    "12": {
+      "Cloak / Skirt": 4,
+      "Cloak / Jacket": 102,
+      "Cloak / Jacket Hands": 6,
+      "Cloak / Arms": 0,
+      "Cloak / Legs": 0,
+      "Skirt / Legs": 0,
+      "Hair / Cloak": 30,
+      "Cloak nonadjacent self": 320,
+      "Skirt nonadjacent self": 0
+    },
+    "13": {
+      "Cloak / Skirt": 4,
+      "Cloak / Jacket": 106,
+      "Cloak / Jacket Hands": 2,
+      "Cloak / Arms": 0,
+      "Cloak / Legs": 0,
+      "Skirt / Legs": 0,
+      "Hair / Cloak": 49,
+      "Cloak nonadjacent self": 323,
+      "Skirt nonadjacent self": 0
+    },
+    "14": {
+      "Cloak / Skirt": 4,
+      "Cloak / Jacket": 105,
+      "Cloak / Jacket Hands": 2,
+      "Cloak / Arms": 0,
+      "Cloak / Legs": 0,
+      "Skirt / Legs": 0,
+      "Hair / Cloak": 52,
+      "Cloak nonadjacent self": 334,
+      "Skirt nonadjacent self": 0
+    },
+    "15": {
+      "Cloak / Skirt": 6,
+      "Cloak / Jacket": 105,
+      "Cloak / Jacket Hands": 2,
+      "Cloak / Arms": 0,
+      "Cloak / Legs": 0,
+      "Skirt / Legs": 0,
+      "Hair / Cloak": 42,
+      "Cloak nonadjacent self": 351,
+      "Skirt nonadjacent self": 0
+    },
+    "16": {
+      "Cloak / Skirt": 6,
+      "Cloak / Jacket": 112,
+      "Cloak / Jacket Hands": 2,
+      "Cloak / Arms": 0,
+      "Cloak / Legs": 0,
+      "Skirt / Legs": 0,
+      "Hair / Cloak": 10,
+      "Cloak nonadjacent self": 348,
+      "Skirt nonadjacent self": 0
+    },
+    "17": {
+      "Cloak / Skirt": 6,
+      "Cloak / Jacket": 116,
+      "Cloak / Jacket Hands": 3,
+      "Cloak / Arms": 0,
+      "Cloak / Legs": 0,
+      "Skirt / Legs": 0,
+      "Hair / Cloak": 0,
+      "Cloak nonadjacent self": 350,
+      "Skirt nonadjacent self": 0
+    },
+    "18": {
+      "Cloak / Skirt": 6,
+      "Cloak / Jacket": 120,
+      "Cloak / Jacket Hands": 3,
+      "Cloak / Arms": 0,
+      "Cloak / Legs": 0,
+      "Skirt / Legs": 0,
+      "Hair / Cloak": 4,
+      "Cloak nonadjacent self": 347,
+      "Skirt nonadjacent self": 0
+    },
+    "19": {
+      "Cloak / Skirt": 6,
+      "Cloak / Jacket": 120,
+      "Cloak / Jacket Hands": 3,
+      "Cloak / Arms": 0,
+      "Cloak / Legs": 0,
+      "Skirt / Legs": 0,
+      "Hair / Cloak": 14,
+      "Cloak nonadjacent self": 350,
+      "Skirt nonadjacent self": 0
+    },
+    "20": {
+      "Cloak / Skirt": 6,
+      "Cloak / Jacket": 118,
+      "Cloak / Jacket Hands": 3,
+      "Cloak / Arms": 0,
+      "Cloak / Legs": 0,
+      "Skirt / Legs": 0,
+      "Hair / Cloak": 22,
+      "Cloak nonadjacent self": 352,
+      "Skirt nonadjacent self": 0
+    },
+    "21": {
+      "Cloak / Skirt": 6,
+      "Cloak / Jacket": 120,
+      "Cloak / Jacket Hands": 3,
+      "Cloak / Arms": 0,
+      "Cloak / Legs": 0,
+      "Skirt / Legs": 0,
+      "Hair / Cloak": 14,
+      "Cloak nonadjacent self": 351,
+      "Skirt nonadjacent self": 0
+    },
+    "22": {
+      "Cloak / Skirt": 6,
+      "Cloak / Jacket": 120,
+      "Cloak / Jacket Hands": 3,
+      "Cloak / Arms": 0,
+      "Cloak / Legs": 0,
+      "Skirt / Legs": 0,
+      "Hair / Cloak": 4,
+      "Cloak nonadjacent self": 347,
+      "Skirt nonadjacent self": 0
+    },
+    "23": {
+      "Cloak / Skirt": 6,
+      "Cloak / Jacket": 116,
+      "Cloak / Jacket Hands": 3,
+      "Cloak / Arms": 0,
+      "Cloak / Legs": 0,
+      "Skirt / Legs": 0,
+      "Hair / Cloak": 0,
+      "Cloak nonadjacent self": 347,
+      "Skirt nonadjacent self": 0
+    },
+    "24": {
+      "Cloak / Skirt": 6,
+      "Cloak / Jacket": 112,
+      "Cloak / Jacket Hands": 3,
+      "Cloak / Arms": 0,
+      "Cloak / Legs": 0,
+      "Skirt / Legs": 0,
+      "Hair / Cloak": 6,
+      "Cloak nonadjacent self": 342,
+      "Skirt nonadjacent self": 0
+    },
+    "25": {
+      "Cloak / Skirt": 4,
+      "Cloak / Jacket": 111,
+      "Cloak / Jacket Hands": 2,
+      "Cloak / Arms": 0,
+      "Cloak / Legs": 0,
+      "Skirt / Legs": 0,
+      "Hair / Cloak": 34,
+      "Cloak nonadjacent self": 347,
+      "Skirt nonadjacent self": 0
+    },
+    "26": {
+      "Cloak / Skirt": 4,
+      "Cloak / Jacket": 105,
+      "Cloak / Jacket Hands": 2,
+      "Cloak / Arms": 0,
+      "Cloak / Legs": 0,
+      "Skirt / Legs": 0,
+      "Hair / Cloak": 55,
+      "Cloak nonadjacent self": 334,
+      "Skirt nonadjacent self": 0
+    },
+    "27": {
+      "Cloak / Skirt": 4,
+      "Cloak / Jacket": 106,
+      "Cloak / Jacket Hands": 2,
+      "Cloak / Arms": 0,
+      "Cloak / Legs": 0,
+      "Skirt / Legs": 0,
+      "Hair / Cloak": 50,
+      "Cloak nonadjacent self": 331,
+      "Skirt nonadjacent self": 0
+    },
+    "28": {
+      "Cloak / Skirt": 2,
+      "Cloak / Jacket": 106,
+      "Cloak / Jacket Hands": 6,
+      "Cloak / Arms": 0,
+      "Cloak / Legs": 0,
+      "Skirt / Legs": 0,
+      "Hair / Cloak": 32,
+      "Cloak nonadjacent self": 328,
+      "Skirt nonadjacent self": 0
+    },
+    "29": {
+      "Cloak / Skirt": 2,
+      "Cloak / Jacket": 102,
+      "Cloak / Jacket Hands": 6,
+      "Cloak / Arms": 0,
+      "Cloak / Legs": 0,
+      "Skirt / Legs": 0,
+      "Hair / Cloak": 10,
+      "Cloak nonadjacent self": 330,
+      "Skirt nonadjacent self": 0
+    },
+    "30": {
+      "Cloak / Skirt": 2,
+      "Cloak / Jacket": 97,
+      "Cloak / Jacket Hands": 6,
+      "Cloak / Arms": 0,
+      "Cloak / Legs": 0,
+      "Skirt / Legs": 0,
+      "Hair / Cloak": 0,
+      "Cloak nonadjacent self": 329,
+      "Skirt nonadjacent self": 0
+    },
+    "31": {
+      "Cloak / Skirt": 2,
+      "Cloak / Jacket": 94,
+      "Cloak / Jacket Hands": 6,
+      "Cloak / Arms": 0,
+      "Cloak / Legs": 0,
+      "Skirt / Legs": 0,
+      "Hair / Cloak": 0,
+      "Cloak nonadjacent self": 325,
+      "Skirt nonadjacent self": 0
+    },
+    "32": {
+      "Cloak / Skirt": 2,
+      "Cloak / Jacket": 97,
+      "Cloak / Jacket Hands": 6,
+      "Cloak / Arms": 0,
+      "Cloak / Legs": 0,
+      "Skirt / Legs": 0,
+      "Hair / Cloak": 0,
+      "Cloak nonadjacent self": 328,
+      "Skirt nonadjacent self": 0
+    },
+    "33": {
+      "Cloak / Skirt": 2,
+      "Cloak / Jacket": 91,
+      "Cloak / Jacket Hands": 6,
+      "Cloak / Arms": 0,
+      "Cloak / Legs": 0,
+      "Skirt / Legs": 0,
+      "Hair / Cloak": 0,
+      "Cloak nonadjacent self": 328,
+      "Skirt nonadjacent self": 0
+    },
+    "34": {
+      "Cloak / Skirt": 2,
+      "Cloak / Jacket": 91,
+      "Cloak / Jacket Hands": 6,
+      "Cloak / Arms": 0,
+      "Cloak / Legs": 0,
+      "Skirt / Legs": 0,
+      "Hair / Cloak": 0,
+      "Cloak nonadjacent self": 322,
+      "Skirt nonadjacent self": 0
+    },
+    "35": {
+      "Cloak / Skirt": 2,
+      "Cloak / Jacket": 91,
+      "Cloak / Jacket Hands": 4,
+      "Cloak / Arms": 0,
+      "Cloak / Legs": 0,
+      "Skirt / Legs": 0,
+      "Hair / Cloak": 0,
+      "Cloak nonadjacent self": 319,
+      "Skirt nonadjacent self": 0
+    },
+    "36": {
+      "Cloak / Skirt": 2,
+      "Cloak / Jacket": 91,
+      "Cloak / Jacket Hands": 8,
+      "Cloak / Arms": 0,
+      "Cloak / Legs": 0,
+      "Skirt / Legs": 0,
+      "Hair / Cloak": 0,
+      "Cloak nonadjacent self": 321,
+      "Skirt nonadjacent self": 0
+    },
+    "37": {
+      "Cloak / Skirt": 0,
+      "Cloak / Jacket": 93,
+      "Cloak / Jacket Hands": 8,
+      "Cloak / Arms": 0,
+      "Cloak / Legs": 0,
+      "Skirt / Legs": 0,
+      "Hair / Cloak": 0,
+      "Cloak nonadjacent self": 321,
+      "Skirt nonadjacent self": 0
+    },
+    "38": {
+      "Cloak / Skirt": 0,
+      "Cloak / Jacket": 90,
+      "Cloak / Jacket Hands": 8,
+      "Cloak / Arms": 0,
+      "Cloak / Legs": 0,
+      "Skirt / Legs": 0,
+      "Hair / Cloak": 0,
+      "Cloak nonadjacent self": 320,
+      "Skirt nonadjacent self": 0
+    },
+    "39": {
+      "Cloak / Skirt": 0,
+      "Cloak / Jacket": 90,
+      "Cloak / Jacket Hands": 8,
+      "Cloak / Arms": 0,
+      "Cloak / Legs": 0,
+      "Skirt / Legs": 0,
+      "Hair / Cloak": 0,
+      "Cloak nonadjacent self": 321,
+      "Skirt nonadjacent self": 0
+    },
+    "40": {
+      "Cloak / Skirt": 0,
+      "Cloak / Jacket": 90,
+      "Cloak / Jacket Hands": 8,
+      "Cloak / Arms": 0,
+      "Cloak / Legs": 0,
+      "Skirt / Legs": 0,
+      "Hair / Cloak": 0,
+      "Cloak nonadjacent self": 322,
+      "Skirt nonadjacent self": 0
+    }
+  },
+  "baseline_frame_contacts": {
+    "1": {
+      "Cloak / Skirt": 9,
+      "Cloak / Jacket": 90,
+      "Cloak / Jacket Hands": 8,
+      "Cloak / Arms": 0,
+      "Cloak / Legs": 0,
+      "Skirt / Legs": 0,
+      "Hair / Cloak": 0,
+      "Cloak nonadjacent self": 330,
+      "Skirt nonadjacent self": 0
+    },
+    "2": {
+      "Cloak / Skirt": 0,
+      "Cloak / Jacket": 90,
+      "Cloak / Jacket Hands": 8,
+      "Cloak / Arms": 0,
+      "Cloak / Legs": 0,
+      "Skirt / Legs": 0,
+      "Hair / Cloak": 0,
+      "Cloak nonadjacent self": 327,
+      "Skirt nonadjacent self": 0
+    },
+    "3": {
+      "Cloak / Skirt": 0,
+      "Cloak / Jacket": 90,
+      "Cloak / Jacket Hands": 8,
+      "Cloak / Arms": 0,
+      "Cloak / Legs": 0,
+      "Skirt / Legs": 0,
+      "Hair / Cloak": 0,
+      "Cloak nonadjacent self": 320,
+      "Skirt nonadjacent self": 0
+    },
+    "4": {
+      "Cloak / Skirt": 0,
+      "Cloak / Jacket": 91,
+      "Cloak / Jacket Hands": 8,
+      "Cloak / Arms": 0,
+      "Cloak / Legs": 0,
+      "Skirt / Legs": 0,
+      "Hair / Cloak": 0,
+      "Cloak nonadjacent self": 319,
+      "Skirt nonadjacent self": 0
+    },
+    "5": {
+      "Cloak / Skirt": 0,
+      "Cloak / Jacket": 93,
+      "Cloak / Jacket Hands": 4,
+      "Cloak / Arms": 0,
+      "Cloak / Legs": 0,
+      "Skirt / Legs": 0,
+      "Hair / Cloak": 0,
+      "Cloak nonadjacent self": 320,
+      "Skirt nonadjacent self": 0
+    },
+    "6": {
+      "Cloak / Skirt": 0,
+      "Cloak / Jacket": 91,
+      "Cloak / Jacket Hands": 4,
+      "Cloak / Arms": 0,
+      "Cloak / Legs": 0,
+      "Skirt / Legs": 0,
+      "Hair / Cloak": 0,
+      "Cloak nonadjacent self": 320,
+      "Skirt nonadjacent self": 0
+    },
+    "7": {
+      "Cloak / Skirt": 2,
+      "Cloak / Jacket": 91,
+      "Cloak / Jacket Hands": 6,
+      "Cloak / Arms": 0,
+      "Cloak / Legs": 0,
+      "Skirt / Legs": 0,
+      "Hair / Cloak": 0,
+      "Cloak nonadjacent self": 325,
+      "Skirt nonadjacent self": 0
+    },
+    "8": {
+      "Cloak / Skirt": 2,
+      "Cloak / Jacket": 96,
+      "Cloak / Jacket Hands": 6,
+      "Cloak / Arms": 0,
+      "Cloak / Legs": 0,
+      "Skirt / Legs": 0,
+      "Hair / Cloak": 0,
+      "Cloak nonadjacent self": 329,
+      "Skirt nonadjacent self": 0
+    },
+    "9": {
+      "Cloak / Skirt": 2,
+      "Cloak / Jacket": 96,
+      "Cloak / Jacket Hands": 6,
+      "Cloak / Arms": 0,
+      "Cloak / Legs": 0,
+      "Skirt / Legs": 0,
+      "Hair / Cloak": 0,
+      "Cloak nonadjacent self": 334,
+      "Skirt nonadjacent self": 0
+    },
+    "10": {
+      "Cloak / Skirt": 2,
+      "Cloak / Jacket": 97,
+      "Cloak / Jacket Hands": 6,
+      "Cloak / Arms": 0,
+      "Cloak / Legs": 0,
+      "Skirt / Legs": 0,
+      "Hair / Cloak": 0,
+      "Cloak nonadjacent self": 325,
+      "Skirt nonadjacent self": 0
+    },
+    "11": {
+      "Cloak / Skirt": 2,
+      "Cloak / Jacket": 102,
+      "Cloak / Jacket Hands": 6,
+      "Cloak / Arms": 0,
+      "Cloak / Legs": 0,
+      "Skirt / Legs": 0,
+      "Hair / Cloak": 8,
+      "Cloak nonadjacent self": 323,
+      "Skirt nonadjacent self": 0
+    },
+    "12": {
+      "Cloak / Skirt": 4,
+      "Cloak / Jacket": 102,
+      "Cloak / Jacket Hands": 6,
+      "Cloak / Arms": 0,
+      "Cloak / Legs": 0,
+      "Skirt / Legs": 0,
+      "Hair / Cloak": 30,
+      "Cloak nonadjacent self": 320,
+      "Skirt nonadjacent self": 0
+    },
+    "13": {
+      "Cloak / Skirt": 4,
+      "Cloak / Jacket": 106,
+      "Cloak / Jacket Hands": 2,
+      "Cloak / Arms": 0,
+      "Cloak / Legs": 0,
+      "Skirt / Legs": 0,
+      "Hair / Cloak": 49,
+      "Cloak nonadjacent self": 323,
+      "Skirt nonadjacent self": 0
+    },
+    "14": {
+      "Cloak / Skirt": 4,
+      "Cloak / Jacket": 105,
+      "Cloak / Jacket Hands": 2,
+      "Cloak / Arms": 0,
+      "Cloak / Legs": 0,
+      "Skirt / Legs": 0,
+      "Hair / Cloak": 52,
+      "Cloak nonadjacent self": 334,
+      "Skirt nonadjacent self": 0
+    },
+    "15": {
+      "Cloak / Skirt": 6,
+      "Cloak / Jacket": 105,
+      "Cloak / Jacket Hands": 2,
+      "Cloak / Arms": 0,
+      "Cloak / Legs": 0,
+      "Skirt / Legs": 0,
+      "Hair / Cloak": 42,
+      "Cloak nonadjacent self": 351,
+      "Skirt nonadjacent self": 0
+    },
+    "16": {
+      "Cloak / Skirt": 6,
+      "Cloak / Jacket": 112,
+      "Cloak / Jacket Hands": 2,
+      "Cloak / Arms": 0,
+      "Cloak / Legs": 0,
+      "Skirt / Legs": 0,
+      "Hair / Cloak": 10,
+      "Cloak nonadjacent self": 348,
+      "Skirt nonadjacent self": 0
+    },
+    "17": {
+      "Cloak / Skirt": 6,
+      "Cloak / Jacket": 116,
+      "Cloak / Jacket Hands": 3,
+      "Cloak / Arms": 0,
+      "Cloak / Legs": 0,
+      "Skirt / Legs": 0,
+      "Hair / Cloak": 0,
+      "Cloak nonadjacent self": 350,
+      "Skirt nonadjacent self": 0
+    },
+    "18": {
+      "Cloak / Skirt": 6,
+      "Cloak / Jacket": 120,
+      "Cloak / Jacket Hands": 3,
+      "Cloak / Arms": 0,
+      "Cloak / Legs": 0,
+      "Skirt / Legs": 0,
+      "Hair / Cloak": 4,
+      "Cloak nonadjacent self": 347,
+      "Skirt nonadjacent self": 0
+    },
+    "19": {
+      "Cloak / Skirt": 6,
+      "Cloak / Jacket": 120,
+      "Cloak / Jacket Hands": 3,
+      "Cloak / Arms": 0,
+      "Cloak / Legs": 0,
+      "Skirt / Legs": 0,
+      "Hair / Cloak": 14,
+      "Cloak nonadjacent self": 350,
+      "Skirt nonadjacent self": 0
+    },
+    "20": {
+      "Cloak / Skirt": 6,
+      "Cloak / Jacket": 118,
+      "Cloak / Jacket Hands": 3,
+      "Cloak / Arms": 0,
+      "Cloak / Legs": 0,
+      "Skirt / Legs": 0,
+      "Hair / Cloak": 22,
+      "Cloak nonadjacent self": 352,
+      "Skirt nonadjacent self": 0
+    },
+    "21": {
+      "Cloak / Skirt": 6,
+      "Cloak / Jacket": 120,
+      "Cloak / Jacket Hands": 3,
+      "Cloak / Arms": 0,
+      "Cloak / Legs": 0,
+      "Skirt / Legs": 0,
+      "Hair / Cloak": 14,
+      "Cloak nonadjacent self": 351,
+      "Skirt nonadjacent self": 0
+    },
+    "22": {
+      "Cloak / Skirt": 6,
+      "Cloak / Jacket": 120,
+      "Cloak / Jacket Hands": 3,
+      "Cloak / Arms": 0,
+      "Cloak / Legs": 0,
+      "Skirt / Legs": 0,
+      "Hair / Cloak": 4,
+      "Cloak nonadjacent self": 347,
+      "Skirt nonadjacent self": 0
+    },
+    "23": {
+      "Cloak / Skirt": 6,
+      "Cloak / Jacket": 116,
+      "Cloak / Jacket Hands": 3,
+      "Cloak / Arms": 0,
+      "Cloak / Legs": 0,
+      "Skirt / Legs": 0,
+      "Hair / Cloak": 0,
+      "Cloak nonadjacent self": 347,
+      "Skirt nonadjacent self": 0
+    },
+    "24": {
+      "Cloak / Skirt": 6,
+      "Cloak / Jacket": 112,
+      "Cloak / Jacket Hands": 3,
+      "Cloak / Arms": 0,
+      "Cloak / Legs": 0,
+      "Skirt / Legs": 0,
+      "Hair / Cloak": 6,
+      "Cloak nonadjacent self": 342,
+      "Skirt nonadjacent self": 0
+    },
+    "25": {
+      "Cloak / Skirt": 4,
+      "Cloak / Jacket": 111,
+      "Cloak / Jacket Hands": 2,
+      "Cloak / Arms": 0,
+      "Cloak / Legs": 0,
+      "Skirt / Legs": 0,
+      "Hair / Cloak": 34,
+      "Cloak nonadjacent self": 347,
+      "Skirt nonadjacent self": 0
+    },
+    "26": {
+      "Cloak / Skirt": 4,
+      "Cloak / Jacket": 105,
+      "Cloak / Jacket Hands": 2,
+      "Cloak / Arms": 0,
+      "Cloak / Legs": 0,
+      "Skirt / Legs": 0,
+      "Hair / Cloak": 55,
+      "Cloak nonadjacent self": 334,
+      "Skirt nonadjacent self": 0
+    },
+    "27": {
+      "Cloak / Skirt": 4,
+      "Cloak / Jacket": 106,
+      "Cloak / Jacket Hands": 2,
+      "Cloak / Arms": 0,
+      "Cloak / Legs": 0,
+      "Skirt / Legs": 0,
+      "Hair / Cloak": 50,
+      "Cloak nonadjacent self": 331,
+      "Skirt nonadjacent self": 0
+    },
+    "28": {
+      "Cloak / Skirt": 2,
+      "Cloak / Jacket": 106,
+      "Cloak / Jacket Hands": 6,
+      "Cloak / Arms": 0,
+      "Cloak / Legs": 0,
+      "Skirt / Legs": 0,
+      "Hair / Cloak": 32,
+      "Cloak nonadjacent self": 328,
+      "Skirt nonadjacent self": 0
+    },
+    "29": {
+      "Cloak / Skirt": 2,
+      "Cloak / Jacket": 102,
+      "Cloak / Jacket Hands": 6,
+      "Cloak / Arms": 0,
+      "Cloak / Legs": 0,
+      "Skirt / Legs": 0,
+      "Hair / Cloak": 10,
+      "Cloak nonadjacent self": 330,
+      "Skirt nonadjacent self": 0
+    },
+    "30": {
+      "Cloak / Skirt": 2,
+      "Cloak / Jacket": 97,
+      "Cloak / Jacket Hands": 6,
+      "Cloak / Arms": 0,
+      "Cloak / Legs": 0,
+      "Skirt / Legs": 0,
+      "Hair / Cloak": 0,
+      "Cloak nonadjacent self": 329,
+      "Skirt nonadjacent self": 0
+    },
+    "31": {
+      "Cloak / Skirt": 2,
+      "Cloak / Jacket": 94,
+      "Cloak / Jacket Hands": 6,
+      "Cloak / Arms": 0,
+      "Cloak / Legs": 0,
+      "Skirt / Legs": 0,
+      "Hair / Cloak": 0,
+      "Cloak nonadjacent self": 325,
+      "Skirt nonadjacent self": 0
+    },
+    "32": {
+      "Cloak / Skirt": 2,
+      "Cloak / Jacket": 97,
+      "Cloak / Jacket Hands": 6,
+      "Cloak / Arms": 0,
+      "Cloak / Legs": 0,
+      "Skirt / Legs": 0,
+      "Hair / Cloak": 0,
+      "Cloak nonadjacent self": 328,
+      "Skirt nonadjacent self": 0
+    },
+    "33": {
+      "Cloak / Skirt": 2,
+      "Cloak / Jacket": 91,
+      "Cloak / Jacket Hands": 6,
+      "Cloak / Arms": 0,
+      "Cloak / Legs": 0,
+      "Skirt / Legs": 0,
+      "Hair / Cloak": 0,
+      "Cloak nonadjacent self": 328,
+      "Skirt nonadjacent self": 0
+    },
+    "34": {
+      "Cloak / Skirt": 2,
+      "Cloak / Jacket": 91,
+      "Cloak / Jacket Hands": 6,
+      "Cloak / Arms": 0,
+      "Cloak / Legs": 0,
+      "Skirt / Legs": 0,
+      "Hair / Cloak": 0,
+      "Cloak nonadjacent self": 322,
+      "Skirt nonadjacent self": 0
+    },
+    "35": {
+      "Cloak / Skirt": 2,
+      "Cloak / Jacket": 91,
+      "Cloak / Jacket Hands": 4,
+      "Cloak / Arms": 0,
+      "Cloak / Legs": 0,
+      "Skirt / Legs": 0,
+      "Hair / Cloak": 0,
+      "Cloak nonadjacent self": 319,
+      "Skirt nonadjacent self": 0
+    },
+    "36": {
+      "Cloak / Skirt": 2,
+      "Cloak / Jacket": 91,
+      "Cloak / Jacket Hands": 8,
+      "Cloak / Arms": 0,
+      "Cloak / Legs": 0,
+      "Skirt / Legs": 0,
+      "Hair / Cloak": 0,
+      "Cloak nonadjacent self": 321,
+      "Skirt nonadjacent self": 0
+    },
+    "37": {
+      "Cloak / Skirt": 0,
+      "Cloak / Jacket": 93,
+      "Cloak / Jacket Hands": 8,
+      "Cloak / Arms": 0,
+      "Cloak / Legs": 0,
+      "Skirt / Legs": 0,
+      "Hair / Cloak": 0,
+      "Cloak nonadjacent self": 321,
+      "Skirt nonadjacent self": 0
+    },
+    "38": {
+      "Cloak / Skirt": 0,
+      "Cloak / Jacket": 90,
+      "Cloak / Jacket Hands": 8,
+      "Cloak / Arms": 0,
+      "Cloak / Legs": 0,
+      "Skirt / Legs": 0,
+      "Hair / Cloak": 0,
+      "Cloak nonadjacent self": 320,
+      "Skirt nonadjacent self": 0
+    },
+    "39": {
+      "Cloak / Skirt": 0,
+      "Cloak / Jacket": 90,
+      "Cloak / Jacket Hands": 8,
+      "Cloak / Arms": 0,
+      "Cloak / Legs": 0,
+      "Skirt / Legs": 0,
+      "Hair / Cloak": 0,
+      "Cloak nonadjacent self": 321,
+      "Skirt nonadjacent self": 0
+    },
+    "40": {
+      "Cloak / Skirt": 0,
+      "Cloak / Jacket": 90,
+      "Cloak / Jacket Hands": 8,
+      "Cloak / Arms": 0,
+      "Cloak / Legs": 0,
+      "Skirt / Legs": 0,
+      "Hair / Cloak": 0,
+      "Cloak nonadjacent self": 322,
+      "Skirt nonadjacent self": 0
+    }
+  },
+  "sequential_vertex_errors": {
+    "1": {
+      "Cloak": 0.0,
+      "Skirt": 0.0
+    },
+    "2": {
+      "Cloak": 0.0,
+      "Skirt": 0.0
+    },
+    "3": {
+      "Cloak": 0.0,
+      "Skirt": 0.0
+    },
+    "4": {
+      "Cloak": 0.0,
+      "Skirt": 0.0
+    },
+    "5": {
+      "Cloak": 0.0,
+      "Skirt": 0.0
+    },
+    "6": {
+      "Cloak": 0.0,
+      "Skirt": 0.0
+    },
+    "7": {
+      "Cloak": 0.0,
+      "Skirt": 0.0
+    },
+    "8": {
+      "Cloak": 0.0,
+      "Skirt": 0.0
+    },
+    "9": {
+      "Cloak": 0.0,
+      "Skirt": 0.0
+    },
+    "10": {
+      "Cloak": 0.0,
+      "Skirt": 0.0
+    },
+    "11": {
+      "Cloak": 0.0,
+      "Skirt": 0.0
+    },
+    "12": {
+      "Cloak": 0.0,
+      "Skirt": 0.0
+    },
+    "13": {
+      "Cloak": 0.0,
+      "Skirt": 0.0
+    },
+    "14": {
+      "Cloak": 0.0,
+      "Skirt": 0.0
+    },
+    "15": {
+      "Cloak": 0.0,
+      "Skirt": 0.0
+    },
+    "16": {
+      "Cloak": 0.0,
+      "Skirt": 0.0
+    },
+    "17": {
+      "Cloak": 0.0,
+      "Skirt": 0.0
+    },
+    "18": {
+      "Cloak": 0.0,
+      "Skirt": 0.0
+    },
+    "19": {
+      "Cloak": 0.0,
+      "Skirt": 0.0
+    },
+    "20": {
+      "Cloak": 0.0,
+      "Skirt": 0.0
+    },
+    "21": {
+      "Cloak": 0.0,
+      "Skirt": 0.0
+    },
+    "22": {
+      "Cloak": 0.0,
+      "Skirt": 0.0
+    },
+    "23": {
+      "Cloak": 0.0,
+      "Skirt": 0.0
+    },
+    "24": {
+      "Cloak": 0.0,
+      "Skirt": 0.0
+    },
+    "25": {
+      "Cloak": 0.0,
+      "Skirt": 0.0
+    },
+    "26": {
+      "Cloak": 0.0,
+      "Skirt": 0.0
+    },
+    "27": {
+      "Cloak": 0.0,
+      "Skirt": 0.0
+    },
+    "28": {
+      "Cloak": 0.0,
+      "Skirt": 0.0
+    },
+    "29": {
+      "Cloak": 0.0,
+      "Skirt": 0.0
+    },
+    "30": {
+      "Cloak": 0.0,
+      "Skirt": 0.0
+    },
+    "31": {
+      "Cloak": 0.0,
+      "Skirt": 0.0
+    },
+    "32": {
+      "Cloak": 0.0,
+      "Skirt": 0.0
+    },
+    "33": {
+      "Cloak": 0.0,
+      "Skirt": 0.0
+    },
+    "34": {
+      "Cloak": 0.0,
+      "Skirt": 0.0
+    },
+    "35": {
+      "Cloak": 0.0,
+      "Skirt": 0.0
+    },
+    "36": {
+      "Cloak": 0.0,
+      "Skirt": 0.0
+    },
+    "37": {
+      "Cloak": 0.0,
+      "Skirt": 0.0
+    },
+    "38": {
+      "Cloak": 0.0,
+      "Skirt": 0.0
+    },
+    "39": {
+      "Cloak": 0.0,
+      "Skirt": 0.0
+    },
+    "40": {
+      "Cloak": 0.0,
+      "Skirt": 0.0
+    }
+  }
+}

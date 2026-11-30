@@ -137,3 +137,7 @@ A separate [hair pose-clearance scene](../artwork/draconia/README.md) adjusts ri
 ## Hair shoulder-corrective checkpoint — 2026-11-30
 
 A separate [pose-driven hair shoulder corrective](../artwork/draconia/README.md) preserves the neutral T-pose and improves the tested mixed arm motion: the measured hair/cloak pair peak drops from 77 to 55, and the hair/undersleeve peak from 36 to zero, at the sampled whole and half frames. The editable scene, motion demos, previews, scripts, and comparisons are retained. The adjustment is specific to the tested right-arm rotation; intersections still remain and hair motion has no collision response. Cloak and skirt cloth are unbaked, and physics remains unfinished.
+
+## Baked garment motion study — 2026-11-30
+
+A separate [40-frame skirt and cloak bake](../artwork/draconia/review/garment_baked_mixed/mixed_cloth.blend) and its external `blendcache_mixed_cloth` directory are preserved with reproducible bake and validation scripts. Both caches survived reopening and copying, and produced the same vertices in sequential and random frame access. The bake reproduces existing experimental behavior; it does not fix collisions. The cloak already has hundreds of detected non-adjacent self-overlap pairs near sleeves and shoulders, and hair/cloak intersections remain. Physics is not production-ready.
