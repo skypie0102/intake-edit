@@ -1,0 +1,3810 @@
+{
+  "source_blend_name": "mixed_cloth.blend",
+  "source_sha256": "09b2a80fdd2b872a1fef10ac30f04b858b67927190d3b8aac69f50d6888b31d5",
+  "output_blend_name": "mixed_cloth.blend",
+  "cache_directory": "blendcache_mixed_cloth",
+  "start": 1,
+  "end": 40,
+  "subdivisions": 4,
+  "levels": [
+    0.0,
+    0.02,
+    0.04,
+    0.06,
+    0.08,
+    0.1,
+    0.12,
+    0.14,
+    0.16,
+    0.18,
+    0.2
+  ],
+  "max_key_step_per_sample": 0.02,
+  "checked_pairs": [
+    "Cloak",
+    "Head",
+    "Jacket Hands",
+    "Arms",
+    "Jacket",
+    "Skirt",
+    "Neck",
+    "self"
+  ],
+  "baseline_max_hair_cloak_pairs": 4,
+  "after_max_hair_cloak_pairs": 0,
+  "samples_improved": 10,
+  "samples_equal": 147,
+  "max_correction_value": 0.02,
+  "max_adjacent_key_change": 0.02,
+  "samples": [
+    {
+      "time": 1.0,
+      "value": 0.0,
+      "before": {
+        "Cloak": 0,
+        "Head": 21,
+        "Jacket Hands": 0,
+        "Arms": 0,
+        "Jacket": 0,
+        "Skirt": 0,
+        "Neck": 0,
+        "self": 0
+      },
+      "after": {
+        "Cloak": 0,
+        "Head": 21,
+        "Jacket Hands": 0,
+        "Arms": 0,
+        "Jacket": 0,
+        "Skirt": 0,
+        "Neck": 0,
+        "self": 0
+      }
+    },
+    {
+      "time": 1.25,
+      "value": 0.0,
+      "before": {
+        "Cloak": 0,
+        "Head": 21,
+        "Jacket Hands": 0,
+        "Arms": 0,
+        "Jacket": 0,
+        "Skirt": 0,
+        "Neck": 0,
+        "self": 0
+      },
+      "after": {
+        "Cloak": 0,
+        "Head": 21,
+        "Jacket Hands": 0,
+        "Arms": 0,
+        "Jacket": 0,
+        "Skirt": 0,
+        "Neck": 0,
+        "self": 0
+      }
+    },
+    {
+      "time": 1.5,
+      "value": 0.0,
+      "before": {
+        "Cloak": 0,
+        "Head": 21,
+        "Jacket Hands": 0,
+        "Arms": 0,
+        "Jacket": 0,
+        "Skirt": 0,
+        "Neck": 0,
+        "self": 0
+      },
+      "after": {
+        "Cloak": 0,
+        "Head": 21,
+        "Jacket Hands": 0,
+        "Arms": 0,
+        "Jacket": 0,
+        "Skirt": 0,
+        "Neck": 0,
+        "self": 0
+      }
+    },
+    {
+      "time": 1.75,
+      "value": 0.0,
+      "before": {
+        "Cloak": 0,
+        "Head": 21,
+        "Jacket Hands": 0,
+        "Arms": 0,
+        "Jacket": 0,
+        "Skirt": 0,
+        "Neck": 0,
+        "self": 0
+      },
+      "after": {
+        "Cloak": 0,
+        "Head": 21,
+        "Jacket Hands": 0,
+        "Arms": 0,
+        "Jacket": 0,
+        "Skirt": 0,
+        "Neck": 0,
+        "self": 0
+      }
+    },
+    {
+      "time": 2.0,
+      "value": 0.0,
+      "before": {
+        "Cloak": 0,
+        "Head": 21,
+        "Jacket Hands": 0,
+        "Arms": 0,
+        "Jacket": 0,
+        "Skirt": 0,
+        "Neck": 0,
+        "self": 0
+      },
+      "after": {
+        "Cloak": 0,
+        "Head": 21,
+        "Jacket Hands": 0,
+        "Arms": 0,
+        "Jacket": 0,
+        "Skirt": 0,
+        "Neck": 0,
+        "self": 0
+      }
+    },
+    {
+      "time": 2.25,
+      "value": 0.0,
+      "before": {
+        "Cloak": 0,
+        "Head": 21,
+        "Jacket Hands": 0,
+        "Arms": 0,
+        "Jacket": 0,
+        "Skirt": 0,
+        "Neck": 0,
+        "self": 0
+      },
+      "after": {
+        "Cloak": 0,
+        "Head": 21,
+        "Jacket Hands": 0,
+        "Arms": 0,
+        "Jacket": 0,
+        "Skirt": 0,
+        "Neck": 0,
+        "self": 0
+      }
+    },
+    {
+      "time": 2.5,
+      "value": 0.0,
+      "before": {
+        "Cloak": 0,
+        "Head": 21,
+        "Jacket Hands": 0,
+        "Arms": 0,
+        "Jacket": 0,
+        "Skirt": 0,
+        "Neck": 0,
+        "self": 0
+      },
+      "after": {
+        "Cloak": 0,
+        "Head": 21,
+        "Jacket Hands": 0,
+        "Arms": 0,
+        "Jacket": 0,
+        "Skirt": 0,
+        "Neck": 0,
+        "self": 0
+      }
+    },
+    {
+      "time": 2.75,
+      "value": 0.0,
+      "before": {
+        "Cloak": 0,
+        "Head": 21,
+        "Jacket Hands": 0,
+        "Arms": 0,
+        "Jacket": 0,
+        "Skirt": 0,
+        "Neck": 0,
+        "self": 0
+      },
+      "after": {
+        "Cloak": 0,
+        "Head": 21,
+        "Jacket Hands": 0,
+        "Arms": 0,
+        "Jacket": 0,
+        "Skirt": 0,
+        "Neck": 0,
+        "self": 0
+      }
+    },
+    {
+      "time": 3.0,
+      "value": 0.0,
+      "before": {
+        "Cloak": 0,
+        "Head": 21,
+        "Jacket Hands": 0,
+        "Arms": 0,
+        "Jacket": 0,
+        "Skirt": 0,
+        "Neck": 0,
+        "self": 0
+      },
+      "after": {
+        "Cloak": 0,
+        "Head": 21,
+        "Jacket Hands": 0,
+        "Arms": 0,
+        "Jacket": 0,
+        "Skirt": 0,
+        "Neck": 0,
+        "self": 0
+      }
+    },
+    {
+      "time": 3.25,
+      "value": 0.0,
+      "before": {
+        "Cloak": 0,
+        "Head": 21,
+        "Jacket Hands": 0,
+        "Arms": 0,
+        "Jacket": 0,
+        "Skirt": 0,
+        "Neck": 0,
+        "self": 0
+      },
+      "after": {
+        "Cloak": 0,
+        "Head": 21,
+        "Jacket Hands": 0,
+        "Arms": 0,
+        "Jacket": 0,
+        "Skirt": 0,
+        "Neck": 0,
+        "self": 0
+      }
+    },
+    {
+      "time": 3.5,
+      "value": 0.0,
+      "before": {
+        "Cloak": 0,
+        "Head": 21,
+        "Jacket Hands": 0,
+        "Arms": 0,
+        "Jacket": 0,
+        "Skirt": 0,
+        "Neck": 0,
+        "self": 0
+      },
+      "after": {
+        "Cloak": 0,
+        "Head": 21,
+        "Jacket Hands": 0,
+        "Arms": 0,
+        "Jacket": 0,
+        "Skirt": 0,
+        "Neck": 0,
+        "self": 0
+      }
+    },
+    {
+      "time": 3.75,
+      "value": 0.0,
+      "before": {
+        "Cloak": 0,
+        "Head": 21,
+        "Jacket Hands": 0,
+        "Arms": 0,
+        "Jacket": 0,
+        "Skirt": 0,
+        "Neck": 0,
+        "self": 0
+      },
+      "after": {
+        "Cloak": 0,
+        "Head": 21,
+        "Jacket Hands": 0,
+        "Arms": 0,
+        "Jacket": 0,
+        "Skirt": 0,
+        "Neck": 0,
+        "self": 0
+      }
+    },
+    {
+      "time": 4.0,
+      "value": 0.0,
+      "before": {
+        "Cloak": 0,
+        "Head": 21,
+        "Jacket Hands": 0,
+        "Arms": 0,
+        "Jacket": 0,
+        "Skirt": 0,
+        "Neck": 0,
+        "self": 0
+      },
+      "after": {
+        "Cloak": 0,
+        "Head": 21,
+        "Jacket Hands": 0,
+        "Arms": 0,
+        "Jacket": 0,
+        "Skirt": 0,
+        "Neck": 0,
+        "self": 0
+      }
+    },
+    {
+      "time": 4.25,
+      "value": 0.0,
+      "before": {
+        "Cloak": 0,
+        "Head": 21,
+        "Jacket Hands": 0,
+        "Arms": 0,
+        "Jacket": 0,
+        "Skirt": 0,
+        "Neck": 0,
+        "self": 0
+      },
+      "after": {
+        "Cloak": 0,
+        "Head": 21,
+        "Jacket Hands": 0,
+        "Arms": 0,
+        "Jacket": 0,
+        "Skirt": 0,
+        "Neck": 0,
+        "self": 0
+      }
+    },
+    {
+      "time": 4.5,
+      "value": 0.0,
+      "before": {
+        "Cloak": 0,
+        "Head": 21,
+        "Jacket Hands": 0,
+        "Arms": 0,
+        "Jacket": 0,
+        "Skirt": 0,
+        "Neck": 0,
+        "self": 0
+      },
+      "after": {
+        "Cloak": 0,
+        "Head": 21,
+        "Jacket Hands": 0,
+        "Arms": 0,
+        "Jacket": 0,
+        "Skirt": 0,
+        "Neck": 0,
+        "self": 0
+      }
+    },
+    {
+      "time": 4.75,
+      "value": 0.0,
+      "before": {
+        "Cloak": 0,
+        "Head": 21,
+        "Jacket Hands": 0,
+        "Arms": 0,
+        "Jacket": 0,
+        "Skirt": 0,
+        "Neck": 0,
+        "self": 0
+      },
+      "after": {
+        "Cloak": 0,
+        "Head": 21,
+        "Jacket Hands": 0,
+        "Arms": 0,
+        "Jacket": 0,
+        "Skirt": 0,
+        "Neck": 0,
+        "self": 0
+      }
+    },
+    {
+      "time": 5.0,
+      "value": 0.0,
+      "before": {
+        "Cloak": 0,
+        "Head": 21,
+        "Jacket Hands": 0,
+        "Arms": 0,
+        "Jacket": 0,
+        "Skirt": 0,
+        "Neck": 0,
+        "self": 0
+      },
+      "after": {
+        "Cloak": 0,
+        "Head": 21,
+        "Jacket Hands": 0,
+        "Arms": 0,
+        "Jacket": 0,
+        "Skirt": 0,
+        "Neck": 0,
+        "self": 0
+      }
+    },
+    {
+      "time": 5.25,
+      "value": 0.0,
+      "before": {
+        "Cloak": 0,
+        "Head": 21,
+        "Jacket Hands": 0,
+        "Arms": 0,
+        "Jacket": 0,
+        "Skirt": 0,
+        "Neck": 0,
+        "self": 0
+      },
+      "after": {
+        "Cloak": 0,
+        "Head": 21,
+        "Jacket Hands": 0,
+        "Arms": 0,
+        "Jacket": 0,
+        "Skirt": 0,
+        "Neck": 0,
+        "self": 0
+      }
+    },
+    {
+      "time": 5.5,
+      "value": 0.0,
+      "before": {
+        "Cloak": 0,
+        "Head": 21,
+        "Jacket Hands": 0,
+        "Arms": 0,
+        "Jacket": 0,
+        "Skirt": 0,
+        "Neck": 0,
+        "self": 0
+      },
+      "after": {
+        "Cloak": 0,
+        "Head": 21,
+        "Jacket Hands": 0,
+        "Arms": 0,
+        "Jacket": 0,
+        "Skirt": 0,
+        "Neck": 0,
+        "self": 0
+      }
+    },
+    {
+      "time": 5.75,
+      "value": 0.0,
+      "before": {
+        "Cloak": 0,
+        "Head": 21,
+        "Jacket Hands": 0,
+        "Arms": 0,
+        "Jacket": 0,
+        "Skirt": 0,
+        "Neck": 0,
+        "self": 0
+      },
+      "after": {
+        "Cloak": 0,
+        "Head": 21,
+        "Jacket Hands": 0,
+        "Arms": 0,
+        "Jacket": 0,
+        "Skirt": 0,
+        "Neck": 0,
+        "self": 0
+      }
+    },
+    {
+      "time": 6.0,
+      "value": 0.0,
+      "before": {
+        "Cloak": 0,
+        "Head": 21,
+        "Jacket Hands": 0,
+        "Arms": 0,
+        "Jacket": 0,
+        "Skirt": 0,
+        "Neck": 0,
+        "self": 0
+      },
+      "after": {
+        "Cloak": 0,
+        "Head": 21,
+        "Jacket Hands": 0,
+        "Arms": 0,
+        "Jacket": 0,
+        "Skirt": 0,
+        "Neck": 0,
+        "self": 0
+      }
+    },
+    {
+      "time": 6.25,
+      "value": 0.0,
+      "before": {
+        "Cloak": 0,
+        "Head": 21,
+        "Jacket Hands": 0,
+        "Arms": 0,
+        "Jacket": 0,
+        "Skirt": 0,
+        "Neck": 0,
+        "self": 0
+      },
+      "after": {
+        "Cloak": 0,
+        "Head": 21,
+        "Jacket Hands": 0,
+        "Arms": 0,
+        "Jacket": 0,
+        "Skirt": 0,
+        "Neck": 0,
+        "self": 0
+      }
+    },
+    {
+      "time": 6.5,
+      "value": 0.0,
+      "before": {
+        "Cloak": 0,
+        "Head": 21,
+        "Jacket Hands": 0,
+        "Arms": 0,
+        "Jacket": 0,
+        "Skirt": 0,
+        "Neck": 0,
+        "self": 0
+      },
+      "after": {
+        "Cloak": 0,
+        "Head": 21,
+        "Jacket Hands": 0,
+        "Arms": 0,
+        "Jacket": 0,
+        "Skirt": 0,
+        "Neck": 0,
+        "self": 0
+      }
+    },
+    {
+      "time": 6.75,
+      "value": 0.0,
+      "before": {
+        "Cloak": 0,
+        "Head": 21,
+        "Jacket Hands": 0,
+        "Arms": 0,
+        "Jacket": 0,
+        "Skirt": 0,
+        "Neck": 0,
+        "self": 0
+      },
+      "after": {
+        "Cloak": 0,
+        "Head": 21,
+        "Jacket Hands": 0,
+        "Arms": 0,
+        "Jacket": 0,
+        "Skirt": 0,
+        "Neck": 0,
+        "self": 0
+      }
+    },
+    {
+      "time": 7.0,
+      "value": 0.0,
+      "before": {
+        "Cloak": 0,
+        "Head": 21,
+        "Jacket Hands": 0,
+        "Arms": 0,
+        "Jacket": 0,
+        "Skirt": 0,
+        "Neck": 0,
+        "self": 0
+      },
+      "after": {
+        "Cloak": 0,
+        "Head": 21,
+        "Jacket Hands": 0,
+        "Arms": 0,
+        "Jacket": 0,
+        "Skirt": 0,
+        "Neck": 0,
+        "self": 0
+      }
+    },
+    {
+      "time": 7.25,
+      "value": 0.0,
+      "before": {
+        "Cloak": 0,
+        "Head": 21,
+        "Jacket Hands": 0,
+        "Arms": 0,
+        "Jacket": 0,
+        "Skirt": 0,
+        "Neck": 0,
+        "self": 0
+      },
+      "after": {
+        "Cloak": 0,
+        "Head": 21,
+        "Jacket Hands": 0,
+        "Arms": 0,
+        "Jacket": 0,
+        "Skirt": 0,
+        "Neck": 0,
+        "self": 0
+      }
+    },
+    {
+      "time": 7.5,
+      "value": 0.0,
+      "before": {
+        "Cloak": 0,
+        "Head": 21,
+        "Jacket Hands": 0,
+        "Arms": 0,
+        "Jacket": 0,
+        "Skirt": 0,
+        "Neck": 0,
+        "self": 0
+      },
+      "after": {
+        "Cloak": 0,
+        "Head": 21,
+        "Jacket Hands": 0,
+        "Arms": 0,
+        "Jacket": 0,
+        "Skirt": 0,
+        "Neck": 0,
+        "self": 0
+      }
+    },
+    {
+      "time": 7.75,
+      "value": 0.0,
+      "before": {
+        "Cloak": 0,
+        "Head": 21,
+        "Jacket Hands": 0,
+        "Arms": 0,
+        "Jacket": 0,
+        "Skirt": 0,
+        "Neck": 0,
+        "self": 0
+      },
+      "after": {
+        "Cloak": 0,
+        "Head": 21,
+        "Jacket Hands": 0,
+        "Arms": 0,
+        "Jacket": 0,
+        "Skirt": 0,
+        "Neck": 0,
+        "self": 0
+      }
+    },
+    {
+      "time": 8.0,
+      "value": 0.0,
+      "before": {
+        "Cloak": 0,
+        "Head": 21,
+        "Jacket Hands": 0,
+        "Arms": 0,
+        "Jacket": 0,
+        "Skirt": 0,
+        "Neck": 0,
+        "self": 0
+      },
+      "after": {
+        "Cloak": 0,
+        "Head": 21,
+        "Jacket Hands": 0,
+        "Arms": 0,
+        "Jacket": 0,
+        "Skirt": 0,
+        "Neck": 0,
+        "self": 0
+      }
+    },
+    {
+      "time": 8.25,
+      "value": 0.0,
+      "before": {
+        "Cloak": 0,
+        "Head": 21,
+        "Jacket Hands": 0,
+        "Arms": 0,
+        "Jacket": 0,
+        "Skirt": 0,
+        "Neck": 0,
+        "self": 0
+      },
+      "after": {
+        "Cloak": 0,
+        "Head": 21,
+        "Jacket Hands": 0,
+        "Arms": 0,
+        "Jacket": 0,
+        "Skirt": 0,
+        "Neck": 0,
+        "self": 0
+      }
+    },
+    {
+      "time": 8.5,
+      "value": 0.0,
+      "before": {
+        "Cloak": 0,
+        "Head": 21,
+        "Jacket Hands": 0,
+        "Arms": 0,
+        "Jacket": 0,
+        "Skirt": 0,
+        "Neck": 0,
+        "self": 0
+      },
+      "after": {
+        "Cloak": 0,
+        "Head": 21,
+        "Jacket Hands": 0,
+        "Arms": 0,
+        "Jacket": 0,
+        "Skirt": 0,
+        "Neck": 0,
+        "self": 0
+      }
+    },
+    {
+      "time": 8.75,
+      "value": 0.0,
+      "before": {
+        "Cloak": 0,
+        "Head": 21,
+        "Jacket Hands": 0,
+        "Arms": 0,
+        "Jacket": 0,
+        "Skirt": 0,
+        "Neck": 0,
+        "self": 0
+      },
+      "after": {
+        "Cloak": 0,
+        "Head": 21,
+        "Jacket Hands": 0,
+        "Arms": 0,
+        "Jacket": 0,
+        "Skirt": 0,
+        "Neck": 0,
+        "self": 0
+      }
+    },
+    {
+      "time": 9.0,
+      "value": 0.0,
+      "before": {
+        "Cloak": 0,
+        "Head": 21,
+        "Jacket Hands": 0,
+        "Arms": 0,
+        "Jacket": 0,
+        "Skirt": 0,
+        "Neck": 0,
+        "self": 0
+      },
+      "after": {
+        "Cloak": 0,
+        "Head": 21,
+        "Jacket Hands": 0,
+        "Arms": 0,
+        "Jacket": 0,
+        "Skirt": 0,
+        "Neck": 0,
+        "self": 0
+      }
+    },
+    {
+      "time": 9.25,
+      "value": 0.0,
+      "before": {
+        "Cloak": 0,
+        "Head": 21,
+        "Jacket Hands": 0,
+        "Arms": 0,
+        "Jacket": 0,
+        "Skirt": 0,
+        "Neck": 0,
+        "self": 0
+      },
+      "after": {
+        "Cloak": 0,
+        "Head": 21,
+        "Jacket Hands": 0,
+        "Arms": 0,
+        "Jacket": 0,
+        "Skirt": 0,
+        "Neck": 0,
+        "self": 0
+      }
+    },
+    {
+      "time": 9.5,
+      "value": 0.0,
+      "before": {
+        "Cloak": 0,
+        "Head": 21,
+        "Jacket Hands": 0,
+        "Arms": 0,
+        "Jacket": 0,
+        "Skirt": 0,
+        "Neck": 0,
+        "self": 0
+      },
+      "after": {
+        "Cloak": 0,
+        "Head": 21,
+        "Jacket Hands": 0,
+        "Arms": 0,
+        "Jacket": 0,
+        "Skirt": 0,
+        "Neck": 0,
+        "self": 0
+      }
+    },
+    {
+      "time": 9.75,
+      "value": 0.0,
+      "before": {
+        "Cloak": 0,
+        "Head": 21,
+        "Jacket Hands": 0,
+        "Arms": 0,
+        "Jacket": 0,
+        "Skirt": 0,
+        "Neck": 0,
+        "self": 0
+      },
+      "after": {
+        "Cloak": 0,
+        "Head": 21,
+        "Jacket Hands": 0,
+        "Arms": 0,
+        "Jacket": 0,
+        "Skirt": 0,
+        "Neck": 0,
+        "self": 0
+      }
+    },
+    {
+      "time": 10.0,
+      "value": 0.0,
+      "before": {
+        "Cloak": 0,
+        "Head": 21,
+        "Jacket Hands": 0,
+        "Arms": 0,
+        "Jacket": 0,
+        "Skirt": 0,
+        "Neck": 0,
+        "self": 0
+      },
+      "after": {
+        "Cloak": 0,
+        "Head": 21,
+        "Jacket Hands": 0,
+        "Arms": 0,
+        "Jacket": 0,
+        "Skirt": 0,
+        "Neck": 0,
+        "self": 0
+      }
+    },
+    {
+      "time": 10.25,
+      "value": 0.0,
+      "before": {
+        "Cloak": 0,
+        "Head": 21,
+        "Jacket Hands": 0,
+        "Arms": 0,
+        "Jacket": 0,
+        "Skirt": 0,
+        "Neck": 0,
+        "self": 0
+      },
+      "after": {
+        "Cloak": 0,
+        "Head": 21,
+        "Jacket Hands": 0,
+        "Arms": 0,
+        "Jacket": 0,
+        "Skirt": 0,
+        "Neck": 0,
+        "self": 0
+      }
+    },
+    {
+      "time": 10.5,
+      "value": 0.0,
+      "before": {
+        "Cloak": 0,
+        "Head": 21,
+        "Jacket Hands": 0,
+        "Arms": 0,
+        "Jacket": 0,
+        "Skirt": 0,
+        "Neck": 0,
+        "self": 0
+      },
+      "after": {
+        "Cloak": 0,
+        "Head": 21,
+        "Jacket Hands": 0,
+        "Arms": 0,
+        "Jacket": 0,
+        "Skirt": 0,
+        "Neck": 0,
+        "self": 0
+      }
+    },
+    {
+      "time": 10.75,
+      "value": 0.02,
+      "before": {
+        "Cloak": 4,
+        "Head": 21,
+        "Jacket Hands": 0,
+        "Arms": 0,
+        "Jacket": 0,
+        "Skirt": 0,
+        "Neck": 0,
+        "self": 0
+      },
+      "after": {
+        "Cloak": 0,
+        "Head": 21,
+        "Jacket Hands": 0,
+        "Arms": 0,
+        "Jacket": 0,
+        "Skirt": 0,
+        "Neck": 0,
+        "self": 0
+      }
+    },
+    {
+      "time": 11.0,
+      "value": 0.02,
+      "before": {
+        "Cloak": 4,
+        "Head": 21,
+        "Jacket Hands": 0,
+        "Arms": 0,
+        "Jacket": 0,
+        "Skirt": 0,
+        "Neck": 0,
+        "self": 0
+      },
+      "after": {
+        "Cloak": 0,
+        "Head": 21,
+        "Jacket Hands": 0,
+        "Arms": 0,
+        "Jacket": 0,
+        "Skirt": 0,
+        "Neck": 0,
+        "self": 0
+      }
+    },
+    {
+      "time": 11.25,
+      "value": 0.02,
+      "before": {
+        "Cloak": 4,
+        "Head": 21,
+        "Jacket Hands": 0,
+        "Arms": 0,
+        "Jacket": 0,
+        "Skirt": 0,
+        "Neck": 0,
+        "self": 0
+      },
+      "after": {
+        "Cloak": 0,
+        "Head": 21,
+        "Jacket Hands": 0,
+        "Arms": 0,
+        "Jacket": 0,
+        "Skirt": 0,
+        "Neck": 0,
+        "self": 0
+      }
+    },
+    {
+      "time": 11.5,
+      "value": 0.02,
+      "before": {
+        "Cloak": 4,
+        "Head": 21,
+        "Jacket Hands": 0,
+        "Arms": 0,
+        "Jacket": 0,
+        "Skirt": 0,
+        "Neck": 0,
+        "self": 0
+      },
+      "after": {
+        "Cloak": 0,
+        "Head": 21,
+        "Jacket Hands": 0,
+        "Arms": 0,
+        "Jacket": 0,
+        "Skirt": 0,
+        "Neck": 0,
+        "self": 0
+      }
+    },
+    {
+      "time": 11.75,
+      "value": 0.02,
+      "before": {
+        "Cloak": 2,
+        "Head": 21,
+        "Jacket Hands": 0,
+        "Arms": 0,
+        "Jacket": 0,
+        "Skirt": 0,
+        "Neck": 0,
+        "self": 0
+      },
+      "after": {
+        "Cloak": 0,
+        "Head": 21,
+        "Jacket Hands": 0,
+        "Arms": 0,
+        "Jacket": 0,
+        "Skirt": 0,
+        "Neck": 0,
+        "self": 0
+      }
+    },
+    {
+      "time": 12.0,
+      "value": 0.02,
+      "before": {
+        "Cloak": 0,
+        "Head": 21,
+        "Jacket Hands": 0,
+        "Arms": 0,
+        "Jacket": 0,
+        "Skirt": 0,
+        "Neck": 0,
+        "self": 0
+      },
+      "after": {
+        "Cloak": 0,
+        "Head": 21,
+        "Jacket Hands": 0,
+        "Arms": 0,
+        "Jacket": 0,
+        "Skirt": 0,
+        "Neck": 0,
+        "self": 0
+      }
+    },
+    {
+      "time": 12.25,
+      "value": 0.02,
+      "before": {
+        "Cloak": 0,
+        "Head": 21,
+        "Jacket Hands": 0,
+        "Arms": 0,
+        "Jacket": 0,
+        "Skirt": 0,
+        "Neck": 0,
+        "self": 0
+      },
+      "after": {
+        "Cloak": 0,
+        "Head": 21,
+        "Jacket Hands": 0,
+        "Arms": 0,
+        "Jacket": 0,
+        "Skirt": 0,
+        "Neck": 0,
+        "self": 0
+      }
+    },
+    {
+      "time": 12.5,
+      "value": 0.02,
+      "before": {
+        "Cloak": 0,
+        "Head": 21,
+        "Jacket Hands": 0,
+        "Arms": 0,
+        "Jacket": 0,
+        "Skirt": 0,
+        "Neck": 0,
+        "self": 0
+      },
+      "after": {
+        "Cloak": 0,
+        "Head": 21,
+        "Jacket Hands": 0,
+        "Arms": 0,
+        "Jacket": 0,
+        "Skirt": 0,
+        "Neck": 0,
+        "self": 0
+      }
+    },
+    {
+      "time": 12.75,
+      "value": 0.02,
+      "before": {
+        "Cloak": 0,
+        "Head": 21,
+        "Jacket Hands": 0,
+        "Arms": 0,
+        "Jacket": 0,
+        "Skirt": 0,
+        "Neck": 0,
+        "self": 0
+      },
+      "after": {
+        "Cloak": 0,
+        "Head": 21,
+        "Jacket Hands": 0,
+        "Arms": 0,
+        "Jacket": 0,
+        "Skirt": 0,
+        "Neck": 0,
+        "self": 0
+      }
+    },
+    {
+      "time": 13.0,
+      "value": 0.02,
+      "before": {
+        "Cloak": 0,
+        "Head": 21,
+        "Jacket Hands": 0,
+        "Arms": 0,
+        "Jacket": 0,
+        "Skirt": 0,
+        "Neck": 0,
+        "self": 0
+      },
+      "after": {
+        "Cloak": 0,
+        "Head": 21,
+        "Jacket Hands": 0,
+        "Arms": 0,
+        "Jacket": 0,
+        "Skirt": 0,
+        "Neck": 0,
+        "self": 0
+      }
+    },
+    {
+      "time": 13.25,
+      "value": 0.02,
+      "before": {
+        "Cloak": 0,
+        "Head": 21,
+        "Jacket Hands": 0,
+        "Arms": 0,
+        "Jacket": 0,
+        "Skirt": 0,
+        "Neck": 0,
+        "self": 0
+      },
+      "after": {
+        "Cloak": 0,
+        "Head": 21,
+        "Jacket Hands": 0,
+        "Arms": 0,
+        "Jacket": 0,
+        "Skirt": 0,
+        "Neck": 0,
+        "self": 0
+      }
+    },
+    {
+      "time": 13.5,
+      "value": 0.02,
+      "before": {
+        "Cloak": 0,
+        "Head": 21,
+        "Jacket Hands": 0,
+        "Arms": 0,
+        "Jacket": 0,
+        "Skirt": 0,
+        "Neck": 0,
+        "self": 0
+      },
+      "after": {
+        "Cloak": 0,
+        "Head": 21,
+        "Jacket Hands": 0,
+        "Arms": 0,
+        "Jacket": 0,
+        "Skirt": 0,
+        "Neck": 0,
+        "self": 0
+      }
+    },
+    {
+      "time": 13.75,
+      "value": 0.02,
+      "before": {
+        "Cloak": 0,
+        "Head": 21,
+        "Jacket Hands": 0,
+        "Arms": 0,
+        "Jacket": 0,
+        "Skirt": 0,
+        "Neck": 0,
+        "self": 0
+      },
+      "after": {
+        "Cloak": 0,
+        "Head": 21,
+        "Jacket Hands": 0,
+        "Arms": 0,
+        "Jacket": 0,
+        "Skirt": 0,
+        "Neck": 0,
+        "self": 0
+      }
+    },
+    {
+      "time": 14.0,
+      "value": 0.02,
+      "before": {
+        "Cloak": 0,
+        "Head": 21,
+        "Jacket Hands": 0,
+        "Arms": 0,
+        "Jacket": 0,
+        "Skirt": 0,
+        "Neck": 0,
+        "self": 0
+      },
+      "after": {
+        "Cloak": 0,
+        "Head": 21,
+        "Jacket Hands": 0,
+        "Arms": 0,
+        "Jacket": 0,
+        "Skirt": 0,
+        "Neck": 0,
+        "self": 0
+      }
+    },
+    {
+      "time": 14.25,
+      "value": 0.02,
+      "before": {
+        "Cloak": 0,
+        "Head": 21,
+        "Jacket Hands": 0,
+        "Arms": 0,
+        "Jacket": 0,
+        "Skirt": 0,
+        "Neck": 0,
+        "self": 0
+      },
+      "after": {
+        "Cloak": 0,
+        "Head": 21,
+        "Jacket Hands": 0,
+        "Arms": 0,
+        "Jacket": 0,
+        "Skirt": 0,
+        "Neck": 0,
+        "self": 0
+      }
+    },
+    {
+      "time": 14.5,
+      "value": 0.02,
+      "before": {
+        "Cloak": 0,
+        "Head": 21,
+        "Jacket Hands": 0,
+        "Arms": 0,
+        "Jacket": 0,
+        "Skirt": 0,
+        "Neck": 0,
+        "self": 0
+      },
+      "after": {
+        "Cloak": 0,
+        "Head": 21,
+        "Jacket Hands": 0,
+        "Arms": 0,
+        "Jacket": 0,
+        "Skirt": 0,
+        "Neck": 0,
+        "self": 0
+      }
+    },
+    {
+      "time": 14.75,
+      "value": 0.02,
+      "before": {
+        "Cloak": 0,
+        "Head": 21,
+        "Jacket Hands": 0,
+        "Arms": 0,
+        "Jacket": 0,
+        "Skirt": 0,
+        "Neck": 0,
+        "self": 0
+      },
+      "after": {
+        "Cloak": 0,
+        "Head": 21,
+        "Jacket Hands": 0,
+        "Arms": 0,
+        "Jacket": 0,
+        "Skirt": 0,
+        "Neck": 0,
+        "self": 0
+      }
+    },
+    {
+      "time": 15.0,
+      "value": 0.02,
+      "before": {
+        "Cloak": 0,
+        "Head": 21,
+        "Jacket Hands": 0,
+        "Arms": 0,
+        "Jacket": 0,
+        "Skirt": 0,
+        "Neck": 0,
+        "self": 0
+      },
+      "after": {
+        "Cloak": 0,
+        "Head": 21,
+        "Jacket Hands": 0,
+        "Arms": 0,
+        "Jacket": 0,
+        "Skirt": 0,
+        "Neck": 0,
+        "self": 0
+      }
+    },
+    {
+      "time": 15.25,
+      "value": 0.02,
+      "before": {
+        "Cloak": 0,
+        "Head": 21,
+        "Jacket Hands": 0,
+        "Arms": 0,
+        "Jacket": 0,
+        "Skirt": 0,
+        "Neck": 0,
+        "self": 0
+      },
+      "after": {
+        "Cloak": 0,
+        "Head": 21,
+        "Jacket Hands": 0,
+        "Arms": 0,
+        "Jacket": 0,
+        "Skirt": 0,
+        "Neck": 0,
+        "self": 0
+      }
+    },
+    {
+      "time": 15.5,
+      "value": 0.02,
+      "before": {
+        "Cloak": 0,
+        "Head": 21,
+        "Jacket Hands": 0,
+        "Arms": 0,
+        "Jacket": 0,
+        "Skirt": 0,
+        "Neck": 0,
+        "self": 0
+      },
+      "after": {
+        "Cloak": 0,
+        "Head": 21,
+        "Jacket Hands": 0,
+        "Arms": 0,
+        "Jacket": 0,
+        "Skirt": 0,
+        "Neck": 0,
+        "self": 0
+      }
+    },
+    {
+      "time": 15.75,
+      "value": 0.02,
+      "before": {
+        "Cloak": 0,
+        "Head": 21,
+        "Jacket Hands": 0,
+        "Arms": 0,
+        "Jacket": 0,
+        "Skirt": 0,
+        "Neck": 0,
+        "self": 0
+      },
+      "after": {
+        "Cloak": 0,
+        "Head": 21,
+        "Jacket Hands": 0,
+        "Arms": 0,
+        "Jacket": 0,
+        "Skirt": 0,
+        "Neck": 0,
+        "self": 0
+      }
+    },
+    {
+      "time": 16.0,
+      "value": 0.02,
+      "before": {
+        "Cloak": 0,
+        "Head": 21,
+        "Jacket Hands": 0,
+        "Arms": 0,
+        "Jacket": 0,
+        "Skirt": 0,
+        "Neck": 0,
+        "self": 0
+      },
+      "after": {
+        "Cloak": 0,
+        "Head": 21,
+        "Jacket Hands": 0,
+        "Arms": 0,
+        "Jacket": 0,
+        "Skirt": 0,
+        "Neck": 0,
+        "self": 0
+      }
+    },
+    {
+      "time": 16.25,
+      "value": 0.02,
+      "before": {
+        "Cloak": 0,
+        "Head": 21,
+        "Jacket Hands": 0,
+        "Arms": 0,
+        "Jacket": 0,
+        "Skirt": 0,
+        "Neck": 0,
+        "self": 0
+      },
+      "after": {
+        "Cloak": 0,
+        "Head": 21,
+        "Jacket Hands": 0,
+        "Arms": 0,
+        "Jacket": 0,
+        "Skirt": 0,
+        "Neck": 0,
+        "self": 0
+      }
+    },
+    {
+      "time": 16.5,
+      "value": 0.02,
+      "before": {
+        "Cloak": 0,
+        "Head": 21,
+        "Jacket Hands": 0,
+        "Arms": 0,
+        "Jacket": 0,
+        "Skirt": 0,
+        "Neck": 0,
+        "self": 0
+      },
+      "after": {
+        "Cloak": 0,
+        "Head": 21,
+        "Jacket Hands": 0,
+        "Arms": 0,
+        "Jacket": 0,
+        "Skirt": 0,
+        "Neck": 0,
+        "self": 0
+      }
+    },
+    {
+      "time": 16.75,
+      "value": 0.02,
+      "before": {
+        "Cloak": 0,
+        "Head": 21,
+        "Jacket Hands": 0,
+        "Arms": 0,
+        "Jacket": 0,
+        "Skirt": 0,
+        "Neck": 0,
+        "self": 0
+      },
+      "after": {
+        "Cloak": 0,
+        "Head": 21,
+        "Jacket Hands": 0,
+        "Arms": 0,
+        "Jacket": 0,
+        "Skirt": 0,
+        "Neck": 0,
+        "self": 0
+      }
+    },
+    {
+      "time": 17.0,
+      "value": 0.02,
+      "before": {
+        "Cloak": 0,
+        "Head": 21,
+        "Jacket Hands": 0,
+        "Arms": 0,
+        "Jacket": 0,
+        "Skirt": 0,
+        "Neck": 0,
+        "self": 0
+      },
+      "after": {
+        "Cloak": 0,
+        "Head": 21,
+        "Jacket Hands": 0,
+        "Arms": 0,
+        "Jacket": 0,
+        "Skirt": 0,
+        "Neck": 0,
+        "self": 0
+      }
+    },
+    {
+      "time": 17.25,
+      "value": 0.02,
+      "before": {
+        "Cloak": 0,
+        "Head": 21,
+        "Jacket Hands": 0,
+        "Arms": 0,
+        "Jacket": 0,
+        "Skirt": 0,
+        "Neck": 0,
+        "self": 0
+      },
+      "after": {
+        "Cloak": 0,
+        "Head": 21,
+        "Jacket Hands": 0,
+        "Arms": 0,
+        "Jacket": 0,
+        "Skirt": 0,
+        "Neck": 0,
+        "self": 0
+      }
+    },
+    {
+      "time": 17.5,
+      "value": 0.02,
+      "before": {
+        "Cloak": 0,
+        "Head": 21,
+        "Jacket Hands": 0,
+        "Arms": 0,
+        "Jacket": 0,
+        "Skirt": 0,
+        "Neck": 0,
+        "self": 0
+      },
+      "after": {
+        "Cloak": 0,
+        "Head": 21,
+        "Jacket Hands": 0,
+        "Arms": 0,
+        "Jacket": 0,
+        "Skirt": 0,
+        "Neck": 0,
+        "self": 0
+      }
+    },
+    {
+      "time": 17.75,
+      "value": 0.02,
+      "before": {
+        "Cloak": 0,
+        "Head": 21,
+        "Jacket Hands": 0,
+        "Arms": 0,
+        "Jacket": 0,
+        "Skirt": 0,
+        "Neck": 0,
+        "self": 0
+      },
+      "after": {
+        "Cloak": 0,
+        "Head": 21,
+        "Jacket Hands": 0,
+        "Arms": 0,
+        "Jacket": 0,
+        "Skirt": 0,
+        "Neck": 0,
+        "self": 0
+      }
+    },
+    {
+      "time": 18.0,
+      "value": 0.02,
+      "before": {
+        "Cloak": 0,
+        "Head": 21,
+        "Jacket Hands": 0,
+        "Arms": 0,
+        "Jacket": 0,
+        "Skirt": 0,
+        "Neck": 0,
+        "self": 0
+      },
+      "after": {
+        "Cloak": 0,
+        "Head": 21,
+        "Jacket Hands": 0,
+        "Arms": 0,
+        "Jacket": 0,
+        "Skirt": 0,
+        "Neck": 0,
+        "self": 0
+      }
+    },
+    {
+      "time": 18.25,
+      "value": 0.02,
+      "before": {
+        "Cloak": 0,
+        "Head": 21,
+        "Jacket Hands": 0,
+        "Arms": 0,
+        "Jacket": 0,
+        "Skirt": 0,
+        "Neck": 0,
+        "self": 0
+      },
+      "after": {
+        "Cloak": 0,
+        "Head": 21,
+        "Jacket Hands": 0,
+        "Arms": 0,
+        "Jacket": 0,
+        "Skirt": 0,
+        "Neck": 0,
+        "self": 0
+      }
+    },
+    {
+      "time": 18.5,
+      "value": 0.02,
+      "before": {
+        "Cloak": 0,
+        "Head": 21,
+        "Jacket Hands": 0,
+        "Arms": 0,
+        "Jacket": 0,
+        "Skirt": 0,
+        "Neck": 0,
+        "self": 0
+      },
+      "after": {
+        "Cloak": 0,
+        "Head": 21,
+        "Jacket Hands": 0,
+        "Arms": 0,
+        "Jacket": 0,
+        "Skirt": 0,
+        "Neck": 0,
+        "self": 0
+      }
+    },
+    {
+      "time": 18.75,
+      "value": 0.02,
+      "before": {
+        "Cloak": 0,
+        "Head": 21,
+        "Jacket Hands": 0,
+        "Arms": 0,
+        "Jacket": 0,
+        "Skirt": 0,
+        "Neck": 0,
+        "self": 0
+      },
+      "after": {
+        "Cloak": 0,
+        "Head": 21,
+        "Jacket Hands": 0,
+        "Arms": 0,
+        "Jacket": 0,
+        "Skirt": 0,
+        "Neck": 0,
+        "self": 0
+      }
+    },
+    {
+      "time": 19.0,
+      "value": 0.02,
+      "before": {
+        "Cloak": 0,
+        "Head": 21,
+        "Jacket Hands": 0,
+        "Arms": 0,
+        "Jacket": 0,
+        "Skirt": 0,
+        "Neck": 0,
+        "self": 0
+      },
+      "after": {
+        "Cloak": 0,
+        "Head": 21,
+        "Jacket Hands": 0,
+        "Arms": 0,
+        "Jacket": 0,
+        "Skirt": 0,
+        "Neck": 0,
+        "self": 0
+      }
+    },
+    {
+      "time": 19.25,
+      "value": 0.02,
+      "before": {
+        "Cloak": 0,
+        "Head": 21,
+        "Jacket Hands": 0,
+        "Arms": 0,
+        "Jacket": 0,
+        "Skirt": 0,
+        "Neck": 0,
+        "self": 0
+      },
+      "after": {
+        "Cloak": 0,
+        "Head": 21,
+        "Jacket Hands": 0,
+        "Arms": 0,
+        "Jacket": 0,
+        "Skirt": 0,
+        "Neck": 0,
+        "self": 0
+      }
+    },
+    {
+      "time": 19.5,
+      "value": 0.02,
+      "before": {
+        "Cloak": 0,
+        "Head": 21,
+        "Jacket Hands": 0,
+        "Arms": 0,
+        "Jacket": 0,
+        "Skirt": 0,
+        "Neck": 0,
+        "self": 0
+      },
+      "after": {
+        "Cloak": 0,
+        "Head": 21,
+        "Jacket Hands": 0,
+        "Arms": 0,
+        "Jacket": 0,
+        "Skirt": 0,
+        "Neck": 0,
+        "self": 0
+      }
+    },
+    {
+      "time": 19.75,
+      "value": 0.02,
+      "before": {
+        "Cloak": 0,
+        "Head": 21,
+        "Jacket Hands": 0,
+        "Arms": 0,
+        "Jacket": 0,
+        "Skirt": 0,
+        "Neck": 0,
+        "self": 0
+      },
+      "after": {
+        "Cloak": 0,
+        "Head": 21,
+        "Jacket Hands": 0,
+        "Arms": 0,
+        "Jacket": 0,
+        "Skirt": 0,
+        "Neck": 0,
+        "self": 0
+      }
+    },
+    {
+      "time": 20.0,
+      "value": 0.02,
+      "before": {
+        "Cloak": 0,
+        "Head": 21,
+        "Jacket Hands": 0,
+        "Arms": 0,
+        "Jacket": 0,
+        "Skirt": 0,
+        "Neck": 0,
+        "self": 0
+      },
+      "after": {
+        "Cloak": 0,
+        "Head": 21,
+        "Jacket Hands": 0,
+        "Arms": 0,
+        "Jacket": 0,
+        "Skirt": 0,
+        "Neck": 0,
+        "self": 0
+      }
+    },
+    {
+      "time": 20.25,
+      "value": 0.02,
+      "before": {
+        "Cloak": 0,
+        "Head": 21,
+        "Jacket Hands": 0,
+        "Arms": 0,
+        "Jacket": 0,
+        "Skirt": 0,
+        "Neck": 0,
+        "self": 0
+      },
+      "after": {
+        "Cloak": 0,
+        "Head": 21,
+        "Jacket Hands": 0,
+        "Arms": 0,
+        "Jacket": 0,
+        "Skirt": 0,
+        "Neck": 0,
+        "self": 0
+      }
+    },
+    {
+      "time": 20.5,
+      "value": 0.02,
+      "before": {
+        "Cloak": 0,
+        "Head": 21,
+        "Jacket Hands": 0,
+        "Arms": 0,
+        "Jacket": 0,
+        "Skirt": 0,
+        "Neck": 0,
+        "self": 0
+      },
+      "after": {
+        "Cloak": 0,
+        "Head": 21,
+        "Jacket Hands": 0,
+        "Arms": 0,
+        "Jacket": 0,
+        "Skirt": 0,
+        "Neck": 0,
+        "self": 0
+      }
+    },
+    {
+      "time": 20.75,
+      "value": 0.02,
+      "before": {
+        "Cloak": 0,
+        "Head": 21,
+        "Jacket Hands": 0,
+        "Arms": 0,
+        "Jacket": 0,
+        "Skirt": 0,
+        "Neck": 0,
+        "self": 0
+      },
+      "after": {
+        "Cloak": 0,
+        "Head": 21,
+        "Jacket Hands": 0,
+        "Arms": 0,
+        "Jacket": 0,
+        "Skirt": 0,
+        "Neck": 0,
+        "self": 0
+      }
+    },
+    {
+      "time": 21.0,
+      "value": 0.02,
+      "before": {
+        "Cloak": 0,
+        "Head": 21,
+        "Jacket Hands": 0,
+        "Arms": 0,
+        "Jacket": 0,
+        "Skirt": 0,
+        "Neck": 0,
+        "self": 0
+      },
+      "after": {
+        "Cloak": 0,
+        "Head": 21,
+        "Jacket Hands": 0,
+        "Arms": 0,
+        "Jacket": 0,
+        "Skirt": 0,
+        "Neck": 0,
+        "self": 0
+      }
+    },
+    {
+      "time": 21.25,
+      "value": 0.02,
+      "before": {
+        "Cloak": 0,
+        "Head": 21,
+        "Jacket Hands": 0,
+        "Arms": 0,
+        "Jacket": 0,
+        "Skirt": 0,
+        "Neck": 0,
+        "self": 0
+      },
+      "after": {
+        "Cloak": 0,
+        "Head": 21,
+        "Jacket Hands": 0,
+        "Arms": 0,
+        "Jacket": 0,
+        "Skirt": 0,
+        "Neck": 0,
+        "self": 0
+      }
+    },
+    {
+      "time": 21.5,
+      "value": 0.02,
+      "before": {
+        "Cloak": 0,
+        "Head": 21,
+        "Jacket Hands": 0,
+        "Arms": 0,
+        "Jacket": 0,
+        "Skirt": 0,
+        "Neck": 0,
+        "self": 0
+      },
+      "after": {
+        "Cloak": 0,
+        "Head": 21,
+        "Jacket Hands": 0,
+        "Arms": 0,
+        "Jacket": 0,
+        "Skirt": 0,
+        "Neck": 0,
+        "self": 0
+      }
+    },
+    {
+      "time": 21.75,
+      "value": 0.02,
+      "before": {
+        "Cloak": 0,
+        "Head": 21,
+        "Jacket Hands": 0,
+        "Arms": 0,
+        "Jacket": 0,
+        "Skirt": 0,
+        "Neck": 0,
+        "self": 0
+      },
+      "after": {
+        "Cloak": 0,
+        "Head": 21,
+        "Jacket Hands": 0,
+        "Arms": 0,
+        "Jacket": 0,
+        "Skirt": 0,
+        "Neck": 0,
+        "self": 0
+      }
+    },
+    {
+      "time": 22.0,
+      "value": 0.02,
+      "before": {
+        "Cloak": 0,
+        "Head": 21,
+        "Jacket Hands": 0,
+        "Arms": 0,
+        "Jacket": 0,
+        "Skirt": 0,
+        "Neck": 0,
+        "self": 0
+      },
+      "after": {
+        "Cloak": 0,
+        "Head": 21,
+        "Jacket Hands": 0,
+        "Arms": 0,
+        "Jacket": 0,
+        "Skirt": 0,
+        "Neck": 0,
+        "self": 0
+      }
+    },
+    {
+      "time": 22.25,
+      "value": 0.02,
+      "before": {
+        "Cloak": 0,
+        "Head": 21,
+        "Jacket Hands": 0,
+        "Arms": 0,
+        "Jacket": 0,
+        "Skirt": 0,
+        "Neck": 0,
+        "self": 0
+      },
+      "after": {
+        "Cloak": 0,
+        "Head": 21,
+        "Jacket Hands": 0,
+        "Arms": 0,
+        "Jacket": 0,
+        "Skirt": 0,
+        "Neck": 0,
+        "self": 0
+      }
+    },
+    {
+      "time": 22.5,
+      "value": 0.02,
+      "before": {
+        "Cloak": 0,
+        "Head": 21,
+        "Jacket Hands": 0,
+        "Arms": 0,
+        "Jacket": 0,
+        "Skirt": 0,
+        "Neck": 0,
+        "self": 0
+      },
+      "after": {
+        "Cloak": 0,
+        "Head": 21,
+        "Jacket Hands": 0,
+        "Arms": 0,
+        "Jacket": 0,
+        "Skirt": 0,
+        "Neck": 0,
+        "self": 0
+      }
+    },
+    {
+      "time": 22.75,
+      "value": 0.02,
+      "before": {
+        "Cloak": 0,
+        "Head": 21,
+        "Jacket Hands": 0,
+        "Arms": 0,
+        "Jacket": 0,
+        "Skirt": 0,
+        "Neck": 0,
+        "self": 0
+      },
+      "after": {
+        "Cloak": 0,
+        "Head": 21,
+        "Jacket Hands": 0,
+        "Arms": 0,
+        "Jacket": 0,
+        "Skirt": 0,
+        "Neck": 0,
+        "self": 0
+      }
+    },
+    {
+      "time": 23.0,
+      "value": 0.02,
+      "before": {
+        "Cloak": 0,
+        "Head": 21,
+        "Jacket Hands": 0,
+        "Arms": 0,
+        "Jacket": 0,
+        "Skirt": 0,
+        "Neck": 0,
+        "self": 0
+      },
+      "after": {
+        "Cloak": 0,
+        "Head": 21,
+        "Jacket Hands": 0,
+        "Arms": 0,
+        "Jacket": 0,
+        "Skirt": 0,
+        "Neck": 0,
+        "self": 0
+      }
+    },
+    {
+      "time": 23.25,
+      "value": 0.02,
+      "before": {
+        "Cloak": 0,
+        "Head": 21,
+        "Jacket Hands": 0,
+        "Arms": 0,
+        "Jacket": 0,
+        "Skirt": 0,
+        "Neck": 0,
+        "self": 0
+      },
+      "after": {
+        "Cloak": 0,
+        "Head": 21,
+        "Jacket Hands": 0,
+        "Arms": 0,
+        "Jacket": 0,
+        "Skirt": 0,
+        "Neck": 0,
+        "self": 0
+      }
+    },
+    {
+      "time": 23.5,
+      "value": 0.02,
+      "before": {
+        "Cloak": 0,
+        "Head": 21,
+        "Jacket Hands": 0,
+        "Arms": 0,
+        "Jacket": 0,
+        "Skirt": 0,
+        "Neck": 0,
+        "self": 0
+      },
+      "after": {
+        "Cloak": 0,
+        "Head": 21,
+        "Jacket Hands": 0,
+        "Arms": 0,
+        "Jacket": 0,
+        "Skirt": 0,
+        "Neck": 0,
+        "self": 0
+      }
+    },
+    {
+      "time": 23.75,
+      "value": 0.02,
+      "before": {
+        "Cloak": 0,
+        "Head": 21,
+        "Jacket Hands": 0,
+        "Arms": 0,
+        "Jacket": 0,
+        "Skirt": 0,
+        "Neck": 0,
+        "self": 0
+      },
+      "after": {
+        "Cloak": 0,
+        "Head": 21,
+        "Jacket Hands": 0,
+        "Arms": 0,
+        "Jacket": 0,
+        "Skirt": 0,
+        "Neck": 0,
+        "self": 0
+      }
+    },
+    {
+      "time": 24.0,
+      "value": 0.02,
+      "before": {
+        "Cloak": 0,
+        "Head": 21,
+        "Jacket Hands": 0,
+        "Arms": 0,
+        "Jacket": 0,
+        "Skirt": 0,
+        "Neck": 0,
+        "self": 0
+      },
+      "after": {
+        "Cloak": 0,
+        "Head": 21,
+        "Jacket Hands": 0,
+        "Arms": 0,
+        "Jacket": 0,
+        "Skirt": 0,
+        "Neck": 0,
+        "self": 0
+      }
+    },
+    {
+      "time": 24.25,
+      "value": 0.02,
+      "before": {
+        "Cloak": 0,
+        "Head": 21,
+        "Jacket Hands": 0,
+        "Arms": 0,
+        "Jacket": 0,
+        "Skirt": 0,
+        "Neck": 0,
+        "self": 0
+      },
+      "after": {
+        "Cloak": 0,
+        "Head": 21,
+        "Jacket Hands": 0,
+        "Arms": 0,
+        "Jacket": 0,
+        "Skirt": 0,
+        "Neck": 0,
+        "self": 0
+      }
+    },
+    {
+      "time": 24.5,
+      "value": 0.02,
+      "before": {
+        "Cloak": 0,
+        "Head": 21,
+        "Jacket Hands": 0,
+        "Arms": 0,
+        "Jacket": 0,
+        "Skirt": 0,
+        "Neck": 0,
+        "self": 0
+      },
+      "after": {
+        "Cloak": 0,
+        "Head": 21,
+        "Jacket Hands": 0,
+        "Arms": 0,
+        "Jacket": 0,
+        "Skirt": 0,
+        "Neck": 0,
+        "self": 0
+      }
+    },
+    {
+      "time": 24.75,
+      "value": 0.02,
+      "before": {
+        "Cloak": 0,
+        "Head": 21,
+        "Jacket Hands": 0,
+        "Arms": 0,
+        "Jacket": 0,
+        "Skirt": 0,
+        "Neck": 0,
+        "self": 0
+      },
+      "after": {
+        "Cloak": 0,
+        "Head": 21,
+        "Jacket Hands": 0,
+        "Arms": 0,
+        "Jacket": 0,
+        "Skirt": 0,
+        "Neck": 0,
+        "self": 0
+      }
+    },
+    {
+      "time": 25.0,
+      "value": 0.02,
+      "before": {
+        "Cloak": 0,
+        "Head": 21,
+        "Jacket Hands": 0,
+        "Arms": 0,
+        "Jacket": 0,
+        "Skirt": 0,
+        "Neck": 0,
+        "self": 0
+      },
+      "after": {
+        "Cloak": 0,
+        "Head": 21,
+        "Jacket Hands": 0,
+        "Arms": 0,
+        "Jacket": 0,
+        "Skirt": 0,
+        "Neck": 0,
+        "self": 0
+      }
+    },
+    {
+      "time": 25.25,
+      "value": 0.02,
+      "before": {
+        "Cloak": 0,
+        "Head": 21,
+        "Jacket Hands": 0,
+        "Arms": 0,
+        "Jacket": 0,
+        "Skirt": 0,
+        "Neck": 0,
+        "self": 0
+      },
+      "after": {
+        "Cloak": 0,
+        "Head": 21,
+        "Jacket Hands": 0,
+        "Arms": 0,
+        "Jacket": 0,
+        "Skirt": 0,
+        "Neck": 0,
+        "self": 0
+      }
+    },
+    {
+      "time": 25.5,
+      "value": 0.02,
+      "before": {
+        "Cloak": 0,
+        "Head": 21,
+        "Jacket Hands": 0,
+        "Arms": 0,
+        "Jacket": 0,
+        "Skirt": 0,
+        "Neck": 0,
+        "self": 0
+      },
+      "after": {
+        "Cloak": 0,
+        "Head": 21,
+        "Jacket Hands": 0,
+        "Arms": 0,
+        "Jacket": 0,
+        "Skirt": 0,
+        "Neck": 0,
+        "self": 0
+      }
+    },
+    {
+      "time": 25.75,
+      "value": 0.02,
+      "before": {
+        "Cloak": 0,
+        "Head": 21,
+        "Jacket Hands": 0,
+        "Arms": 0,
+        "Jacket": 0,
+        "Skirt": 0,
+        "Neck": 0,
+        "self": 0
+      },
+      "after": {
+        "Cloak": 0,
+        "Head": 21,
+        "Jacket Hands": 0,
+        "Arms": 0,
+        "Jacket": 0,
+        "Skirt": 0,
+        "Neck": 0,
+        "self": 0
+      }
+    },
+    {
+      "time": 26.0,
+      "value": 0.02,
+      "before": {
+        "Cloak": 0,
+        "Head": 21,
+        "Jacket Hands": 0,
+        "Arms": 0,
+        "Jacket": 0,
+        "Skirt": 0,
+        "Neck": 0,
+        "self": 0
+      },
+      "after": {
+        "Cloak": 0,
+        "Head": 21,
+        "Jacket Hands": 0,
+        "Arms": 0,
+        "Jacket": 0,
+        "Skirt": 0,
+        "Neck": 0,
+        "self": 0
+      }
+    },
+    {
+      "time": 26.25,
+      "value": 0.02,
+      "before": {
+        "Cloak": 0,
+        "Head": 21,
+        "Jacket Hands": 0,
+        "Arms": 0,
+        "Jacket": 0,
+        "Skirt": 0,
+        "Neck": 0,
+        "self": 0
+      },
+      "after": {
+        "Cloak": 0,
+        "Head": 21,
+        "Jacket Hands": 0,
+        "Arms": 0,
+        "Jacket": 0,
+        "Skirt": 0,
+        "Neck": 0,
+        "self": 0
+      }
+    },
+    {
+      "time": 26.5,
+      "value": 0.02,
+      "before": {
+        "Cloak": 0,
+        "Head": 21,
+        "Jacket Hands": 0,
+        "Arms": 0,
+        "Jacket": 0,
+        "Skirt": 0,
+        "Neck": 0,
+        "self": 0
+      },
+      "after": {
+        "Cloak": 0,
+        "Head": 21,
+        "Jacket Hands": 0,
+        "Arms": 0,
+        "Jacket": 0,
+        "Skirt": 0,
+        "Neck": 0,
+        "self": 0
+      }
+    },
+    {
+      "time": 26.75,
+      "value": 0.02,
+      "before": {
+        "Cloak": 0,
+        "Head": 21,
+        "Jacket Hands": 0,
+        "Arms": 0,
+        "Jacket": 0,
+        "Skirt": 0,
+        "Neck": 0,
+        "self": 0
+      },
+      "after": {
+        "Cloak": 0,
+        "Head": 21,
+        "Jacket Hands": 0,
+        "Arms": 0,
+        "Jacket": 0,
+        "Skirt": 0,
+        "Neck": 0,
+        "self": 0
+      }
+    },
+    {
+      "time": 27.0,
+      "value": 0.02,
+      "before": {
+        "Cloak": 0,
+        "Head": 21,
+        "Jacket Hands": 0,
+        "Arms": 0,
+        "Jacket": 0,
+        "Skirt": 0,
+        "Neck": 0,
+        "self": 0
+      },
+      "after": {
+        "Cloak": 0,
+        "Head": 21,
+        "Jacket Hands": 0,
+        "Arms": 0,
+        "Jacket": 0,
+        "Skirt": 0,
+        "Neck": 0,
+        "self": 0
+      }
+    },
+    {
+      "time": 27.25,
+      "value": 0.02,
+      "before": {
+        "Cloak": 0,
+        "Head": 21,
+        "Jacket Hands": 0,
+        "Arms": 0,
+        "Jacket": 0,
+        "Skirt": 0,
+        "Neck": 0,
+        "self": 0
+      },
+      "after": {
+        "Cloak": 0,
+        "Head": 21,
+        "Jacket Hands": 0,
+        "Arms": 0,
+        "Jacket": 0,
+        "Skirt": 0,
+        "Neck": 0,
+        "self": 0
+      }
+    },
+    {
+      "time": 27.5,
+      "value": 0.02,
+      "before": {
+        "Cloak": 0,
+        "Head": 21,
+        "Jacket Hands": 0,
+        "Arms": 0,
+        "Jacket": 0,
+        "Skirt": 0,
+        "Neck": 0,
+        "self": 0
+      },
+      "after": {
+        "Cloak": 0,
+        "Head": 21,
+        "Jacket Hands": 0,
+        "Arms": 0,
+        "Jacket": 0,
+        "Skirt": 0,
+        "Neck": 0,
+        "self": 0
+      }
+    },
+    {
+      "time": 27.75,
+      "value": 0.02,
+      "before": {
+        "Cloak": 0,
+        "Head": 21,
+        "Jacket Hands": 0,
+        "Arms": 0,
+        "Jacket": 0,
+        "Skirt": 0,
+        "Neck": 0,
+        "self": 0
+      },
+      "after": {
+        "Cloak": 0,
+        "Head": 21,
+        "Jacket Hands": 0,
+        "Arms": 0,
+        "Jacket": 0,
+        "Skirt": 0,
+        "Neck": 0,
+        "self": 0
+      }
+    },
+    {
+      "time": 28.0,
+      "value": 0.02,
+      "before": {
+        "Cloak": 0,
+        "Head": 21,
+        "Jacket Hands": 0,
+        "Arms": 0,
+        "Jacket": 0,
+        "Skirt": 0,
+        "Neck": 0,
+        "self": 0
+      },
+      "after": {
+        "Cloak": 0,
+        "Head": 21,
+        "Jacket Hands": 0,
+        "Arms": 0,
+        "Jacket": 0,
+        "Skirt": 0,
+        "Neck": 0,
+        "self": 0
+      }
+    },
+    {
+      "time": 28.25,
+      "value": 0.02,
+      "before": {
+        "Cloak": 0,
+        "Head": 21,
+        "Jacket Hands": 0,
+        "Arms": 0,
+        "Jacket": 0,
+        "Skirt": 0,
+        "Neck": 0,
+        "self": 0
+      },
+      "after": {
+        "Cloak": 0,
+        "Head": 21,
+        "Jacket Hands": 0,
+        "Arms": 0,
+        "Jacket": 0,
+        "Skirt": 0,
+        "Neck": 0,
+        "self": 0
+      }
+    },
+    {
+      "time": 28.5,
+      "value": 0.02,
+      "before": {
+        "Cloak": 0,
+        "Head": 21,
+        "Jacket Hands": 0,
+        "Arms": 0,
+        "Jacket": 0,
+        "Skirt": 0,
+        "Neck": 0,
+        "self": 0
+      },
+      "after": {
+        "Cloak": 0,
+        "Head": 21,
+        "Jacket Hands": 0,
+        "Arms": 0,
+        "Jacket": 0,
+        "Skirt": 0,
+        "Neck": 0,
+        "self": 0
+      }
+    },
+    {
+      "time": 28.75,
+      "value": 0.02,
+      "before": {
+        "Cloak": 2,
+        "Head": 21,
+        "Jacket Hands": 0,
+        "Arms": 0,
+        "Jacket": 0,
+        "Skirt": 0,
+        "Neck": 0,
+        "self": 0
+      },
+      "after": {
+        "Cloak": 0,
+        "Head": 21,
+        "Jacket Hands": 0,
+        "Arms": 0,
+        "Jacket": 0,
+        "Skirt": 0,
+        "Neck": 0,
+        "self": 0
+      }
+    },
+    {
+      "time": 29.0,
+      "value": 0.02,
+      "before": {
+        "Cloak": 4,
+        "Head": 21,
+        "Jacket Hands": 0,
+        "Arms": 0,
+        "Jacket": 0,
+        "Skirt": 0,
+        "Neck": 0,
+        "self": 0
+      },
+      "after": {
+        "Cloak": 0,
+        "Head": 21,
+        "Jacket Hands": 0,
+        "Arms": 0,
+        "Jacket": 0,
+        "Skirt": 0,
+        "Neck": 0,
+        "self": 0
+      }
+    },
+    {
+      "time": 29.25,
+      "value": 0.02,
+      "before": {
+        "Cloak": 4,
+        "Head": 21,
+        "Jacket Hands": 0,
+        "Arms": 0,
+        "Jacket": 0,
+        "Skirt": 0,
+        "Neck": 0,
+        "self": 0
+      },
+      "after": {
+        "Cloak": 0,
+        "Head": 21,
+        "Jacket Hands": 0,
+        "Arms": 0,
+        "Jacket": 0,
+        "Skirt": 0,
+        "Neck": 0,
+        "self": 0
+      }
+    },
+    {
+      "time": 29.5,
+      "value": 0.02,
+      "before": {
+        "Cloak": 4,
+        "Head": 21,
+        "Jacket Hands": 0,
+        "Arms": 0,
+        "Jacket": 0,
+        "Skirt": 0,
+        "Neck": 0,
+        "self": 0
+      },
+      "after": {
+        "Cloak": 0,
+        "Head": 21,
+        "Jacket Hands": 0,
+        "Arms": 0,
+        "Jacket": 0,
+        "Skirt": 0,
+        "Neck": 0,
+        "self": 0
+      }
+    },
+    {
+      "time": 29.75,
+      "value": 0.02,
+      "before": {
+        "Cloak": 2,
+        "Head": 21,
+        "Jacket Hands": 0,
+        "Arms": 0,
+        "Jacket": 0,
+        "Skirt": 0,
+        "Neck": 0,
+        "self": 0
+      },
+      "after": {
+        "Cloak": 0,
+        "Head": 21,
+        "Jacket Hands": 0,
+        "Arms": 0,
+        "Jacket": 0,
+        "Skirt": 0,
+        "Neck": 0,
+        "self": 0
+      }
+    },
+    {
+      "time": 30.0,
+      "value": 0.0,
+      "before": {
+        "Cloak": 0,
+        "Head": 21,
+        "Jacket Hands": 0,
+        "Arms": 0,
+        "Jacket": 0,
+        "Skirt": 0,
+        "Neck": 0,
+        "self": 0
+      },
+      "after": {
+        "Cloak": 0,
+        "Head": 21,
+        "Jacket Hands": 0,
+        "Arms": 0,
+        "Jacket": 0,
+        "Skirt": 0,
+        "Neck": 0,
+        "self": 0
+      }
+    },
+    {
+      "time": 30.25,
+      "value": 0.0,
+      "before": {
+        "Cloak": 0,
+        "Head": 21,
+        "Jacket Hands": 0,
+        "Arms": 0,
+        "Jacket": 0,
+        "Skirt": 0,
+        "Neck": 0,
+        "self": 0
+      },
+      "after": {
+        "Cloak": 0,
+        "Head": 21,
+        "Jacket Hands": 0,
+        "Arms": 0,
+        "Jacket": 0,
+        "Skirt": 0,
+        "Neck": 0,
+        "self": 0
+      }
+    },
+    {
+      "time": 30.5,
+      "value": 0.0,
+      "before": {
+        "Cloak": 0,
+        "Head": 21,
+        "Jacket Hands": 0,
+        "Arms": 0,
+        "Jacket": 0,
+        "Skirt": 0,
+        "Neck": 0,
+        "self": 0
+      },
+      "after": {
+        "Cloak": 0,
+        "Head": 21,
+        "Jacket Hands": 0,
+        "Arms": 0,
+        "Jacket": 0,
+        "Skirt": 0,
+        "Neck": 0,
+        "self": 0
+      }
+    },
+    {
+      "time": 30.75,
+      "value": 0.0,
+      "before": {
+        "Cloak": 0,
+        "Head": 21,
+        "Jacket Hands": 0,
+        "Arms": 0,
+        "Jacket": 0,
+        "Skirt": 0,
+        "Neck": 0,
+        "self": 0
+      },
+      "after": {
+        "Cloak": 0,
+        "Head": 21,
+        "Jacket Hands": 0,
+        "Arms": 0,
+        "Jacket": 0,
+        "Skirt": 0,
+        "Neck": 0,
+        "self": 0
+      }
+    },
+    {
+      "time": 31.0,
+      "value": 0.0,
+      "before": {
+        "Cloak": 0,
+        "Head": 21,
+        "Jacket Hands": 0,
+        "Arms": 0,
+        "Jacket": 0,
+        "Skirt": 0,
+        "Neck": 0,
+        "self": 0
+      },
+      "after": {
+        "Cloak": 0,
+        "Head": 21,
+        "Jacket Hands": 0,
+        "Arms": 0,
+        "Jacket": 0,
+        "Skirt": 0,
+        "Neck": 0,
+        "self": 0
+      }
+    },
+    {
+      "time": 31.25,
+      "value": 0.0,
+      "before": {
+        "Cloak": 0,
+        "Head": 21,
+        "Jacket Hands": 0,
+        "Arms": 0,
+        "Jacket": 0,
+        "Skirt": 0,
+        "Neck": 0,
+        "self": 0
+      },
+      "after": {
+        "Cloak": 0,
+        "Head": 21,
+        "Jacket Hands": 0,
+        "Arms": 0,
+        "Jacket": 0,
+        "Skirt": 0,
+        "Neck": 0,
+        "self": 0
+      }
+    },
+    {
+      "time": 31.5,
+      "value": 0.0,
+      "before": {
+        "Cloak": 0,
+        "Head": 21,
+        "Jacket Hands": 0,
+        "Arms": 0,
+        "Jacket": 0,
+        "Skirt": 0,
+        "Neck": 0,
+        "self": 0
+      },
+      "after": {
+        "Cloak": 0,
+        "Head": 21,
+        "Jacket Hands": 0,
+        "Arms": 0,
+        "Jacket": 0,
+        "Skirt": 0,
+        "Neck": 0,
+        "self": 0
+      }
+    },
+    {
+      "time": 31.75,
+      "value": 0.0,
+      "before": {
+        "Cloak": 0,
+        "Head": 21,
+        "Jacket Hands": 0,
+        "Arms": 0,
+        "Jacket": 0,
+        "Skirt": 0,
+        "Neck": 0,
+        "self": 0
+      },
+      "after": {
+        "Cloak": 0,
+        "Head": 21,
+        "Jacket Hands": 0,
+        "Arms": 0,
+        "Jacket": 0,
+        "Skirt": 0,
+        "Neck": 0,
+        "self": 0
+      }
+    },
+    {
+      "time": 32.0,
+      "value": 0.0,
+      "before": {
+        "Cloak": 0,
+        "Head": 21,
+        "Jacket Hands": 0,
+        "Arms": 0,
+        "Jacket": 0,
+        "Skirt": 0,
+        "Neck": 0,
+        "self": 0
+      },
+      "after": {
+        "Cloak": 0,
+        "Head": 21,
+        "Jacket Hands": 0,
+        "Arms": 0,
+        "Jacket": 0,
+        "Skirt": 0,
+        "Neck": 0,
+        "self": 0
+      }
+    },
+    {
+      "time": 32.25,
+      "value": 0.0,
+      "before": {
+        "Cloak": 0,
+        "Head": 21,
+        "Jacket Hands": 0,
+        "Arms": 0,
+        "Jacket": 0,
+        "Skirt": 0,
+        "Neck": 0,
+        "self": 0
+      },
+      "after": {
+        "Cloak": 0,
+        "Head": 21,
+        "Jacket Hands": 0,
+        "Arms": 0,
+        "Jacket": 0,
+        "Skirt": 0,
+        "Neck": 0,
+        "self": 0
+      }
+    },
+    {
+      "time": 32.5,
+      "value": 0.0,
+      "before": {
+        "Cloak": 0,
+        "Head": 21,
+        "Jacket Hands": 0,
+        "Arms": 0,
+        "Jacket": 0,
+        "Skirt": 0,
+        "Neck": 0,
+        "self": 0
+      },
+      "after": {
+        "Cloak": 0,
+        "Head": 21,
+        "Jacket Hands": 0,
+        "Arms": 0,
+        "Jacket": 0,
+        "Skirt": 0,
+        "Neck": 0,
+        "self": 0
+      }
+    },
+    {
+      "time": 32.75,
+      "value": 0.0,
+      "before": {
+        "Cloak": 0,
+        "Head": 21,
+        "Jacket Hands": 0,
+        "Arms": 0,
+        "Jacket": 0,
+        "Skirt": 0,
+        "Neck": 0,
+        "self": 0
+      },
+      "after": {
+        "Cloak": 0,
+        "Head": 21,
+        "Jacket Hands": 0,
+        "Arms": 0,
+        "Jacket": 0,
+        "Skirt": 0,
+        "Neck": 0,
+        "self": 0
+      }
+    },
+    {
+      "time": 33.0,
+      "value": 0.0,
+      "before": {
+        "Cloak": 0,
+        "Head": 21,
+        "Jacket Hands": 0,
+        "Arms": 0,
+        "Jacket": 0,
+        "Skirt": 0,
+        "Neck": 0,
+        "self": 0
+      },
+      "after": {
+        "Cloak": 0,
+        "Head": 21,
+        "Jacket Hands": 0,
+        "Arms": 0,
+        "Jacket": 0,
+        "Skirt": 0,
+        "Neck": 0,
+        "self": 0
+      }
+    },
+    {
+      "time": 33.25,
+      "value": 0.0,
+      "before": {
+        "Cloak": 0,
+        "Head": 21,
+        "Jacket Hands": 0,
+        "Arms": 0,
+        "Jacket": 0,
+        "Skirt": 0,
+        "Neck": 0,
+        "self": 0
+      },
+      "after": {
+        "Cloak": 0,
+        "Head": 21,
+        "Jacket Hands": 0,
+        "Arms": 0,
+        "Jacket": 0,
+        "Skirt": 0,
+        "Neck": 0,
+        "self": 0
+      }
+    },
+    {
+      "time": 33.5,
+      "value": 0.0,
+      "before": {
+        "Cloak": 0,
+        "Head": 21,
+        "Jacket Hands": 0,
+        "Arms": 0,
+        "Jacket": 0,
+        "Skirt": 0,
+        "Neck": 0,
+        "self": 0
+      },
+      "after": {
+        "Cloak": 0,
+        "Head": 21,
+        "Jacket Hands": 0,
+        "Arms": 0,
+        "Jacket": 0,
+        "Skirt": 0,
+        "Neck": 0,
+        "self": 0
+      }
+    },
+    {
+      "time": 33.75,
+      "value": 0.0,
+      "before": {
+        "Cloak": 0,
+        "Head": 21,
+        "Jacket Hands": 0,
+        "Arms": 0,
+        "Jacket": 0,
+        "Skirt": 0,
+        "Neck": 0,
+        "self": 0
+      },
+      "after": {
+        "Cloak": 0,
+        "Head": 21,
+        "Jacket Hands": 0,
+        "Arms": 0,
+        "Jacket": 0,
+        "Skirt": 0,
+        "Neck": 0,
+        "self": 0
+      }
+    },
+    {
+      "time": 34.0,
+      "value": 0.0,
+      "before": {
+        "Cloak": 0,
+        "Head": 21,
+        "Jacket Hands": 0,
+        "Arms": 0,
+        "Jacket": 0,
+        "Skirt": 0,
+        "Neck": 0,
+        "self": 0
+      },
+      "after": {
+        "Cloak": 0,
+        "Head": 21,
+        "Jacket Hands": 0,
+        "Arms": 0,
+        "Jacket": 0,
+        "Skirt": 0,
+        "Neck": 0,
+        "self": 0
+      }
+    },
+    {
+      "time": 34.25,
+      "value": 0.0,
+      "before": {
+        "Cloak": 0,
+        "Head": 21,
+        "Jacket Hands": 0,
+        "Arms": 0,
+        "Jacket": 0,
+        "Skirt": 0,
+        "Neck": 0,
+        "self": 0
+      },
+      "after": {
+        "Cloak": 0,
+        "Head": 21,
+        "Jacket Hands": 0,
+        "Arms": 0,
+        "Jacket": 0,
+        "Skirt": 0,
+        "Neck": 0,
+        "self": 0
+      }
+    },
+    {
+      "time": 34.5,
+      "value": 0.0,
+      "before": {
+        "Cloak": 0,
+        "Head": 21,
+        "Jacket Hands": 0,
+        "Arms": 0,
+        "Jacket": 0,
+        "Skirt": 0,
+        "Neck": 0,
+        "self": 0
+      },
+      "after": {
+        "Cloak": 0,
+        "Head": 21,
+        "Jacket Hands": 0,
+        "Arms": 0,
+        "Jacket": 0,
+        "Skirt": 0,
+        "Neck": 0,
+        "self": 0
+      }
+    },
+    {
+      "time": 34.75,
+      "value": 0.0,
+      "before": {
+        "Cloak": 0,
+        "Head": 21,
+        "Jacket Hands": 0,
+        "Arms": 0,
+        "Jacket": 0,
+        "Skirt": 0,
+        "Neck": 0,
+        "self": 0
+      },
+      "after": {
+        "Cloak": 0,
+        "Head": 21,
+        "Jacket Hands": 0,
+        "Arms": 0,
+        "Jacket": 0,
+        "Skirt": 0,
+        "Neck": 0,
+        "self": 0
+      }
+    },
+    {
+      "time": 35.0,
+      "value": 0.0,
+      "before": {
+        "Cloak": 0,
+        "Head": 21,
+        "Jacket Hands": 0,
+        "Arms": 0,
+        "Jacket": 0,
+        "Skirt": 0,
+        "Neck": 0,
+        "self": 0
+      },
+      "after": {
+        "Cloak": 0,
+        "Head": 21,
+        "Jacket Hands": 0,
+        "Arms": 0,
+        "Jacket": 0,
+        "Skirt": 0,
+        "Neck": 0,
+        "self": 0
+      }
+    },
+    {
+      "time": 35.25,
+      "value": 0.0,
+      "before": {
+        "Cloak": 0,
+        "Head": 21,
+        "Jacket Hands": 0,
+        "Arms": 0,
+        "Jacket": 0,
+        "Skirt": 0,
+        "Neck": 0,
+        "self": 0
+      },
+      "after": {
+        "Cloak": 0,
+        "Head": 21,
+        "Jacket Hands": 0,
+        "Arms": 0,
+        "Jacket": 0,
+        "Skirt": 0,
+        "Neck": 0,
+        "self": 0
+      }
+    },
+    {
+      "time": 35.5,
+      "value": 0.0,
+      "before": {
+        "Cloak": 0,
+        "Head": 21,
+        "Jacket Hands": 0,
+        "Arms": 0,
+        "Jacket": 0,
+        "Skirt": 0,
+        "Neck": 0,
+        "self": 0
+      },
+      "after": {
+        "Cloak": 0,
+        "Head": 21,
+        "Jacket Hands": 0,
+        "Arms": 0,
+        "Jacket": 0,
+        "Skirt": 0,
+        "Neck": 0,
+        "self": 0
+      }
+    },
+    {
+      "time": 35.75,
+      "value": 0.0,
+      "before": {
+        "Cloak": 0,
+        "Head": 21,
+        "Jacket Hands": 0,
+        "Arms": 0,
+        "Jacket": 0,
+        "Skirt": 0,
+        "Neck": 0,
+        "self": 0
+      },
+      "after": {
+        "Cloak": 0,
+        "Head": 21,
+        "Jacket Hands": 0,
+        "Arms": 0,
+        "Jacket": 0,
+        "Skirt": 0,
+        "Neck": 0,
+        "self": 0
+      }
+    },
+    {
+      "time": 36.0,
+      "value": 0.0,
+      "before": {
+        "Cloak": 0,
+        "Head": 21,
+        "Jacket Hands": 0,
+        "Arms": 0,
+        "Jacket": 0,
+        "Skirt": 0,
+        "Neck": 0,
+        "self": 0
+      },
+      "after": {
+        "Cloak": 0,
+        "Head": 21,
+        "Jacket Hands": 0,
+        "Arms": 0,
+        "Jacket": 0,
+        "Skirt": 0,
+        "Neck": 0,
+        "self": 0
+      }
+    },
+    {
+      "time": 36.25,
+      "value": 0.0,
+      "before": {
+        "Cloak": 0,
+        "Head": 21,
+        "Jacket Hands": 0,
+        "Arms": 0,
+        "Jacket": 0,
+        "Skirt": 0,
+        "Neck": 0,
+        "self": 0
+      },
+      "after": {
+        "Cloak": 0,
+        "Head": 21,
+        "Jacket Hands": 0,
+        "Arms": 0,
+        "Jacket": 0,
+        "Skirt": 0,
+        "Neck": 0,
+        "self": 0
+      }
+    },
+    {
+      "time": 36.5,
+      "value": 0.0,
+      "before": {
+        "Cloak": 0,
+        "Head": 21,
+        "Jacket Hands": 0,
+        "Arms": 0,
+        "Jacket": 0,
+        "Skirt": 0,
+        "Neck": 0,
+        "self": 0
+      },
+      "after": {
+        "Cloak": 0,
+        "Head": 21,
+        "Jacket Hands": 0,
+        "Arms": 0,
+        "Jacket": 0,
+        "Skirt": 0,
+        "Neck": 0,
+        "self": 0
+      }
+    },
+    {
+      "time": 36.75,
+      "value": 0.0,
+      "before": {
+        "Cloak": 0,
+        "Head": 21,
+        "Jacket Hands": 0,
+        "Arms": 0,
+        "Jacket": 0,
+        "Skirt": 0,
+        "Neck": 0,
+        "self": 0
+      },
+      "after": {
+        "Cloak": 0,
+        "Head": 21,
+        "Jacket Hands": 0,
+        "Arms": 0,
+        "Jacket": 0,
+        "Skirt": 0,
+        "Neck": 0,
+        "self": 0
+      }
+    },
+    {
+      "time": 37.0,
+      "value": 0.0,
+      "before": {
+        "Cloak": 0,
+        "Head": 21,
+        "Jacket Hands": 0,
+        "Arms": 0,
+        "Jacket": 0,
+        "Skirt": 0,
+        "Neck": 0,
+        "self": 0
+      },
+      "after": {
+        "Cloak": 0,
+        "Head": 21,
+        "Jacket Hands": 0,
+        "Arms": 0,
+        "Jacket": 0,
+        "Skirt": 0,
+        "Neck": 0,
+        "self": 0
+      }
+    },
+    {
+      "time": 37.25,
+      "value": 0.0,
+      "before": {
+        "Cloak": 0,
+        "Head": 21,
+        "Jacket Hands": 0,
+        "Arms": 0,
+        "Jacket": 0,
+        "Skirt": 0,
+        "Neck": 0,
+        "self": 0
+      },
+      "after": {
+        "Cloak": 0,
+        "Head": 21,
+        "Jacket Hands": 0,
+        "Arms": 0,
+        "Jacket": 0,
+        "Skirt": 0,
+        "Neck": 0,
+        "self": 0
+      }
+    },
+    {
+      "time": 37.5,
+      "value": 0.0,
+      "before": {
+        "Cloak": 0,
+        "Head": 21,
+        "Jacket Hands": 0,
+        "Arms": 0,
+        "Jacket": 0,
+        "Skirt": 0,
+        "Neck": 0,
+        "self": 0
+      },
+      "after": {
+        "Cloak": 0,
+        "Head": 21,
+        "Jacket Hands": 0,
+        "Arms": 0,
+        "Jacket": 0,
+        "Skirt": 0,
+        "Neck": 0,
+        "self": 0
+      }
+    },
+    {
+      "time": 37.75,
+      "value": 0.0,
+      "before": {
+        "Cloak": 0,
+        "Head": 21,
+        "Jacket Hands": 0,
+        "Arms": 0,
+        "Jacket": 0,
+        "Skirt": 0,
+        "Neck": 0,
+        "self": 0
+      },
+      "after": {
+        "Cloak": 0,
+        "Head": 21,
+        "Jacket Hands": 0,
+        "Arms": 0,
+        "Jacket": 0,
+        "Skirt": 0,
+        "Neck": 0,
+        "self": 0
+      }
+    },
+    {
+      "time": 38.0,
+      "value": 0.0,
+      "before": {
+        "Cloak": 0,
+        "Head": 21,
+        "Jacket Hands": 0,
+        "Arms": 0,
+        "Jacket": 0,
+        "Skirt": 0,
+        "Neck": 0,
+        "self": 0
+      },
+      "after": {
+        "Cloak": 0,
+        "Head": 21,
+        "Jacket Hands": 0,
+        "Arms": 0,
+        "Jacket": 0,
+        "Skirt": 0,
+        "Neck": 0,
+        "self": 0
+      }
+    },
+    {
+      "time": 38.25,
+      "value": 0.0,
+      "before": {
+        "Cloak": 0,
+        "Head": 21,
+        "Jacket Hands": 0,
+        "Arms": 0,
+        "Jacket": 0,
+        "Skirt": 0,
+        "Neck": 0,
+        "self": 0
+      },
+      "after": {
+        "Cloak": 0,
+        "Head": 21,
+        "Jacket Hands": 0,
+        "Arms": 0,
+        "Jacket": 0,
+        "Skirt": 0,
+        "Neck": 0,
+        "self": 0
+      }
+    },
+    {
+      "time": 38.5,
+      "value": 0.0,
+      "before": {
+        "Cloak": 0,
+        "Head": 21,
+        "Jacket Hands": 0,
+        "Arms": 0,
+        "Jacket": 0,
+        "Skirt": 0,
+        "Neck": 0,
+        "self": 0
+      },
+      "after": {
+        "Cloak": 0,
+        "Head": 21,
+        "Jacket Hands": 0,
+        "Arms": 0,
+        "Jacket": 0,
+        "Skirt": 0,
+        "Neck": 0,
+        "self": 0
+      }
+    },
+    {
+      "time": 38.75,
+      "value": 0.0,
+      "before": {
+        "Cloak": 0,
+        "Head": 21,
+        "Jacket Hands": 0,
+        "Arms": 0,
+        "Jacket": 0,
+        "Skirt": 0,
+        "Neck": 0,
+        "self": 0
+      },
+      "after": {
+        "Cloak": 0,
+        "Head": 21,
+        "Jacket Hands": 0,
+        "Arms": 0,
+        "Jacket": 0,
+        "Skirt": 0,
+        "Neck": 0,
+        "self": 0
+      }
+    },
+    {
+      "time": 39.0,
+      "value": 0.0,
+      "before": {
+        "Cloak": 0,
+        "Head": 21,
+        "Jacket Hands": 0,
+        "Arms": 0,
+        "Jacket": 0,
+        "Skirt": 0,
+        "Neck": 0,
+        "self": 0
+      },
+      "after": {
+        "Cloak": 0,
+        "Head": 21,
+        "Jacket Hands": 0,
+        "Arms": 0,
+        "Jacket": 0,
+        "Skirt": 0,
+        "Neck": 0,
+        "self": 0
+      }
+    },
+    {
+      "time": 39.25,
+      "value": 0.0,
+      "before": {
+        "Cloak": 0,
+        "Head": 21,
+        "Jacket Hands": 0,
+        "Arms": 0,
+        "Jacket": 0,
+        "Skirt": 0,
+        "Neck": 0,
+        "self": 0
+      },
+      "after": {
+        "Cloak": 0,
+        "Head": 21,
+        "Jacket Hands": 0,
+        "Arms": 0,
+        "Jacket": 0,
+        "Skirt": 0,
+        "Neck": 0,
+        "self": 0
+      }
+    },
+    {
+      "time": 39.5,
+      "value": 0.0,
+      "before": {
+        "Cloak": 0,
+        "Head": 21,
+        "Jacket Hands": 0,
+        "Arms": 0,
+        "Jacket": 0,
+        "Skirt": 0,
+        "Neck": 0,
+        "self": 0
+      },
+      "after": {
+        "Cloak": 0,
+        "Head": 21,
+        "Jacket Hands": 0,
+        "Arms": 0,
+        "Jacket": 0,
+        "Skirt": 0,
+        "Neck": 0,
+        "self": 0
+      }
+    },
+    {
+      "time": 39.75,
+      "value": 0.0,
+      "before": {
+        "Cloak": 0,
+        "Head": 21,
+        "Jacket Hands": 0,
+        "Arms": 0,
+        "Jacket": 0,
+        "Skirt": 0,
+        "Neck": 0,
+        "self": 0
+      },
+      "after": {
+        "Cloak": 0,
+        "Head": 21,
+        "Jacket Hands": 0,
+        "Arms": 0,
+        "Jacket": 0,
+        "Skirt": 0,
+        "Neck": 0,
+        "self": 0
+      }
+    },
+    {
+      "time": 40.0,
+      "value": 0.0,
+      "before": {
+        "Cloak": 0,
+        "Head": 21,
+        "Jacket Hands": 0,
+        "Arms": 0,
+        "Jacket": 0,
+        "Skirt": 0,
+        "Neck": 0,
+        "self": 0
+      },
+      "after": {
+        "Cloak": 0,
+        "Head": 21,
+        "Jacket Hands": 0,
+        "Arms": 0,
+        "Jacket": 0,
+        "Skirt": 0,
+        "Neck": 0,
+        "self": 0
+      }
+    }
+  ],
+  "limitations": "Discrete BVH face pairs; no penetration depth, continuous collision guarantee, general physics or unseen-object validation."
+}

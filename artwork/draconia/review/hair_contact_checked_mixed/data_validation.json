@@ -1,0 +1,10 @@
+{
+  "source_sha256_matches": true,
+  "existing_shapes_and_drivers_preserved": true,
+  "existing_shape_action_curves_preserved": true,
+  "added_key_matches_original_shape": true,
+  "keyframes": 157,
+  "sampled_values": 313,
+  "max_shuffled_key_error": 4.470348362317633e-10,
+  "identical_cache_files": 80
+}

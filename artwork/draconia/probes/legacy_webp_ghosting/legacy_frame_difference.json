@@ -1,0 +1,16 @@
+{
+  "frame": 40,
+  "size": [
+    320,
+    320
+  ],
+  "alpha_diff_bbox": [
+    58,
+    21,
+    258,
+    304
+  ],
+  "alpha_differing_pixels": 3431,
+  "alpha_difference_above_128": 2517,
+  "explanation": "Legacy ffmpeg WebP decoded frame versus separately rendered Blender PNG for the same action; intended as evidence of ghosting, not a model deformation metric."
+}

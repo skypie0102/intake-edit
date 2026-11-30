@@ -1,0 +1,6 @@
+HAIR_CONTACT_COMPARISON {"start": 1, "end": 45, "subdivisions": 8, "samples": 353, "max_bone_matrix_difference": 0.0, "max_original_driver_difference": 0.0, "max_hair_vertex_displacement": 0.0, "summary": {"Cloak": {"before_max": 0, "after_max": 0, "improved": 0, "equal": 353, "worse": 0}, "Head": {"before_max": 21, "after_max": 21, "improved": 0, "equal": 353, "worse": 0}, "Jacket Hands": {"before_max": 0, "after_max": 0, "improved": 0, "equal": 353, "worse": 0}, "Arms": {"before_max": 0, "after_max": 0, "improved": 0, "equal": 353, "worse": 0}, "Jacket": {"before_max": 0, "after_max": 0, "improved": 0, "equal": 353, "worse": 0}, "Skirt": {"before_max": 0, "after_max": 0, "improved": 0, "equal": 353, "worse": 0}, "Neck": {"before_max": 0, "after_max": 0, "improved": 0, "equal": 353, "worse": 0}, "self": {"before_max": 0, "after_max": 0, "improved": 0, "equal": 353, "worse": 0}}}
+Blender 4.3.2
+Read blend: "/tmp/draconia-contact-turn-source/turn.blend"
+Read blend: "/tmp/draconia-contact-turn-final/turn.blend"
+
+Blender quit

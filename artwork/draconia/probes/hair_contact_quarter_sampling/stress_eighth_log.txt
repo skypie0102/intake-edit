@@ -1,0 +1,6 @@
+HAIR_CONTACT_COMPARISON {"start": 1, "end": 40, "subdivisions": 8, "samples": 313, "max_bone_matrix_difference": 0.0, "max_original_driver_difference": 0.0, "max_hair_vertex_displacement": 0.034613341193252836, "summary": {"Cloak": {"before_max": 182, "after_max": 163, "improved": 174, "equal": 137, "worse": 2}, "Head": {"before_max": 21, "after_max": 21, "improved": 0, "equal": 313, "worse": 0}, "Jacket Hands": {"before_max": 41, "after_max": 41, "improved": 71, "equal": 240, "worse": 2}, "Arms": {"before_max": 0, "after_max": 0, "improved": 0, "equal": 313, "worse": 0}, "Jacket": {"before_max": 0, "after_max": 0, "improved": 0, "equal": 313, "worse": 0}, "Skirt": {"before_max": 0, "after_max": 0, "improved": 0, "equal": 313, "worse": 0}, "Neck": {"before_max": 0, "after_max": 0, "improved": 0, "equal": 313, "worse": 0}, "self": {"before_max": 0, "after_max": 0, "improved": 0, "equal": 313, "worse": 0}}}
+Blender 4.3.2
+Read blend: "/tmp/draconia-hair-contact-stress-input/stress.blend"
+Read blend: "/tmp/draconia-hair-contact-stress-output/stress.blend"
+
+Blender quit

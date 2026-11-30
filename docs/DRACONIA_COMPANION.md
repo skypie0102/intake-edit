@@ -163,3 +163,9 @@ A separate [back-seam UV study](../artwork/draconia/README.md) darkens the narro
 ## Head-aware hair shoulder corrective — 2026-11-30
 
 A separate [head-aware shoulder corrective](../artwork/draconia/README.md) preserves the neutral pose while reducing the tested mixed-motion hair/cloak peak from 55 to 4 polygon pairs at sampled whole and half frames. An expanded static arm/head grid found no increase in the checked hair pair counts, but substantial extreme-pose overlaps remain. The scene, helper-driver tests, poses, demos and a separate 40-frame garment cache are saved. The pose driver is not collision response; hair and garment physics and Android/runtime validation remain unfinished.
+
+## Sampled hair-contact bake and preview correction — 2026-11-30
+
+A separate [animation-specific hair-contact bake](../artwork/draconia/README.md) adds a small keyed shoulder-hair correction chosen from sampled hair/garment geometry. In the saved mixed motion, an independent 1/32-frame check reports no hair/cloak polygon pairs and no increases in other checked hair-pair counts; the neutral rig and existing shoulder driver remain preserved. An extreme-motion test still reaches 183 hair/cloak pairs. This is an offline sampled corrective, not collision-aware runtime physics or a guarantee for other motions. The source, caches, scripts, reports and stress tests are saved.
+
+The prior ffmpeg-generated transparent WebP previews could retain ghost frames. Review previews have been regenerated with frame-by-frame alpha/visible-pixel verification, and the earlier files and an example are archived. Earlier downloaded preview copies may be misleading.
