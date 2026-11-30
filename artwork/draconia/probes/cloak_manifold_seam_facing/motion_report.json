@@ -1,0 +1,242 @@
+{
+  "1": {
+    "area_min_ratio": 1.0,
+    "flips_vs_rest": 0,
+    "self_pairs": 0,
+    "max_rest_vertex_motion": 0.0
+  },
+  "2": {
+    "area_min_ratio": 0.11240372013803658,
+    "flips_vs_rest": 1,
+    "self_pairs": 2,
+    "max_rest_vertex_motion": 0.027943381212255227
+  },
+  "3": {
+    "area_min_ratio": 0.9075417704949998,
+    "flips_vs_rest": 0,
+    "self_pairs": 0,
+    "max_rest_vertex_motion": 0.028687054040749716
+  },
+  "4": {
+    "area_min_ratio": 0.7836314255343901,
+    "flips_vs_rest": 0,
+    "self_pairs": 4,
+    "max_rest_vertex_motion": 0.029043351201366478
+  },
+  "5": {
+    "area_min_ratio": 0.8375142107602558,
+    "flips_vs_rest": 0,
+    "self_pairs": 4,
+    "max_rest_vertex_motion": 0.030944770554684347
+  },
+  "6": {
+    "area_min_ratio": 0.8207449444914882,
+    "flips_vs_rest": 0,
+    "self_pairs": 4,
+    "max_rest_vertex_motion": 0.03330882454411917
+  },
+  "7": {
+    "area_min_ratio": 0.8306635830762149,
+    "flips_vs_rest": 0,
+    "self_pairs": 4,
+    "max_rest_vertex_motion": 0.036120876549295904
+  },
+  "8": {
+    "area_min_ratio": 0.811317463529454,
+    "flips_vs_rest": 0,
+    "self_pairs": 6,
+    "max_rest_vertex_motion": 0.03814445354443887
+  },
+  "9": {
+    "area_min_ratio": 0.7587325950411762,
+    "flips_vs_rest": 0,
+    "self_pairs": 7,
+    "max_rest_vertex_motion": 0.040821515565107595
+  },
+  "10": {
+    "area_min_ratio": 0.8095584697202497,
+    "flips_vs_rest": 0,
+    "self_pairs": 8,
+    "max_rest_vertex_motion": 0.04361129089060764
+  },
+  "11": {
+    "area_min_ratio": 0.7378947892830009,
+    "flips_vs_rest": 0,
+    "self_pairs": 9,
+    "max_rest_vertex_motion": 0.04572430892044339
+  },
+  "12": {
+    "area_min_ratio": 0.7781567239445066,
+    "flips_vs_rest": 0,
+    "self_pairs": 8,
+    "max_rest_vertex_motion": 0.048898156616140165
+  },
+  "13": {
+    "area_min_ratio": 0.7586085836005182,
+    "flips_vs_rest": 0,
+    "self_pairs": 8,
+    "max_rest_vertex_motion": 0.05267221952524125
+  },
+  "14": {
+    "area_min_ratio": 0.600759164354878,
+    "flips_vs_rest": 0,
+    "self_pairs": 7,
+    "max_rest_vertex_motion": 0.056265371393784805
+  },
+  "15": {
+    "area_min_ratio": 0.5097261795170718,
+    "flips_vs_rest": 0,
+    "self_pairs": 8,
+    "max_rest_vertex_motion": 0.058428586043702005
+  },
+  "16": {
+    "area_min_ratio": 0.48493476609940966,
+    "flips_vs_rest": 0,
+    "self_pairs": 7,
+    "max_rest_vertex_motion": 0.060502873051347834
+  },
+  "17": {
+    "area_min_ratio": 0.46382153620889344,
+    "flips_vs_rest": 0,
+    "self_pairs": 8,
+    "max_rest_vertex_motion": 0.06177875510496909
+  },
+  "18": {
+    "area_min_ratio": 0.4471172854708189,
+    "flips_vs_rest": 0,
+    "self_pairs": 9,
+    "max_rest_vertex_motion": 0.06264941793496867
+  },
+  "19": {
+    "area_min_ratio": 0.43638786125436674,
+    "flips_vs_rest": 0,
+    "self_pairs": 10,
+    "max_rest_vertex_motion": 0.06300316482750033
+  },
+  "20": {
+    "area_min_ratio": 0.43262834758097796,
+    "flips_vs_rest": 0,
+    "self_pairs": 8,
+    "max_rest_vertex_motion": 0.06365127852651495
+  },
+  "21": {
+    "area_min_ratio": 0.4360331483971564,
+    "flips_vs_rest": 0,
+    "self_pairs": 9,
+    "max_rest_vertex_motion": 0.06274856707042648
+  },
+  "22": {
+    "area_min_ratio": 0.4457762371155517,
+    "flips_vs_rest": 0,
+    "self_pairs": 9,
+    "max_rest_vertex_motion": 0.06219617239364314
+  },
+  "23": {
+    "area_min_ratio": 0.46100904154704875,
+    "flips_vs_rest": 0,
+    "self_pairs": 8,
+    "max_rest_vertex_motion": 0.06133346753474469
+  },
+  "24": {
+    "area_min_ratio": 0.480481387326315,
+    "flips_vs_rest": 0,
+    "self_pairs": 8,
+    "max_rest_vertex_motion": 0.060288195529110966
+  },
+  "25": {
+    "area_min_ratio": 0.5030264704037454,
+    "flips_vs_rest": 0,
+    "self_pairs": 7,
+    "max_rest_vertex_motion": 0.05888351062053035
+  },
+  "26": {
+    "area_min_ratio": 0.5404491263683053,
+    "flips_vs_rest": 0,
+    "self_pairs": 7,
+    "max_rest_vertex_motion": 0.05701087838028833
+  },
+  "27": {
+    "area_min_ratio": 0.7490751980883543,
+    "flips_vs_rest": 0,
+    "self_pairs": 8,
+    "max_rest_vertex_motion": 0.05444270345267086
+  },
+  "28": {
+    "area_min_ratio": 0.7882286093589282,
+    "flips_vs_rest": 0,
+    "self_pairs": 8,
+    "max_rest_vertex_motion": 0.05208729863734224
+  },
+  "29": {
+    "area_min_ratio": 0.7974427126739291,
+    "flips_vs_rest": 0,
+    "self_pairs": 8,
+    "max_rest_vertex_motion": 0.050292944562733144
+  },
+  "30": {
+    "area_min_ratio": 0.7318321565415432,
+    "flips_vs_rest": 0,
+    "self_pairs": 8,
+    "max_rest_vertex_motion": 0.047750309010005536
+  },
+  "31": {
+    "area_min_ratio": 0.8067751092700159,
+    "flips_vs_rest": 0,
+    "self_pairs": 6,
+    "max_rest_vertex_motion": 0.04622102392696561
+  },
+  "32": {
+    "area_min_ratio": 0.7106641669745748,
+    "flips_vs_rest": 0,
+    "self_pairs": 6,
+    "max_rest_vertex_motion": 0.045580772555846555
+  },
+  "33": {
+    "area_min_ratio": 0.6989671829033489,
+    "flips_vs_rest": 0,
+    "self_pairs": 6,
+    "max_rest_vertex_motion": 0.04272114058445732
+  },
+  "34": {
+    "area_min_ratio": 0.7133876644507545,
+    "flips_vs_rest": 0,
+    "self_pairs": 4,
+    "max_rest_vertex_motion": 0.04049125969467096
+  },
+  "35": {
+    "area_min_ratio": 0.7084864001902759,
+    "flips_vs_rest": 0,
+    "self_pairs": 4,
+    "max_rest_vertex_motion": 0.03818838808627184
+  },
+  "36": {
+    "area_min_ratio": 0.712621030010099,
+    "flips_vs_rest": 0,
+    "self_pairs": 4,
+    "max_rest_vertex_motion": 0.036952960007548205
+  },
+  "37": {
+    "area_min_ratio": 0.7185380229656867,
+    "flips_vs_rest": 0,
+    "self_pairs": 4,
+    "max_rest_vertex_motion": 0.03553366832480269
+  },
+  "38": {
+    "area_min_ratio": 0.7171384078832707,
+    "flips_vs_rest": 0,
+    "self_pairs": 0,
+    "max_rest_vertex_motion": 0.03471791860623274
+  },
+  "39": {
+    "area_min_ratio": 0.7128808379959269,
+    "flips_vs_rest": 0,
+    "self_pairs": 0,
+    "max_rest_vertex_motion": 0.03429193033508563
+  },
+  "40": {
+    "area_min_ratio": 0.7220706080430928,
+    "flips_vs_rest": 0,
+    "self_pairs": 0,
+    "max_rest_vertex_motion": 0.03436412076095606
+  }
+}

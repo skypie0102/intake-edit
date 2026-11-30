@@ -16,16 +16,17 @@ The user-provided archive and original Blender scene are preserved at `artwork/d
 
 - **Latest experimental neutral scene:** [`Draconia_collar_relax_study.blend`](../artwork/draconia/Draconia_collar_relax_study.blend). It contains the wand-free symmetrical T-pose, slimmer cloak/sleeves, face controls, hair spring rig, right-shoulder hair corrective and experimental cloak/skirt cloth. It is an unapproved candidate, not a finished model. Its garment cloth is unbaked.
 - **Previous neutral checkpoint:** [`Draconia_hair_shoulder_vector.blend`](../artwork/draconia/Draconia_hair_shoulder_vector.blend). Keep it for comparison, especially because the latest collar trial worsens a few tested contacts.
+- **New topology study, not yet preferred:** [`Draconia_cloak_manifold_study.blend`](../artwork/draconia/Draconia_cloak_manifold_study.blend) removes two narrow center strips and leaves a closed, consistently oriented cloak with no non-manifold vertices, but exposes a green line down the center back. It also worsens some sampled cloak/skirt contacts. Its editable demo, comparisons, and separately baked 40-frame garment cache are in `review/cloak_manifold_mixed` and `review/cloak_manifold_baked`; the cache folder must accompany its `.blend`. Continue visual seam repair before adopting it. The removed strips remain in the collar reference.
 - **Latest mixed-motion demo:** [`review/collar_relax_mixed/mixed_motion_demo.blend`](../artwork/draconia/review/collar_relax_mixed/mixed_motion_demo.blend). It is a diagnostic action, not the neutral rest file or a final performance. [Preview](../artwork/draconia/review/collar_relax_mixed/mixed_preview.webp).
 - **Baked garment demo:** [`review/collar_relax_baked/mixed_cloth.blend`](../artwork/draconia/review/collar_relax_baked/mixed_cloth.blend). Its external `blendcache_mixed_cloth/` directory is essential: copy/download the directory and `.blend` together, keeping both names unchanged. The baked range is only frames 1–40 of this diagnostic action. The earlier `review/garment_baked_mixed/` is a separate preserved comparison.
-- **Rejected trial:** `probes/collar_relax_005/` contains a weaker collar adjustment that made the tie disappear in a moving view. Do not treat a lower polygon-pair count as sufficient evidence of visual improvement.
-- **Center-seam research:** `probes/cloak_seam_topology/` preserves four rejected split/pin/weld/sew trials, their demos and results. The source has 28 four-face edges at the center seam. Simple splitting opened the seam, and tested constraints introduced other tradeoffs; see the probe README before trying a topology repair. The current neutral candidate remains the collar study.
+- **Earlier trial:** `probes/collar_relax_005/` contains a weaker collar adjustment with some contact-count regressions. Correction: a prior claim that its tie disappeared was wrong; pixels in the saved frame-20 renders show the tie in both. Do not treat a lower polygon-pair count as sufficient evidence of visual improvement.
+- **Center-seam research:** `probes/cloak_seam_topology/` preserves four rejected split/pin/weld/sew trials, their demos and results. `probes/cloak_manifold_seam_facing/` preserves a Surface Deform overlay that reduced the green seam but deformed poorly. The source has 28 four-face edges at the center seam. Simple splitting opened the seam, and tested constraints introduced other tradeoffs; see the probe README before trying a topology repair. The current neutral candidate remains the collar study.
 
 The latest neutral scene's hair is driven by three weighted tip bones with an angular-lag bake per animation, **not** hair cloth and **not** a collision solver. The `ShoulderClearance.R` shape key responds to the right upper arm's local X rotation over approximately 0.35–0.5 radians; it is a pose-specific corrective and not general collision response. The neutral scene does not contain a final hair animation bake. For each actual animation, bake hair tip motion separately with `scripts/bake_hair_springs.py`, use a suitable pre-roll and test the result. The original history and limitations are in the asset README.
 
 ## What has and has not been checked
 
-The work was done with Blender 4.3.2. The latest neutral geometry check confirms symmetric rest bones and cloak positions, packed textures, the gaze drivers, the absence of the wand, and cloth/self-collision settings. The collar adjustment preserves cloak topology; in that rest check, detected non-adjacent cloak self-pairs fall from 330 to 316 and cloak/jacket pairs from 90 to 86. Counts are BVH surface-polygon pairs, not penetration depth or a count of visible defects; the cloak has layers/seams that also need inspection.
+The work was done with Blender 4.3.2. The latest neutral geometry check confirms symmetric rest bones and cloak positions, packed textures, the gaze drivers, the absence of the wand, and cloth/self-collision settings. The newer manifold study preserves those checks and surviving face geometry/UVs/weights, but its exposed green rear seam remains unresolved. The collar adjustment preserves cloak topology; in that rest check, detected non-adjacent cloak self-pairs fall from 330 to 316 and cloak/jacket pairs from 90 to 86. Counts are BVH surface-polygon pairs, not penetration depth or a count of visible defects; the cloak has layers/seams that also need inspection.
 
 The separate 40-frame mixed motion compares matching head, torso and upper-arm transforms: cloak self-pair counts are lower at all 40 integer and 39 half frames, with the integer peak 352 to 340. Cloak/jacket integer peak changes 120 to 105, but one integer sample worsens; cloak/skirt also worsens at one integer sample. Nine sampled lowering poses include one worse cloak/jacket and one worse cloak/skirt sample; the nine wrist samples have no worse checked pair counts. Hair/cloak contacts remain during mixed motion and hair/head attachment-area pairs remain. Only those diagnostic motions/times and listed object pairs were tested. Reports, screenshots, editable motion demo and comparison scripts are in `artwork/draconia/review/collar_relax_*` and `artwork/draconia/scripts/`.
 
@@ -35,7 +36,16 @@ The separate garment demo has skirt and cloak disk caches for frames 1–40. Aft
 
 ## Rebuild and verify
 
-Run from the repository root. These two commands **overwrite** `Draconia_collar_relax_study.blend`; back up any edits first. The validation command reads the prior and new neutral scenes and writes the report.
+Run from the repository root. To rebuild and validate the separate manifold experiment (the build overwrites its named output, so back up edits first):
+
+```sh
+blender -b --threads 2 --disable-autoexec --python-exit-code 1 --python artwork/draconia/scripts/build_cloak_manifold_study.py
+blender -b --threads 2 --disable-autoexec --python-exit-code 1 --python artwork/draconia/scripts/check_cloak_manifold_study.py
+```
+
+The mixed-motion comparison and 45-frame head-turn/nod whole/half-frame reports are under `review/cloak_manifold_*`. The manifold version has no detected hair/cloak pairs at the sampled head-turn/nod times, but still has the rear green line, some worse cloak/skirt samples, and other unfinished collisions.
+
+The following two commands **overwrite** `Draconia_collar_relax_study.blend`; back up any edits first. The validation command reads the prior and new neutral scenes and writes the report.
 
 ```sh
 blender -b --threads 2 --disable-autoexec --python-exit-code 1 --python artwork/draconia/scripts/build_collar_relax_study.py
@@ -61,7 +71,7 @@ blender -b --threads 2 --disable-autoexec --python-exit-code 1 --python artwork/
 
 ## Suggested next work
 
-1. Investigate cloak self-intersections in neutral around shoulders, sleeve interiors, collar, lining and seams, distinguishing intended connected/layered surfaces from visible clipping. Review `probes/cloak_seam_topology/README.md` before repeating the four tested center-seam approaches. Examine actual rendered frames and topology, not only pair totals. Avoid broad smoothing: a smaller relaxation hid the tie, and stronger passes flipped or collapsed faces in probes.
+1. Investigate cloak self-intersections in neutral around shoulders, sleeve interiors, collar, lining and seams, distinguishing intended connected/layered surfaces from visible clipping. Review `probes/cloak_seam_topology/README.md` before repeating the four tested center-seam approaches. Examine actual rendered frames and topology, not only pair totals. Avoid broad smoothing: stronger passes flipped or collapsed faces in probes.
 2. Develop localized, symmetric geometry/weight or collision-proxy changes in a **new** scene. Compare rest geometry, full mixed motion, half frames, arm lowering and wrist bending against the prior scene; inspect the tie and front, side, rear and inside. Keep candidate and prior files intact, and report regressions.
 3. Address remaining hair collisions with real collision-aware behavior or well-tested animation-specific corrective work; review the 21 hair/head attachment pairs before changing the hairline. Validate cloth simulation, cache portability, warm-up and chosen real motions. Do not describe any of this as finished until verified.
 4. Keep the handoff and asset README current with the actual best candidate, how to reproduce it, tests and unresolved issues. Commit and push the editable files, external cache directories when used, scripts, reports and previews to the project branch so another person can recover the work.

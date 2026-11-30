@@ -1,0 +1,56 @@
+{
+  "region_xyxy": [
+    210,
+    215,
+    260,
+    270
+  ],
+  "baseline_green_pixels": 595,
+  "probe_green_pixels": 595,
+  "green_mask_different_pixels": 0,
+  "sample_pixels": {
+    "(237, 240)": {
+      "baseline": [
+        35,
+        100,
+        55,
+        255
+      ],
+      "probe": [
+        35,
+        100,
+        55,
+        255
+      ]
+    },
+    "(237, 250)": {
+      "baseline": [
+        117,
+        146,
+        126,
+        255
+      ],
+      "probe": [
+        117,
+        146,
+        126,
+        255
+      ]
+    },
+    "(237, 260)": {
+      "baseline": [
+        33,
+        96,
+        53,
+        255
+      ],
+      "probe": [
+        33,
+        96,
+        53,
+        255
+      ]
+    }
+  },
+  "interpretation": "The green tie remains visible in this frame in both saved renders; this is not a full visual equivalence check."
+}

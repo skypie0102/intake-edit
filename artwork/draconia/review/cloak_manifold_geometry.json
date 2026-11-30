@@ -1,0 +1,44 @@
+{
+  "before_topology": {
+    "vertices": 1039,
+    "edges": 2119,
+    "faces": 1082,
+    "edges_by_face_count": {
+      "2": 2091,
+      "4": 28
+    },
+    "nonmanifold_vertices": 30,
+    "inconsistent_edges": 0
+  },
+  "after_topology": {
+    "vertices": 987,
+    "edges": 1985,
+    "faces": 998,
+    "edges_by_face_count": {
+      "2": 1985
+    },
+    "nonmanifold_vertices": 0,
+    "inconsistent_edges": 0
+  },
+  "removed_faces": 84,
+  "surviving_face_attribute_mismatches": 0,
+  "mirror_error": 1.2013700256829907e-07,
+  "rest_pair_counts_before": {
+    "Skirt": 9,
+    "Jacket": 86,
+    "Jacket Hands": 8,
+    "Hair": 0,
+    "Arms": 0,
+    "Legs": 0,
+    "self": 316
+  },
+  "rest_pair_counts_after": {
+    "Skirt": 9,
+    "Jacket": 86,
+    "Jacket Hands": 8,
+    "Hair": 0,
+    "Arms": 0,
+    "Legs": 0,
+    "self": 296
+  }
+}
