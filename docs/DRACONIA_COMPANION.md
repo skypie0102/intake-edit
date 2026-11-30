@@ -95,3 +95,7 @@ A separate packed Blender candidate with horizontal arms in the armature rest po
 ## Undersleeve clearance study — 2026-11-30
 
 A new packed [sleeve-clearance candidate](../artwork/draconia/README.md) retains the T-pose and tapers the hidden undersleeves inward. In nine sampled frames of a test motion, measured cloak/undersleeve polygon-pair overlaps decrease compared with the preserved T-pose source, while undersleeve/hand counts remain similar and a few individual samples increase. The cloak still stretches and other intersections remain. Saved baseline and candidate reports and renders document the test; the rig and cloth simulation are not finished.
+
+## Underarm drape study — 2026-11-30
+
+A further [underarm drape candidate](../artwork/draconia/README.md) narrows the stretched cloak panels and adjusts the hidden undersleeves, with the earlier scenes retained. Compared with the sleeve-clearance scene, two sampled motion diagnostics show fewer cloak/undersleeve and, in the arm-lowering test, cloak/skirt polygon overlaps. Some sleeve/hand overlaps increase. The cloak and collision setup remain experimental; saved comparison reports and renders do not establish production readiness.

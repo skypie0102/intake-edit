@@ -58,3 +58,22 @@ blender -b --disable-autoexec --python-exit-code 1 --threads 4 --python artwork/
 ```
 
 The saved [baseline](review/sleeve_baseline/intersection_report.json) and [candidate](review/sleeve_clearance/intersection_report.json) reports show cloak/undersleeve polygon-pair counts decreasing from 334–355 to 128–142 over the nine sampled frames. Undersleeve/hand counts range from 32–42 in both; at two samples the candidate count is two or fewer pairs higher. The posed cloak/hand count still reaches 12 pairs, cloak/jacket up to 118, and cloak/skirt up to 8. Some intersecting surfaces are intentional layers or attachment geometry; pair counts are a coarse diagnostic, not a measure of visible defects, penetration depth, or absence of collisions. The sample images show the cloak still stretches into broad underarm panels. Further manual topology and skinning work, clearance analysis, additional poses and visual review are needed, including animation-specific tests and final cache bakes. No production animation or device test was performed.
+
+## Underarm drape study — 2026-11-30
+
+`Draconia_underarm_drape.blend` is a further experimental candidate; `Draconia_sleeve_clearance.blend` and earlier scenes remain intact. Its cloak underarm panels were drawn inward symmetrically, and the hidden undersleeves narrowed further in the mid-arm region. This reduces the broad stretched-panel silhouette in the front and back views. It preserves the existing standing T-pose and experimental, unbaked cloth settings; the change does not create a finished production rig.
+
+Rebuild from the preceding study (overwrites only this output scene, so back up edits first):
+
+```sh
+blender -b --disable-autoexec --python-exit-code 1 --python artwork/draconia/scripts/build_underarm_drape.py
+```
+
+The existing `check_sleeve_clearance.py` was run with this scene to repeat the nine-sample, 40-frame mixed-motion comparison. `check_arm_lowering.py` adds a second diagnostic in which both arms lower and the elbows bend before returning to the T-pose. Each simulates sequentially, checks rest symmetry and gaze drivers, and emits rendered views and polygon-intersection reports. Reproduce the lowering comparison with:
+
+```sh
+blender -b --disable-autoexec --python-exit-code 1 --threads 4 --python artwork/draconia/scripts/check_arm_lowering.py -- artwork/draconia/Draconia_sleeve_clearance.blend /tmp/draconia-lowering-baseline
+blender -b --disable-autoexec --python-exit-code 1 --threads 4 --python artwork/draconia/scripts/check_arm_lowering.py -- artwork/draconia/Draconia_underarm_drape.blend /tmp/draconia-lowering-underarm
+```
+
+Results and views are preserved in `review/underarm_drape`, `review/lowering_baseline`, and `review/lowering_underarm`. Across the mixed-motion samples, cloak/undersleeve intersection counts change from 128–142 to 109–122, while undersleeve/hand counts change from 32–42 to 32–45. In the arm-lowering samples, cloak/skirt changes from 0–43 to 0–9 and cloak/undersleeve from 128–188 to 96–122, while undersleeve/hand changes from 28–60 to 36–68. These are polygon-pair counts, not visible defect counts, and the individual samples may move in either direction. Some overlaps are intentional garment layers; the sampled range is not a guarantee for all poses. Remaining sleeve/hand and cloak/jacket intersections, underarm deformation, appearance of the green lining, other untested collisions, and natural cloth movement require further inspection and correction. The cache remains unbaked and no app or device validation was performed.
