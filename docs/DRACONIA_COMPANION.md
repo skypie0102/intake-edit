@@ -107,3 +107,7 @@ A new [cuff-clearance candidate](../artwork/draconia/README.md) retracts the hid
 The neutral cloak/jacket overlap is concentrated at the collar and shoulders. An outward collar trial reduced its polygon-pair count but visibly opened the neckline and increased hair/cloak overlaps, so it was rejected. Current motion checks additionally report hair/cloak and hair/jacket pairs; earlier baseline reports did not include them. Those contact regions remain unresolved.
 
 The expanded motion diagnostics revealed substantial hair/cloak polygon overlaps during simulation. Two hair-pinning probes and their sampled reports are preserved, but neither is adopted as a fix: overlap remains and head-motion behavior needs testing.
+
+## Slimmer cloak sleeve study — 2026-11-30
+
+A separate packed [slimmer cloak candidate](../artwork/draconia/README.md) reduces the sleeve cross-section and adjusts the inner layers and forearm weights. Its comparison renders, 40-frame sampled diagnostics, geometry checks, and build script are preserved; the cuff-clearance scene remains intact. Physics is not finished: cloth is unbaked and hair/cloak and collar overlaps remain, and the appearance has not been approved.

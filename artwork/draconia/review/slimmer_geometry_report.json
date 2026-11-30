@@ -1,0 +1,23 @@
+{
+  "Cloak": {
+    "polygons": 1082,
+    "min_area_ratio": 0.361900452627539,
+    "median_area_ratio": 1.0,
+    "flipped_faces": [],
+    "faces_below_quarter_area": []
+  },
+  "Jacket Hands": {
+    "polygons": 120,
+    "min_area_ratio": 0.3856387014164403,
+    "median_area_ratio": 0.683883417472178,
+    "flipped_faces": [],
+    "faces_below_quarter_area": []
+  },
+  "Arms": {
+    "polygons": 84,
+    "min_area_ratio": 0.4069218030308906,
+    "median_area_ratio": 0.9124096991550142,
+    "flipped_faces": [],
+    "faces_below_quarter_area": []
+  }
+}
