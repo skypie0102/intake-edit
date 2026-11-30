@@ -1,0 +1,39 @@
+{
+  "frame": 1,
+  "intersecting_polygon_pairs": 90,
+  "cloak": {
+    "unique_polygons": 57,
+    "centroid_bounds": {
+      "x": [
+        -0.22968228161334991,
+        0.22927702963352203
+      ],
+      "y": [
+        -0.08127180486917496,
+        0.08975718170404434
+      ],
+      "z": [
+        1.352141261100769,
+        1.439045786857605
+      ]
+    }
+  },
+  "jacket": {
+    "unique_polygons": 16,
+    "centroid_bounds": {
+      "x": [
+        -0.2141045331954956,
+        0.22844251990318298
+      ],
+      "y": [
+        -0.10026650130748749,
+        0.08498364686965942
+      ],
+      "z": [
+        1.325569987297058,
+        1.434671401977539
+      ]
+    }
+  },
+  "interpretation": "Polygon centroid bounds do not establish whether intersections are visible or intentional."
+}

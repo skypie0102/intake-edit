@@ -54,7 +54,7 @@ def inspect(frame):
     dg = bpy.context.evaluated_depsgraph_get()
     objs = {n: meshdata(bpy.data.objects[n], dg) for n in ('Cloak','Skirt','Hair','Head','Jacket','Jacket Hands','Arms','Legs')}
     trees = {n: BVHTree.FromPolygons(v, p, all_triangles=False) for n,(v,p) in objs.items()}
-    pairs = [('Cloak','Skirt'),('Cloak','Jacket'),('Cloak','Jacket Hands'),('Cloak','Arms'),('Cloak','Legs'),('Skirt','Legs'),('Hair','Head'),('Jacket Hands','Arms')]
+    pairs = [('Cloak','Skirt'),('Cloak','Jacket'),('Cloak','Jacket Hands'),('Cloak','Arms'),('Cloak','Legs'),('Skirt','Legs'),('Hair','Head'),('Hair','Cloak'),('Hair','Jacket'),('Jacket Hands','Arms')]
     hits = {a+' / '+b:len(trees[a].overlap(trees[b])) for a,b in pairs}
     print('INTERSECTIONS',frame,json.dumps(hits,sort_keys=True),flush=True)
     for name in ('Cloak', 'Skirt', 'Hair'):

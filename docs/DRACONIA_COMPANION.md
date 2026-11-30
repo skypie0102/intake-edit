@@ -99,3 +99,11 @@ A new packed [sleeve-clearance candidate](../artwork/draconia/README.md) retains
 ## Underarm drape study — 2026-11-30
 
 A further [underarm drape candidate](../artwork/draconia/README.md) narrows the stretched cloak panels and adjusts the hidden undersleeves, with the earlier scenes retained. Compared with the sleeve-clearance scene, two sampled motion diagnostics show fewer cloak/undersleeve and, in the arm-lowering test, cloak/skirt polygon overlaps. Some sleeve/hand overlaps increase. The cloak and collision setup remain experimental; saved comparison reports and renders do not establish production readiness.
+
+## Cuff clearance study — 2026-11-30
+
+A new [cuff-clearance candidate](../artwork/draconia/README.md) retracts the hidden undersleeves while preserving the previous underarm study. Three sampled 40-frame motion tests (including wrist bending) report no undersleeve/hand polygon crossings at sampled frames and substantially fewer cloak/undersleeve crossings; other overlaps persist, and this is not proof of collision-free animation. Symmetry, gaze drivers and a limited face-area/normal check passed. Comparison renders, reports and scripts are saved with the packed scene; physics and the complete rig are still experimental.
+
+The neutral cloak/jacket overlap is concentrated at the collar and shoulders. An outward collar trial reduced its polygon-pair count but visibly opened the neckline and increased hair/cloak overlaps, so it was rejected. Current motion checks additionally report hair/cloak and hair/jacket pairs; earlier baseline reports did not include them. Those contact regions remain unresolved.
+
+The expanded motion diagnostics revealed substantial hair/cloak polygon overlaps during simulation. Two hair-pinning probes and their sampled reports are preserved, but neither is adopted as a fix: overlap remains and head-motion behavior needs testing.
