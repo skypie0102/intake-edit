@@ -1,0 +1,13 @@
+{
+  "frames": 40,
+  "world_vertex_max_error": {
+    "Cloak": 0.0,
+    "Skirt": 0.0,
+    "Hair": 0.0,
+    "Arms": 0.0,
+    "Jacket": 0.0,
+    "Jacket Hands": 0.0,
+    "Legs": 0.0,
+    "Plane.001": 0.0
+  }
+}

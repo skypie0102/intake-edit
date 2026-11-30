@@ -1,0 +1,179 @@
+{
+  "full_character": {
+    "physics_front_001.png": {
+      "size": [
+        512,
+        512
+      ],
+      "rgb_changed_pixels": 0,
+      "rgb_changed_bbox": null,
+      "alpha_changed_pixels": 0
+    },
+    "physics_front_020.png": {
+      "size": [
+        512,
+        512
+      ],
+      "rgb_changed_pixels": 0,
+      "rgb_changed_bbox": null,
+      "alpha_changed_pixels": 0
+    },
+    "physics_front_040.png": {
+      "size": [
+        512,
+        512
+      ],
+      "rgb_changed_pixels": 0,
+      "rgb_changed_bbox": null,
+      "alpha_changed_pixels": 0
+    },
+    "physics_angle_020.png": {
+      "size": [
+        512,
+        512
+      ],
+      "rgb_changed_pixels": 0,
+      "rgb_changed_bbox": null,
+      "alpha_changed_pixels": 0
+    },
+    "neutral_angle.png": {
+      "size": [
+        512,
+        512
+      ],
+      "rgb_changed_pixels": 0,
+      "rgb_changed_bbox": null,
+      "alpha_changed_pixels": 0
+    },
+    "neutral_back.png": {
+      "size": [
+        512,
+        512
+      ],
+      "rgb_changed_pixels": 128,
+      "rgb_changed_bbox": [
+        254,
+        317,
+        258,
+        379
+      ],
+      "alpha_changed_pixels": 0
+    },
+    "rear_001.png": {
+      "size": [
+        768,
+        768
+      ],
+      "rgb_changed_pixels": 287,
+      "rgb_changed_bbox": [
+        382,
+        493,
+        386,
+        600
+      ],
+      "alpha_changed_pixels": 0
+    },
+    "rear_020.png": {
+      "size": [
+        768,
+        768
+      ],
+      "rgb_changed_pixels": 642,
+      "rgb_changed_bbox": [
+        388,
+        491,
+        398,
+        601
+      ],
+      "alpha_changed_pixels": 0
+    },
+    "rear_040.png": {
+      "size": [
+        768,
+        768
+      ],
+      "rgb_changed_pixels": 687,
+      "rgb_changed_bbox": [
+        380,
+        492,
+        387,
+        599
+      ],
+      "alpha_changed_pixels": 0
+    }
+  },
+  "cloak_only": {
+    "front": {
+      "size": [
+        640,
+        640
+      ],
+      "rgb_changed_pixels": 532,
+      "rgb_changed_bbox": [
+        302,
+        212,
+        320,
+        343
+      ],
+      "alpha_changed_pixels": 0
+    },
+    "underside": {
+      "size": [
+        640,
+        640
+      ],
+      "rgb_changed_pixels": 141,
+      "rgb_changed_bbox": [
+        321,
+        213,
+        338,
+        249
+      ],
+      "alpha_changed_pixels": 0
+    }
+  },
+  "rear_040_center_pixels": {
+    "(384, 520)": {
+      "before": [
+        38,
+        55,
+        32,
+        255
+      ],
+      "after": [
+        31,
+        29,
+        33,
+        255
+      ]
+    },
+    "(384, 550)": {
+      "before": [
+        32,
+        46,
+        27,
+        255
+      ],
+      "after": [
+        31,
+        30,
+        33,
+        255
+      ]
+    },
+    "(384, 580)": {
+      "before": [
+        33,
+        48,
+        28,
+        255
+      ],
+      "after": [
+        31,
+        30,
+        33,
+        255
+      ]
+    }
+  }
+}
