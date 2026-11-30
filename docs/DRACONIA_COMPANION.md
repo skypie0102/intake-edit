@@ -145,3 +145,7 @@ A separate [40-frame skirt and cloak bake](../artwork/draconia/review/garment_ba
 ## Collar relaxation study — 2026-11-30
 
 An additional [collar relaxation scene](../artwork/draconia/README.md) and separate 40-frame cloth bake preserve a small symmetric upper-cloak adjustment. In the mixed test it reduces cloak self-overlap counts at all tested whole and half frames, while a few cloak/jacket and cloak/skirt samples regress. A smaller trial made the tie disappear in a moving view and is preserved as a rejected probe. Substantial overlaps, animation review and production physics remain unfinished. The [handoff](DRACONIA_HANDOFF.md) identifies the current scenes, checks and remaining work.
+
+## Center-seam topology investigation — 2026-11-30
+
+A [preserved topology investigation](../artwork/draconia/probes/cloak_seam_topology/README.md) found 28 four-face cloak edges near the center seam. Four experiments splitting, pinning, welding or sewing that seam either opened it, constrained the cloth, or worsened some cloak/skirt contacts in the sampled action. They are rejected probes, not a completed physics fix; scenes, scripts and evidence remain available for continuation.

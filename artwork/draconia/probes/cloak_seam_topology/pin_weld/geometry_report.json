@@ -1,0 +1,18 @@
+{
+  "source_incidence": {
+    "2": 2091,
+    "4": 28
+  },
+  "split_incidence": {
+    "2": 2091,
+    "1": 112
+  },
+  "source_loose_edges": 0,
+  "split_loose_edges": 0,
+  "coordinate_error": 0,
+  "uv_error": 0.0,
+  "non_pin_weight_error": 0,
+  "pin_weight_max_change": 1.0,
+  "split_original_vertices": 30,
+  "duplicate_copies": 82
+}
