@@ -1,0 +1,72 @@
+{
+  "1": {
+    "hair_cloak_pairs": 34,
+    "hair_head_pairs": 21,
+    "hair_self_pairs": 0,
+    "first_triangle_flipped": 0,
+    "first_triangle_under_quarter_area": 0,
+    "secondary_mean": 0.0,
+    "secondary_max": 0.0,
+    "secondary_over_1cm": 0
+  },
+  "10": {
+    "hair_cloak_pairs": 44,
+    "hair_head_pairs": 21,
+    "hair_self_pairs": 0,
+    "first_triangle_flipped": 0,
+    "first_triangle_under_quarter_area": 0,
+    "secondary_mean": 0.0030021231558098782,
+    "secondary_max": 0.047854139984599364,
+    "secondary_over_1cm": 32
+  },
+  "15": {
+    "hair_cloak_pairs": 56,
+    "hair_head_pairs": 21,
+    "hair_self_pairs": 0,
+    "first_triangle_flipped": 0,
+    "first_triangle_under_quarter_area": 0,
+    "secondary_mean": 0.006216793136404837,
+    "secondary_max": 0.11442927937135501,
+    "secondary_over_1cm": 43
+  },
+  "20": {
+    "hair_cloak_pairs": 88,
+    "hair_head_pairs": 21,
+    "hair_self_pairs": 0,
+    "first_triangle_flipped": 0,
+    "first_triangle_under_quarter_area": 0,
+    "secondary_mean": 0.009650443126147303,
+    "secondary_max": 0.16044568412298152,
+    "secondary_over_1cm": 43
+  },
+  "30": {
+    "hair_cloak_pairs": 184,
+    "hair_head_pairs": 21,
+    "hair_self_pairs": 5,
+    "first_triangle_flipped": 6,
+    "first_triangle_under_quarter_area": 1,
+    "secondary_mean": 0.018564634611412563,
+    "secondary_max": 0.20708106435254425,
+    "secondary_over_1cm": 50
+  },
+  "40": {
+    "hair_cloak_pairs": 202,
+    "hair_head_pairs": 21,
+    "hair_self_pairs": 4,
+    "first_triangle_flipped": 5,
+    "first_triangle_under_quarter_area": 2,
+    "secondary_mean": 0.02061651190267382,
+    "secondary_max": 0.24594362965089225,
+    "secondary_over_1cm": 52
+  },
+  "45": {
+    "hair_cloak_pairs": 158,
+    "hair_head_pairs": 21,
+    "hair_self_pairs": 5,
+    "first_triangle_flipped": 5,
+    "first_triangle_under_quarter_area": 3,
+    "secondary_mean": 0.0211406817408991,
+    "secondary_max": 0.25508957593621145,
+    "secondary_over_1cm": 51
+  }
+}

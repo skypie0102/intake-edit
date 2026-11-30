@@ -117,3 +117,33 @@ blender -b --disable-autoexec --python-exit-code 1 --python artwork/draconia/scr
 The same mixed, arm-lowering, and wrist-bending 40-frame diagnostics were run sequentially on the new scene and saved in `review/slimmer_mixed`, `review/slimmer_lowering`, and `review/slimmer_wrist`. Symmetry, gaze drivers, collision settings, and finite positions were checked. Each script samples nine frames and creates views, not a complete animation validation; use `check_sleeve_clearance.py`, `check_arm_lowering.py`, and `check_wrist_bending.py` with the scene and output folder after `--`. The mesh check detects no flipped faces or faces below a quarter of their prior area in the edited objects; it is not a full topology or deformation audit.
 
 **Physics are not finished.** Cloth remains experimental and unbaked; hair/cloak and collar overlaps remain and the slimmer geometry can change their measured counts. The sample reports count polygon pairs, not visible defects or penetration depths, and cannot establish collision-free motion. The shape is an unapproved study rather than a finished character, and no production animation, app integration, or device test has been completed.
+
+## Hair stability and clearance studies — 2026-11-30
+
+The user asked to continue addressing unfinished physics. A 45-frame head-motion diagnostic exposed severe rear-view hair breakup in the preceding `Draconia_slimmer_cloak.blend`: see `review/hair_turn_baseline/back_030.png` and `review/hair_nod_baseline/back_030.png`. Inspection found that the hair is one closed 274-vertex mesh, while the cloak has non-manifold seams. The prior cloth modifier started with hair and cloak surfaces intersecting. Merely adding collision settings does not fix that geometry.
+
+Two additional **experimental** packed scenes preserve the work:
+
+- `Draconia_hair_stability.blend` increases hair attachment and cloth stiffness, improving some rear views but still showing deformation and intersection during a nod.
+- `Draconia_hair_clearance.blend` builds on that scene and shifts the lower back hair away from the cloak. The sampled rear renders retain the silhouette better and show fewer detected overlaps, but the hair follows the head almost rigidly in the turn test. It does **not** establish convincing secondary motion or collision-free physics. The looser simulated variant at `probes/hair_clearance_loose/scene.blend` moves more but visibly folds and develops self-intersections; it is not the recommended working scene.
+
+Rebuild in order (each command overwrites only its named output scene; back up any edits first):
+
+```sh
+blender -b --disable-autoexec --python-exit-code 1 --python artwork/draconia/scripts/build_hair_stability.py
+blender -b --disable-autoexec --python-exit-code 1 --python artwork/draconia/scripts/build_hair_clearance.py
+blender -b --disable-autoexec --python-exit-code 1 --python artwork/draconia/scripts/check_hair_clearance_geometry.py
+```
+
+For reproducible head-turn and head-nod diagnostics:
+
+```sh
+blender -b --disable-autoexec --python-exit-code 1 --threads 2 --python artwork/draconia/scripts/check_hair_motion.py -- artwork/draconia/Draconia_hair_clearance.blend /tmp/draconia-hair-turn turn
+blender -b --disable-autoexec --python-exit-code 1 --threads 2 --python artwork/draconia/scripts/check_hair_motion.py -- artwork/draconia/Draconia_hair_clearance.blend /tmp/draconia-hair-nod nod
+```
+
+The test runs a small head/torso action sequentially and records seven frames across 45 frames. A hidden armature-only hair duplicate provides a reference for simulated vertex displacement. It counts hair/cloak and hair/head polygon pairs and non-adjacent hair self-overlap pairs; the orientation/area checks use the first triangle of each polygon relative to that reference. Displacements are in Blender scene units; physical scale has not been established. Counts are diagnostic and can include intentional layering; they do not measure visibility, penetration depth, or all possible poses. The geometry check found no topology changes, flipped face normals or faces under one-quarter prior area at rest; it is not a complete mesh audit.
+
+In the sampled turn, maximum hair/cloak pair counts were 507 for the previous scene and 78 for clearance; in the nod, 516 and 87. The clearance scene still reports 21 hair/head pairs in these frames and up to two non-adjacent hair self-overlap pairs during the nod. In the turn test its maximum simulated displacement from the armature-only reference is approximately 0.0005 scene units, indicating almost rigid hair. A mixed body-motion check is in `review/hair_clearance_mixed`. Reports and rear/angled renders for each baseline, stability and clearance test are preserved in the `review/hair_turn_*` and `review/hair_nod_*` folders. They do not establish natural follow-through, an exhaustive collision-free range, or a usable final cloth bake.
+
+`probes/hair_clearance_loose` records a less-pinned trial and its head-turn report; `scripts/build_hair_loose_probe.py` rebuilds it. Its visible deformation and self-overlaps make it a rejected experiment. A more suitable approach may require separating the sculpted hair into animatable sections or creating a well-fitted simulation proxy, followed by manual visual and collision review across real animations. **Hair, cloak and skirt physics are not finished**, no final animation cache is baked, and app/device validation remains outstanding.

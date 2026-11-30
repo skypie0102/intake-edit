@@ -1,0 +1,72 @@
+{
+  "1": {
+    "hair_cloak_pairs": 143,
+    "hair_head_pairs": 21,
+    "hair_self_pairs": 0,
+    "first_triangle_flipped": 0,
+    "first_triangle_under_quarter_area": 0,
+    "secondary_mean": 0.0,
+    "secondary_max": 0.0,
+    "secondary_over_1cm": 0
+  },
+  "10": {
+    "hair_cloak_pairs": 360,
+    "hair_head_pairs": 21,
+    "hair_self_pairs": 1,
+    "first_triangle_flipped": 6,
+    "first_triangle_under_quarter_area": 1,
+    "secondary_mean": 0.02156002783214162,
+    "secondary_max": 0.16240696753152103,
+    "secondary_over_1cm": 72
+  },
+  "15": {
+    "hair_cloak_pairs": 431,
+    "hair_head_pairs": 21,
+    "hair_self_pairs": 3,
+    "first_triangle_flipped": 7,
+    "first_triangle_under_quarter_area": 4,
+    "secondary_mean": 0.027902347203678277,
+    "secondary_max": 0.19933094719551755,
+    "secondary_over_1cm": 72
+  },
+  "20": {
+    "hair_cloak_pairs": 411,
+    "hair_head_pairs": 21,
+    "hair_self_pairs": 1,
+    "first_triangle_flipped": 5,
+    "first_triangle_under_quarter_area": 13,
+    "secondary_mean": 0.021867674541495723,
+    "secondary_max": 0.1462075442903381,
+    "secondary_over_1cm": 72
+  },
+  "30": {
+    "hair_cloak_pairs": 507,
+    "hair_head_pairs": 21,
+    "hair_self_pairs": 5,
+    "first_triangle_flipped": 9,
+    "first_triangle_under_quarter_area": 21,
+    "secondary_mean": 0.030548131452004357,
+    "secondary_max": 0.20255896220267713,
+    "secondary_over_1cm": 75
+  },
+  "40": {
+    "hair_cloak_pairs": 490,
+    "hair_head_pairs": 21,
+    "hair_self_pairs": 5,
+    "first_triangle_flipped": 7,
+    "first_triangle_under_quarter_area": 18,
+    "secondary_mean": 0.02486719365289716,
+    "secondary_max": 0.1897429137618702,
+    "secondary_over_1cm": 75
+  },
+  "45": {
+    "hair_cloak_pairs": 494,
+    "hair_head_pairs": 21,
+    "hair_self_pairs": 14,
+    "first_triangle_flipped": 9,
+    "first_triangle_under_quarter_area": 25,
+    "secondary_mean": 0.026836433391113135,
+    "secondary_max": 0.19788688615473984,
+    "secondary_over_1cm": 75
+  }
+}
