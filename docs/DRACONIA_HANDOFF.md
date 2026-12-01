@@ -41,6 +41,10 @@ The separate garment demo has skirt and cloak disk caches for frames 1–40. Aft
 
 **Unfinished:** hundreds of detected cloak self-overlap pairs, collar and garment layer contacts, moving hair/cloak intersections, hair/head contact classification, realistic collision-aware hair, final cloak/skirt physics, animation-specific cache bakes and visual review, and Android integration/device testing. Existing spring motion is not real-time physics. A cache on one diagnostic action does not mean the asset has finished physics.
 
+## Latest stress-action experiment
+
+`artwork/draconia/probes/hair_backdown_stress/` contains a separate editable 40-frame stress scene, its adjacent cloth caches, a frame-verified preview, a reproducible sampled back/down hair corrective, and independent reports. At 1,249 sampled times its worst hair/cloak pair count is 157 versus 183 in the original stress scene, with no increases in the checked pairs. The saved caches replay identically in sequential and shuffled access. This is an action-specific keyed shape, not a general collision solver; substantial clipping remains. See that folder's README for limitations, reproduction and the unchanged neutral-master location.
+
 ## Rebuild and verify
 
 Run from the repository root. To reproduce the animation-specific contact bake and independent 1/32-frame check, follow the commands in the asset README under “Sampled hair-contact bake and corrected previews.” It requires a new output folder, the original shoulder driver, and complete adjacent garment disk caches; it refuses shape-key NLA tracks, missing cache frames, and overwrites. Do not confuse this sampled bake with a finished runtime solver.
